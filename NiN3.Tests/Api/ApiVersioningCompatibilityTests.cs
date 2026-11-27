@@ -128,6 +128,9 @@ public class ApiVersioningCompatibilityTests
 
         Assert.Equal(HttpStatusCode.OK, response.StatusCode);
         using var json = JsonDocument.Parse(await response.Content.ReadAsStringAsync());
+        var introduction = json.RootElement.GetProperty("info").GetProperty("description").GetString();
+        Assert.Contains(group, introduction);
+        Assert.Contains("BuildTime:", introduction);
         var paths = json.RootElement.GetProperty("paths");
         var expectedPath = group.StartsWith("v3.0", StringComparison.Ordinal) ? $"/{routeVersion}/typer/allekoder" : $"/{routeVersion}/koder/allekoder";
         Assert.True(paths.TryGetProperty(expectedPath, out var operation));
@@ -143,6 +146,14 @@ public class ApiVersioningCompatibilityTests
             Assert.True(paths.TryGetProperty($"/{routeVersion}/variabler/allekoder", out _));
             Assert.True(paths.TryGetProperty($"/{routeVersion}/rapporter/kodeoversikt", out _));
             Assert.True(paths.TryGetProperty($"/{routeVersion}/soek/enkeltSoek", out _));
+            var get = operation.GetProperty("get");
+            Assert.Equal("Henter typekoder med tilhørende hierarki.", get.GetProperty("summary").GetString());
+            Assert.Contains(get.GetProperty("parameters").EnumerateArray(), parameter =>
+                parameter.GetProperty("name").GetString() == "typeName" &&
+                parameter.GetProperty("description").GetString() == "Valgfritt navn på typen som skal hentes.");
+            var model = json.RootElement.GetProperty("components").GetProperty("schemas").GetProperty("VersjonDto");
+            Assert.Equal("En versjon med tilhørende typer og variabler.", model.GetProperty("description").GetString());
+            Assert.Equal("Navnet på versjonen.", model.GetProperty("properties").GetProperty("navn").GetProperty("description").GetString());
         }
     }
 

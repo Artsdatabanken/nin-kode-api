@@ -4,7 +4,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <UserSecretsId>3cb814e7-1c03-499f-b61c-e232e08e6476</UserSecretsId>
     <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
-    <GenerateDocumentationFile>True</GenerateDocumentationFile>
+	<GenerateDocumentationFile>true</GenerateDocumentationFile>
     <NoWarn>$(NoWarn);1591;1573</NoWarn>
   </PropertyGroup>
   <ItemGroup>

@@ -35,12 +35,9 @@ namespace NiN3.WebApi.Controllers
             //_cacheDuration = cacheSettings.Value.Duration;
         }
 
-        /// <summary> 
-        /// This method gets all 'Type'-codes, arranged heir 
-        /// </summary>
-        /// <returns> 
-        /// The list of 'Type'-codes. 
-        /// </returns>
+        /// <summary>Henter typekoder med tilhørende hierarki.</summary>
+        /// <param name="typeName">Valgfritt navn på typen som skal hentes.</param>
+        /// <response code="200">Versjonen med tilhørende typekoder.</response>
         [HttpGet]
         [Route("allekoder")]
         //[OutputCache(Duration = 0/*_cacheDuration*/)]// 24 timer // almost no use in serverside-cache here,
