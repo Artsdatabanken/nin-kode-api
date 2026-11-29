@@ -158,6 +158,40 @@ public class ApiVersioningCompatibilityTests
     }
 
     [Theory]
+    [InlineData("v3.0")]
+    [InlineData("v3.0-v2026")]
+    public async Task SwaggerIncludesEnumDescriptionsWithoutReplacingValues(string group)
+    {
+        using var factory = CreateFactory(new Mock<ICodeService>());
+        using var client = factory.CreateClient();
+        using var json = JsonDocument.Parse(await client.GetStringAsync($"/swagger/{group}/swagger.json"));
+        var schemas = json.RootElement.GetProperty("components").GetProperty("schemas");
+        var klasse = schemas.GetProperty("KlasseEnum");
+        Assert.Equal(new[] { "T", "HTG", "HT", "GT", "KE", "V", "VN", "VT", "ALL", "Default" },
+            klasse.GetProperty("enum").EnumerateArray().Select(value => value.GetString()));
+        Assert.Contains("Represents a class category", klasse.GetProperty("description").GetString());
+        Assert.Contains("`HTG`: Hovedtypegruppe", klasse.GetProperty("description").GetString());
+        var parameters = json.RootElement.GetProperty("paths").GetProperty($"/{group}/soek/enkeltSoek")
+            .GetProperty("get").GetProperty("parameters").EnumerateArray().ToArray();
+        var klasseParameter = parameters.Single(parameter => parameter.GetProperty("name").GetString() == "klasseEnum");
+        var parameterDescription = klasseParameter.GetProperty("description").GetString();
+        Assert.Contains("aria-label=\"Available enum values with descriptions\"", parameterDescription);
+        Assert.Contains("`HTG`: Hovedtypegruppe", parameterDescription);
+        Assert.Contains("- `Default`", parameterDescription);
+        var searchMethod = parameters.Single(parameter => parameter.GetProperty("name").GetString() == "searchMethodEnum");
+        var searchDescription = searchMethod.GetProperty("description").GetString()!;
+        Assert.Contains("`SW`: StartsWith", searchDescription);
+        Assert.Contains("- `Default`", searchDescription);
+        Assert.Equal(searchDescription.IndexOf("Available enum values with descriptions", StringComparison.Ordinal),
+            searchDescription.LastIndexOf("Available enum values with descriptions", StringComparison.Ordinal));
+        var ecosystem = schemas.GetProperty("EcosystnivaaEnum");
+        Assert.Equal(new[] { "A", "B", "C" }, ecosystem.GetProperty("enum").EnumerateArray().Select(value => value.GetString()));
+        Assert.Contains("`B`: Biotisk", ecosystem.GetProperty("description").GetString());
+        Assert.Contains("EcosystnivaaEnum", schemas.GetProperty("TypeDto").GetProperty("properties")
+            .GetProperty("ecosystnivaaEnum").ToString());
+    }
+
+    [Theory]
     [InlineData("3")]
     [InlineData("3.0")]
     [InlineData("3.0-v2026")]
@@ -201,13 +235,16 @@ public class ApiVersioningCompatibilityTests
         using var reportResponse = await client.GetAsync($"/v{routeVersion}/rapporter/kodeoversikt");
         using var variableResponse = await client.GetAsync($"/v{routeVersion}/variabler/allekoder");
         using var searchResponse = await client.GetAsync($"/v{routeVersion}/soek/enkeltSoek?searchTerm=test&klasseEnum=0&searchMethodEnum=0");
+        using var namedSearchResponse = await client.GetAsync($"/v{routeVersion}/soek/enkeltSoek?searchTerm=test&klasseEnum=HTG&searchMethodEnum=SW");
 
         Assert.Equal(HttpStatusCode.OK, reportResponse.StatusCode);
         Assert.Equal(HttpStatusCode.OK, variableResponse.StatusCode);
         Assert.Equal(HttpStatusCode.OK, searchResponse.StatusCode);
+        Assert.Equal(HttpStatusCode.OK, namedSearchResponse.StatusCode);
         reports.Verify(x => x.MakeKodeoversiktCSV("3.0", ";"), Times.Once);
         variables.Verify(x => x.AllCodes("3.0"), Times.Once);
-        search.Verify(x => x.SimpleSearch("test", It.IsAny<KlasseEnum>(), It.IsAny<SearchMethodEnum>()), Times.Once);
+        search.Verify(x => x.SimpleSearch("test", KlasseEnum.T, SearchMethodEnum.SW), Times.Once);
+        search.Verify(x => x.SimpleSearch("test", KlasseEnum.HTG, SearchMethodEnum.SW), Times.Once);
     }
 
     [Fact]
@@ -217,9 +254,11 @@ public class ApiVersioningCompatibilityTests
         using var client = factory.CreateClient();
 
         var script = await client.GetStringAsync("/swagger/index.js");
+        var html = await client.GetStringAsync("/swagger/index.html");
 
         Assert.Contains("/swagger/v2.1b/swagger.json", script);
         Assert.Contains("/swagger/v3.0-v2026/swagger.json", script);
+        Assert.Contains(".parameters-col_description:has([aria-label='Available enum values with descriptions']) .parameter__enum { display: none; }", html);
     }
 
     [Theory]
