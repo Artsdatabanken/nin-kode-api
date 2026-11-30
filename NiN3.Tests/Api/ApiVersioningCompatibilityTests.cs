@@ -160,6 +160,33 @@ public class ApiVersioningCompatibilityTests
     [Theory]
     [InlineData("v3.0")]
     [InlineData("v3.0-v2026")]
+    public async Task SwaggerGroupsIncludeControllerSummaries(string group)
+    {
+        using var factory = CreateFactory(new Mock<ICodeService>());
+        using var client = factory.CreateClient();
+        using var json = JsonDocument.Parse(await client.GetStringAsync($"/swagger/{group}/swagger.json"));
+        var tags = json.RootElement.GetProperty("tags").EnumerateArray().ToArray();
+        var paths = json.RootElement.GetProperty("paths");
+        var expectedGroups = new[]
+        {
+            (Path: "typer/allekoder", Tag: "Typekoder", Description: "API-kontroller for å hente typekoder og tilhørende hierarki for versjon 3.0."),
+            (Path: "variabler/allekoder", Tag: "Variabelkoder", Description: "Tilbyr API-endepunkter for å hente variabelkoder, klasser, variabelnavn og måleskalaer for versjon 3.0."),
+            (Path: "rapporter/kodeoversikt", Tag: "Rapporter", Description: "Tilbyr endepunkter for å hente rapportdata for versjon 3.0."),
+            (Path: "soek/enkeltSoek", Tag: "Enkelt søk", Description: "Endepunkter for søk i NiN-koder.")
+        };
+
+        foreach (var expected in expectedGroups)
+        {
+            var operationTags = paths.GetProperty($"/{group}/{expected.Path}").GetProperty("get").GetProperty("tags");
+            Assert.Contains(operationTags.EnumerateArray(), tag => tag.GetString() == expected.Tag);
+            var tag = Assert.Single(tags, tag => tag.GetProperty("name").GetString() == expected.Tag);
+            Assert.Equal(expected.Description, tag.GetProperty("description").GetString());
+        }
+    }
+
+    [Theory]
+    [InlineData("v3.0")]
+    [InlineData("v3.0-v2026")]
     public async Task SwaggerIncludesEnumDescriptionsWithoutReplacingValues(string group)
     {
         using var factory = CreateFactory(new Mock<ICodeService>());

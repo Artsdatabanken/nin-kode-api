@@ -13,7 +13,7 @@ public static class SwaggerConfiguration
         services.AddSwaggerGen(options =>
         {
             var docs = Path.Combine(AppContext.BaseDirectory, $"{Assembly.GetExecutingAssembly().GetName().Name}.xml");
-            options.IncludeXmlComments(docs);
+            options.IncludeXmlComments(docs, includeControllerXmlComments: true);
             options.IncludeXmlComments(Path.Combine(AppContext.BaseDirectory, "NiN3.Core.xml"));
             options.SchemaFilter<EnumDescriptionSchemaFilter>();
             options.ParameterFilter<EnumDescriptionSchemaFilter>();
