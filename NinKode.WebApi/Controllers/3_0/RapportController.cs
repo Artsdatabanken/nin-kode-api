@@ -6,6 +6,9 @@ using System.Text;
 
 namespace NiN3.WebApi.Controllers
 {
+    /// <summary>
+    /// Tilbyr endepunkter for å hente rapportdata for versjon 3.0.
+    /// </summary>
     [ApiVersion("3.0")]
     [ApiVersion("3.0-v2026")]
     [ApiController]
@@ -22,7 +25,10 @@ namespace NiN3.WebApi.Controllers
             _configuration = configuration;
         }
 
-        
+        /// <summary>
+        /// Henter kodeoversikten for versjon 3.0 som en CSV-fil.
+        /// </summary>
+        /// <returns>En UTF-8-kodet CSV-fil med filnavnet kodeoversikt.csv.</returns>
         [HttpGet("kodeoversikt")]
         [ProducesResponseType(StatusCodes.Status200OK)]
         public IActionResult Kodeoversikt()
@@ -35,6 +41,10 @@ namespace NiN3.WebApi.Controllers
             return File(result, "text/csv; charset=utf-8", "kodeoversikt.csv");            
         }
 
+        /// <summary>
+        /// Laster ned en tabulatordelt CSV-fil med kartleggingsoversikt for versjon 3.0.
+        /// </summary>
+        /// <returns>En CSV-fil kodet som UTF-8 med BOM, med filnavnet «drupalimport_kartleggingsenheter.csv».</returns>
         [HttpGet("drupalimport")]
         [ProducesResponseType(StatusCodes.Status200OK)]
         [ApiExplorerSettings(IgnoreApi = true)]
@@ -81,6 +91,10 @@ namespace NiN3.WebApi.Controllers
             }
         }*/
 
+        /// <summary>
+        /// Henter rapportdata for versjon 3.0.
+        /// </summary>
+        /// <returns>Excel-filen «nin3_0.xlsx» som en nedlastbar fil.</returns>
         [HttpGet("exceldata")]
         [ProducesResponseType(StatusCodes.Status200OK)]
         public IActionResult GetRapportData()
@@ -90,6 +104,10 @@ namespace NiN3.WebApi.Controllers
             return File(fileBytes, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "nin3_0.xlsx");
         }
 
+        /// <summary>
+        /// Henter datoen for dataene.
+        /// </summary>
+        /// <returns>Et HTTP 200-svar med datoen for dataene.</returns>
         [HttpGet("dataDateTime")]
         [ProducesResponseType(StatusCodes.Status200OK)]
         public IActionResult GetDataDate()

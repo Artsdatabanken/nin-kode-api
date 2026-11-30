@@ -8,6 +8,9 @@ using System.ComponentModel.DataAnnotations;
 
 namespace NiN3.WebApi.Controllers
 {
+    /// <summary>
+    /// API-kontroller for å hente typekoder og tilhørende hierarki for versjon 3.0.
+    /// </summary>
     [ApiVersion("3.0")]
     [ApiVersion("3.0-v2026")]
     [ApiController]
@@ -50,22 +53,11 @@ namespace NiN3.WebApi.Controllers
             return Ok(versjon);
         }
 
-        /// <summary> 
-        /// This method retrieves a 'Type'-kode by its 'kortkode'. 
+        /// <summary>
+        /// Henter klassetypen som kortkoden er knyttet til.
         /// </summary>
-        /// <param name="kortkode"> The 'kortkode' of the 'Type'-kode to retrieve. </param>
-        /// <returns> 
-        /// An 'IEnumerable' of the 'KlasseDto' class for the requested 'Type'-kode. 
-        /// </returns>
-        /// <response code="200"> 
-        /// Returns an 'IEnumerable' of the 'KlasseDto' class, along with a status code of 200 (OK).
-        /// </response>
-        /// <response code="400"> 
-        /// If the 'kortkode' parameter is not provided, returns a status code of 400 (Bad Request). 
-        /// </response>
-        /// <response code="404"> 
-        /// If the requested 'Type'-kode does not exist, returns a status code of 404 (Not Found). 
-        /// </response>
+        /// <param name="kortkode">kortkoden for en typeklasse-objekt (Type, Hovedtypegruppe, Hovedtype, Grunntype, Kartleggingsenhet). Standardverdien er «C-PE-NA».</param>
+        /// <returns>Et 200-svar med klassetypen hvis kortkoden finnes, ellers et 404-svar.</returns>
         [HttpGet]
         [Route("klasse/{kortkode}")]
         [Description("Henter klassetypen til objektet som kortkoden er tilknyttet")]
@@ -85,6 +77,11 @@ namespace NiN3.WebApi.Controllers
             }
         }
 
+        /// <summary>
+        /// Henter typen som samsvarer med kortkoden.
+        /// </summary>
+        /// <param name="kortkode">Kortkoden til typen som skal hentes.</param>
+        /// <returns>Et 200-svar med typen hvis kortkoden er gyldig, ellers et 404-svar.</returns>
         [HttpGet]
         [Route("kodeforType/{kortkode}")]
         [ProducesResponseType(typeof(IEnumerable<TypeDto>), StatusCodes.Status200OK)]
@@ -101,6 +98,11 @@ namespace NiN3.WebApi.Controllers
             }
         }
 
+        /// <summary>
+        /// Henter hovedtypegruppen for en kortkode.
+        /// </summary>
+        /// <param name="kortkode">Kortkoden til hovedtypegruppen.</param>
+        /// <returns>Et 200-svar med hovedtypegruppen hvis kortkoden er gyldig, ellers et 404-svar.</returns>
         [HttpGet]
         [Route("kodeforHovedtypegruppe/{kortkode}")]
         [ProducesResponseType(typeof(IEnumerable<HovedtypegruppeDto>), StatusCodes.Status200OK)]
@@ -116,6 +118,11 @@ namespace NiN3.WebApi.Controllers
             return NotFound("Ugyldig kortkode");
         }
 
+        /// <summary>
+        /// Henter hovedtypen som samsvarer med kortkoden.
+        /// </summary>
+        /// <param name="kortkode">Kortkoden til hovedtypen. Standardverdien er «NA-TI01».</param>
+        /// <returns>Et 200-svar med hovedtypen hvis kortkoden er gyldig, ellers et 404-svar.</returns>
         [HttpGet]
         [Route("kodeForHovedtype/{kortkode}")]
         [ProducesResponseType(typeof(IEnumerable<HovedtypeDto>), StatusCodes.Status200OK)]
@@ -130,6 +137,11 @@ namespace NiN3.WebApi.Controllers
             return NotFound("Ugyldig kortkode");
         }
 
+        /// <summary>
+        /// Henter grunntypen som er knyttet til en kortkode.
+        /// </summary>
+        /// <param name="kortkode">Kortkoden som skal slås opp. Standardverdien er «I01-006».</param>
+        /// <returns>Et 200-svar med grunntypen hvis kortkoden finnes, ellers et 404-svar.</returns>
         [HttpGet]
         [Route("kodeforGrunntype/{kortkode}")]
         [ProducesResponseType(typeof(IEnumerable<GrunntypeDto>), StatusCodes.Status200OK)]
@@ -143,6 +155,12 @@ namespace NiN3.WebApi.Controllers
             return NotFound("Ugyldig kortkode");
         }
 
+        /// <summary>
+        /// Henter kartleggingsenheten som samsvarer med kortkoden.
+        /// </summary>
+        /// <param name="kortkode">Kortkoden til kartleggingsenheten. Standardverdien er «LA01-M005-13».</param>
+        /// <param name="includeHierarchy">Angir om hierarkiet skal inkluderes i resultatet.</param>
+        /// <returns>Et 200-svar med kartleggingsenheten hvis kortkoden er gyldig, ellers et 404-svar.</returns>
         [HttpGet]
         [Route("kodeforKartleggingsenhet/{kortkode}")]
         [ProducesResponseType(typeof(IEnumerable<KartleggingsenhetDto>), StatusCodes.Status200OK)]
@@ -156,6 +174,11 @@ namespace NiN3.WebApi.Controllers
             return NotFound("Ugyldig kortkode");
         }
 
+        /// <summary>
+        /// Henter kartleggingsenheten med hierarki for angitt kortkode.
+        /// </summary>
+        /// <param name="kortkode">Kortkoden til kartleggingsenheten.</param>
+        /// <returns>Et 200-svar med kartleggingsenheten og hierarkiet hvis kortkoden er gyldig, ellers et 404-svar.</returns>
         [HttpGet]
         [Route("kodeforKartleggingsenhet/{kortkode}/hierarchy")]
         [ProducesResponseType(typeof(KartleggingsenhetDto), StatusCodes.Status200OK)]
@@ -170,6 +193,15 @@ namespace NiN3.WebApi.Controllers
             return NotFound("Ugyldig kortkode");
         }
 
+        /// <summary>
+        /// Henter kartleggingsenheter.
+        /// </summary>
+        /// <param name="scale">Målestokk for kartleggingsenhetene. Gyldige verdier er M005, M010, M020, M050 og M100, eller 1:5000,
+        /// 1:10000, 1:20000, 1:50000 og 1:100000. Hvis ikke angitt, returneres enheter for alle målestokker.</param>
+        /// <param name="includeHierarchy">Angir om hierarkiet skal inkluderes.</param>
+        /// <param name="page">Sidenummeret som skal hentes.</param>
+        /// <param name="pageSize">Antall enheter per side.</param>
+        /// <returns>Et 200-svar med kartleggingsenhetene, eller et 400-svar hvis målestokken er ugyldig.</returns>
         [HttpGet]
         [Route("kartleggingsenheter")]
         [ProducesResponseType(typeof(IEnumerable<KartleggingsenhetDto>), StatusCodes.Status200OK)]

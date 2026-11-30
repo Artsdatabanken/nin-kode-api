@@ -35,9 +35,6 @@
     <None Update="databases\nin3kodeapi.db">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
-    <None Update="NiN3.WebApi.xml">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-    </None>
     <None Update="report_data\3_0\nin3_0.xlsx">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
