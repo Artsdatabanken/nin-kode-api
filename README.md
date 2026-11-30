@@ -19,6 +19,12 @@ The deprecated `2.1b` version remains available in URL paths and the `api-versio
 
 The 3.0 controllers also accept the `v3.0-v2026` route and expose it in Swagger. Both 3.0 route versions currently use the same `3.0` data; the new route does not select a separate 2026 dataset.
 
+### Swagger documentation
+
+Edit the version introductions in `NinKode.WebApi\Helpers\Swagger\SwaggerOptions.cs`. Add XML documentation comments to controller actions for endpoint descriptions and to DTO classes and properties for schema descriptions. The web API and `NiN3.Core` XML documentation files are included in Swagger. For models in another project, enable XML documentation generation in that project and register its XML file with `IncludeXmlComments` in `SwaggerConfiguration.cs`. Shared actions and models use the same comments in each API version that exposes them.
+
+Enum members annotated with `System.ComponentModel.Description` are listed with their descriptions in Swagger schemas and enum parameters. The documented enum values remain unchanged; members without a description are still included in the available values. Swagger UI hides its redundant plain list only when a described list is present; the enum dropdown remains unchanged.
+
 ### Docker
 
 From the repository root:

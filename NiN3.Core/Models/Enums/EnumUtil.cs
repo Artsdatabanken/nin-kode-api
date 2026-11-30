@@ -1,14 +1,10 @@
-﻿/// <summary>
-/// Provides utility methods for working with Enums.
-/// </summary>
-/// <returns>
-/// The parsed enum value or the description of the enum value.
-/// </returns>
-
-using System.ComponentModel;
+﻿using System.ComponentModel;
 
 namespace NiN3.Core.Models.Enums
 {
+    /// <summary>
+    /// Provides utility methods for working with Enums.
+    /// </summary>
     public static class EnumUtil
     { 
             public static T? ParseEnum<T>(string value) where T : struct

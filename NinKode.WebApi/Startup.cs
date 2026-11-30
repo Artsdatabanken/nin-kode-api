@@ -68,17 +68,17 @@ builder.Services.AddSwagger();
 builder.Services.ConfigureOptions<SwaggerOptions>();
 builder.Services.AddEndpointsApiExplorer();
 
-// Adding swagger doc for enums
-builder.Services.AddSingleton(x => XDocument.Load("NiN3.WebApi.xml"));
+//// Adding swagger doc for enums
+//builder.Services.AddSingleton(x => XDocument.Load("NiN3.WebApi.xml"));
 
-builder.Services.AddSwaggerGen(c =>
-{
-    c.SwaggerDoc("v1", new OpenApiInfo { Title = "NiN3 API", Version = "v3.0" });
-    var xmlFile = "NiN3.WebApi.xml";
-    var xmlPath = Path.Combine(AppContext.BaseDirectory, xmlFile);
-    c.IncludeXmlComments(xmlPath);
-    c.SchemaFilter<EnumSchemaFilter>();
-});
+//builder.Services.AddSwaggerGen(c =>
+//{
+//    c.SwaggerDoc("v1", new OpenApiInfo { Title = "NiN3 API", Version = "v3.0" });
+//    var xmlFile = "NiN3.WebApi.xml";
+//    var xmlPath = Path.Combine(AppContext.BaseDirectory, xmlFile);
+//    c.IncludeXmlComments(xmlPath);
+//    c.SchemaFilter<EnumSchemaFilter>();
+//});
 
 builder.Services.AddProblemDetails(options => { options.IncludeExceptionDetails = (_, _) => builder.Environment.IsDevelopment(); });
 

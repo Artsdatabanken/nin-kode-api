@@ -3,6 +3,9 @@ using NiN3.Core.Models.Enums;
 
 namespace NiN3.Core.Models.DTOs.type
 {
+    /// <summary>
+    /// Representerer en naturtype med navn, kode, kategori, klassifisering og tilhørende hovedtypegrupper.
+    /// </summary>
     [JsonObject("Type")]
     public class TypeDto
     {

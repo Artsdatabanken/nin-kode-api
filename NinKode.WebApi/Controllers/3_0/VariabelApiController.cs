@@ -8,6 +8,9 @@ using System.ComponentModel.DataAnnotations;
 
 namespace NiN3.WebApi.Controllers
 {
+    /// <summary>
+    /// Tilbyr API-endepunkter for å hente variabelkoder, klasser, variabelnavn og måleskalaer for versjon 3.0.
+    /// </summary>
     [ApiVersion("3.0")]
     [ApiVersion("3.0-v2026")]
     [ApiController]
@@ -29,6 +32,10 @@ namespace NiN3.WebApi.Controllers
             _configuration = configuration;
         }
         //This code is a method that is used to get all 'Variabel'-codes from a service.
+        /// <summary>
+        /// Henter alle Variabel-koder for versjon 3.0.
+        /// </summary>
+        /// <returns>Et HTTP 200-svar med en samling VersjonDto.</returns>
         [HttpGet] //This is an attribute that indicates that this method will handle HTTP GET requests.
         [Route("allekoder")] //This is an attribute that specifies the route for the method.
         [ProducesResponseType(typeof(IEnumerable<VersjonDto>), StatusCodes.Status200OK)] //This is an attribute that specifies the type of response that will be returned from the method.
@@ -38,7 +45,12 @@ namespace NiN3.WebApi.Controllers
             return Ok(versjon); //This line returns an OK response with the data from the AllCodes() method.
         }
 
-
+        /// <summary>
+        /// Henter klassetypen(e) knyttet til en kortkode.
+        /// </summary>
+        /// <param name="kortkode">Kortkoden til objektet.</param>
+        /// <returns>Et HTTP 200-svar med klassetypen(e), HTTP 400 dersom kortkoden mangler, eller HTTP 404 dersom kortkoden er
+        /// ugyldig.</returns>
         [HttpGet]
         [Route("klasse/{kortkode}")]
         [Description("Henter klassetypen til objektet som kortkoden er tilknyttet")]
@@ -58,7 +70,11 @@ namespace NiN3.WebApi.Controllers
             }
         }
 
-
+        /// <summary>
+        /// Henter variabelen som samsvarer med kortkoden.
+        /// </summary>
+        /// <param name="kortkode">Variabelens kortkode. Standardverdien er «B-M».</param>
+        /// <returns>Et 200-svar med variabelen hvis kortkoden er gyldig, ellers et 404-svar.</returns>
         [HttpGet]
         [Route("kodeForVariabel/{kortkode}")]
         [ProducesResponseType(typeof(IEnumerable<VariabelDto>), StatusCodes.Status200OK)]
@@ -73,8 +89,11 @@ namespace NiN3.WebApi.Controllers
             return NotFound("Ugyldig kortkode");
         }
 
-
-
+        /// <summary>
+        /// Henter variabelnavn for en kortkode.
+        /// </summary>
+        /// <param name="kortkode">Kortkoden det skal hentes variabelnavn for.</param>
+        /// <returns>Et resultat med variabelnavnene hvis kortkoden er gyldig, ellers 404 Not Found.</returns>
         [HttpGet]
         [Route("kodeForVariabelnavn/{kortkode}")]
         [ProducesResponseType(typeof(IEnumerable<VariabelDto>), StatusCodes.Status200OK)]
@@ -89,7 +108,11 @@ namespace NiN3.WebApi.Controllers
             return NotFound("Ugyldig kortkode");
         }
 
-
+        /// <summary>
+        /// Henter måleskalaen med det angitte navnet.
+        /// </summary>
+        /// <param name="maaleskalaNavn">Navnet på måleskalaen som skal hentes. Standardverdien er «BK-SI».</param>
+        /// <returns>Et HTTP 200-svar med måleskalaen hvis navnet er gyldig, ellers et HTTP 404-svar.</returns>
         [HttpGet]
         [Route("maaleskala/{maaleskalaNavn}")]
         [ProducesResponseType(typeof(IEnumerable<MaaleskalaDto>), StatusCodes.Status200OK)]

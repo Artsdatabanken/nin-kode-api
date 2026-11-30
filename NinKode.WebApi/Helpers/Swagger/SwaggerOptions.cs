@@ -23,12 +23,19 @@ public class SwaggerOptions : IConfigureOptions<SwaggerGenOptions>
 
     private static OpenApiInfo CreateInfoForApiVersion(ApiVersionDescription description)
     {
+        var group = VersionedApiDescriptionCompatibility.PublicGroupName(description.GroupName);
+        var introduction = group switch
+        {
+            "v2.1b" => "Historisk versjon av NiN-kode-API-et. Den eksisterende v2.1b-ruten er beholdt av hensyn til kompatibilitet.",
+            "v3.0-v2026" => "NiN-kode-API-et for v3.0-v2026. Denne versjonen bruker de samme 3.0-dataene som v3.0.",
+            _ => $"Dokumentasjon for NiN-kode-API-et, versjon {group}."
+        };
         var info = new OpenApiInfo
         {
             Title = "NinKode API",
             Version = description.ApiVersion.ToString(),
             Description =
-                $"<i>BuildTime: {NorwayDateTime.Convert(File.GetLastWriteTimeUtc(Assembly.GetExecutingAssembly().Location)):yyyy-MM-dd HH:mm:ss}</i>"
+                $"{introduction}\n\n<i>BuildTime: {NorwayDateTime.Convert(File.GetLastWriteTimeUtc(Assembly.GetExecutingAssembly().Location)):yyyy-MM-dd HH:mm:ss}</i>"
         };
 
         if (description.IsDeprecated)
