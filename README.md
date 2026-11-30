@@ -17,7 +17,9 @@ Populate local database: [Console app readme](./NiN.Console/README.md)
 
 The deprecated `2.1b` version remains available in URL paths and the `api-version` query parameter. After the API versioning library migration, malformed version queries return HTTP 400 instead of using the default version. Unsupported URL versions return HTTP 404 rather than 400, and versioning error response details can differ from the previous library.
 
-The 3.0 controllers also accept the `v3.0-v2026` route and expose it in Swagger. Both 3.0 route versions currently use the same `3.0` data; the new route does not select a separate 2026 dataset.
+Versjonene `v3.0` og `v3.0-v2026` bruker samme databasemodell, men velger hver sin SQLite-database og Excel-rapport. Tilkoblingsstrengene `ConnectionStrings:NiN3` og `ConnectionStrings:NiN3V2026` og filbanene `Rapportfiler:NiN3` og `Rapportfiler:NiN3V2026` kan konfigureres per miljø. Relative rapportbaner er relative til webapiets innholdsrot. Definisjonslenker for koder peker til den valgte API-versjonen.
+
+Inntil 2026-datagrunnlaget er klart, er `databases\nin3kodeapi-2026.db` og `report_data\3_0\nin3_0_v2026.xlsx` kopier av de eksisterende filene. Erstatt dem med de nye filene ved publisering. Begge databasene må foreløpig ha samme skjema og dataversjonen `3.0` i `Versjon.Navn`; API-versjonen er ikke det samme som dataversjonen.
 
 ### Swagger documentation
 

@@ -5,6 +5,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi;
 using NiN.Database;
 using NiN3.Infrastructure.DbContexts;
+using NiN3.Infrastructure.Mapping;
 using NiN3.Infrastructure.Services;
 using NinKode.WebApi.Filters;
 using NinKode.WebApi.Helpers;
@@ -42,14 +43,15 @@ builder.Services.AddCors(options =>
 
 // ef core database
 var connectionString = builder.Configuration.GetConnectionString("Default");
-var nin3ConnectionString = builder.Configuration.GetConnectionString("NiN3");
 if (string.IsNullOrEmpty(connectionString))
     throw new Exception("Could not find ConnectionString 'Default'");
-if (string.IsNullOrEmpty(nin3ConnectionString))
-    throw new Exception("Could not find ConnectionString 'NiN3'");
 
 builder.Services.AddDbContext<NiNDbContext>(o => { o.UseSqlite(connectionString); });
-builder.Services.AddDbContext<NiN3DbContext>(o => { o.UseSqlite(nin3ConnectionString); });
+builder.Services.AddHttpContextAccessor();
+builder.Services.AddScoped<NiN3DataSource>();
+builder.Services.AddDbContext<NiN3DbContext>((services, options) =>
+    options.UseSqlite(services.GetRequiredService<NiN3DataSource>().ConnectionString));
+builder.Services.AddScoped(services => new NiNkodeMapper(services.GetRequiredService<NiN3DataSource>().ApiVersion));
 
 // Adding services nin3
 builder.Services.AddScoped<IRapportService, RapportService>();

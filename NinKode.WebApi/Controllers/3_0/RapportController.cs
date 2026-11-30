@@ -1,5 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using NiN3.Infrastructure.Services;
+using NinKode.WebApi.Helpers;
 
 //using Swashbuckle.AspNetCore.Annotations;
 using System.Text;
@@ -17,12 +18,14 @@ namespace NiN3.WebApi.Controllers
     public class RapportController : ControllerBase
     {
         private readonly IRapportService _rapportService;
-        private readonly IConfiguration _configuration;
+        private readonly NiN3DataSource _dataSource;
+        private readonly IWebHostEnvironment _environment;
 
-        public RapportController(IRapportService rapportService, IConfiguration configuration)
+        public RapportController(IRapportService rapportService, NiN3DataSource dataSource, IWebHostEnvironment environment)
         {
             _rapportService = rapportService;
-            _configuration = configuration;
+            _dataSource = dataSource;
+            _environment = environment;
         }
 
         /// <summary>
@@ -92,16 +95,16 @@ namespace NiN3.WebApi.Controllers
         }*/
 
         /// <summary>
-        /// Henter rapportdata for versjon 3.0.
+        /// Henter Excel-rapporten for den forespurte API-versjonen.
         /// </summary>
-        /// <returns>Excel-filen «nin3_0.xlsx» som en nedlastbar fil.</returns>
+        /// <returns>Den versjonsspesifikke Excel-filen som en nedlastbar fil.</returns>
         [HttpGet("exceldata")]
         [ProducesResponseType(StatusCodes.Status200OK)]
         public IActionResult GetRapportData()
         {
-            string filePath = Path.Combine(Directory.GetCurrentDirectory(), "report_data/3_0", "nin3_0.xlsx");
+            string filePath = Path.Combine(_environment.ContentRootPath, _dataSource.ReportPath);
             byte[] fileBytes = System.IO.File.ReadAllBytes(filePath);
-            return File(fileBytes, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "nin3_0.xlsx");
+            return File(fileBytes, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", Path.GetFileName(filePath));
         }
 
         /// <summary>

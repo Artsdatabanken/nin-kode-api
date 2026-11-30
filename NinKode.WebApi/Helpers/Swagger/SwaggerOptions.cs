@@ -27,7 +27,7 @@ public class SwaggerOptions : IConfigureOptions<SwaggerGenOptions>
         var introduction = group switch
         {
             "v2.1b" => "Historisk versjon av NiN-kode-API-et. Den eksisterende v2.1b-ruten er beholdt av hensyn til kompatibilitet.",
-            "v3.0-v2026" => "NiN-kode-API-et for v3.0-v2026. Denne versjonen bruker de samme 3.0-dataene som v3.0.",
+            "v3.0-v2026" => "NiN-kode-API-et for v3.0-v2026. Versjonen bruker en egen database og Excel-rapport.",
             _ => $"Dokumentasjon for NiN-kode-API-et, versjon {group}."
         };
         var info = new OpenApiInfo

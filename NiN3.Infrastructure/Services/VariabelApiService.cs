@@ -14,14 +14,19 @@ namespace NiN3.Infrastructure.Services
     {
         private readonly NiN3DbContext _context;
         private readonly ILogger<VariabelApiService> _logger;
+        private readonly NiNkodeMapper _kodeMapper;
         private NiN3DbContext inmemorydb;
         private ILogger<VariabelApiService> logger;
         private IMapper _mapper;
 
         public VariabelApiService(NiN3DbContext context, ILogger<VariabelApiService> logger)
+            : this(context, logger, NiNkodeMapper.Instance) { }
+
+        public VariabelApiService(NiN3DbContext context, ILogger<VariabelApiService> logger, NiNkodeMapper kodeMapper)
         {
             _context = context ?? throw new ArgumentNullException(nameof(context));
             _logger = logger ?? throw new ArgumentNullException(nameof(logger));
+            _kodeMapper = kodeMapper ?? throw new ArgumentNullException(nameof(kodeMapper));
         }
 
         public VersjonDto AllCodes(string versjon)
@@ -41,7 +46,7 @@ namespace NiN3.Infrastructure.Services
                 .Select(v => new Versjon { Id = v.Id, Navn = v.Navn, Variabler = v.Variabler })
                 .AsNoTracking()
                 .FirstOrDefault();
-            return NiNkodeMapper.Instance.Map(_versjon);
+            return _kodeMapper.Map(_versjon);
             //return _mapper.Map<VersjonDto>(_versjon);
         }
 
@@ -49,7 +54,7 @@ namespace NiN3.Infrastructure.Services
 
         public KlasseDto GetVariabelKlasse(string kortkode, string versjon) {
             var alleKortkoder = _context.AlleKortkoder.Where(a => a.Kortkode == kortkode && a.Versjon.Navn == versjon).FirstOrDefault();
-            return alleKortkoder != null ? NiNkodeMapper.Instance.Map(alleKortkoder) : null;
+            return alleKortkoder != null ? _kodeMapper.Map(alleKortkoder) : null;
         }
 
         public VariabelDto GetVariabelByKortkode(string kode, string versjon) {
@@ -61,7 +66,7 @@ namespace NiN3.Infrastructure.Services
                 .Include(variabelnavn => variabelnavn.Versjon)
                 .AsNoTracking()
                 .FirstOrDefault();
-            return variabel != null ? NiNkodeMapper.Instance.Map(variabel) : null;
+            return variabel != null ? _kodeMapper.Map(variabel) : null;
         }
 
         public VariabelnavnDto GetVariabelnavnByKortkode(string kode, string versjon)
@@ -97,7 +102,7 @@ namespace NiN3.Infrastructure.Services
                     .ToList();
                 }
             }
-            VariabelnavnDto variabelnavnDto = variabelnavn != null ? NiNkodeMapper.Instance.Map(variabelnavn) : null;
+            VariabelnavnDto variabelnavnDto = variabelnavn != null ? _kodeMapper.Map(variabelnavn) : null;
             // Sort Trinn by Verdi here
             foreach (var variabeltrinn in variabelnavnDto.Variabeltrinn)
             {
@@ -123,7 +128,7 @@ namespace NiN3.Infrastructure.Services
                     .ToList();
             }
 
-            var maaleskalaDto = maaleskala != null ? NiNkodeMapper.Instance.Map(maaleskala) : null;
+            var maaleskalaDto = maaleskala != null ? _kodeMapper.Map(maaleskala) : null;
             maaleskalaDto.Trinn = maaleskalaDto.Trinn.OrderBy(t => t.Verdi).ToList();
             return maaleskalaDto;
         }

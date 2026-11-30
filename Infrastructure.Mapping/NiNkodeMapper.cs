@@ -28,6 +28,14 @@ namespace NiN3.Infrastructure.Mapping
         private IConfiguration _configuration;
         private static readonly NiNkodeMapper instance = new NiNkodeMapper();
         private string _root_url;
+        private readonly string _apiVersion;
+
+        public NiNkodeMapper() : this("v3.0") { }
+
+        public NiNkodeMapper(string apiVersion)
+        {
+            _apiVersion = apiVersion ?? throw new ArgumentNullException(nameof(apiVersion));
+        }
 
         /// <summary>
         /// Gets the singleton instance of the NiNkodeMapper class.
@@ -380,7 +388,7 @@ namespace NiN3.Infrastructure.Mapping
             var kodeDto = new KodeDto()
             {
                 Id = kode,
-                Definisjon = _root_url + $"/v3.0/{typeOrVar}/{GetEndpointnameByLangkode(langkode)}/" + kode,
+                Definisjon = _root_url + $"/{_apiVersion}/{typeOrVar}/{GetEndpointnameByLangkode(langkode)}/" + kode,
             };
             if (langkode != null)
             {
