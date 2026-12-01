@@ -3,7 +3,7 @@ using NinKode.Common.Interfaces;
 
 namespace NinKode.WebApi.Controllers.Initial;
 
-[ApiVersion("2.3")]
+[ApiVersion("2.3", Deprecated = true)]
 [ApiVersion("2.2", Deprecated = true)]
 [ApiVersion("2.1-b", Deprecated = true)]
 [ApiVersion("2.1", Deprecated = true)]

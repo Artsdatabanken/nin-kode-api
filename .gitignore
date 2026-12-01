@@ -366,3 +366,5 @@ NiN3.Infrastructure/NiN3.Infrastructure_BASE_942.csproj
 NiN3.Infrastructure/NiN3.Infrastructure_LOCAL_942.csproj
 NiN3.Infrastructure/NiN3.Infrastructure_REMOTE_942.csproj
 NiN3.Infrastructure/in_data/csvfiles/previous/
+/NinKode.WebApi/databases/nin3kodeapi-2026.db-shm
+/NinKode.WebApi/databases/nin3kodeapi-2026.db-wal

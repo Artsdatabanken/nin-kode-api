@@ -1,11 +1,15 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using NiN3.Infrastructure.Services;
+using NinKode.WebApi.Helpers;
 
 //using Swashbuckle.AspNetCore.Annotations;
 using System.Text;
 
 namespace NiN3.WebApi.Controllers
 {
+    /// <summary>
+    /// Tilbyr endepunkter for å hente rapportdata for versjon 3.0.
+    /// </summary>
     [ApiVersion("3.0")]
     [ApiVersion("3.0-v2026")]
     [ApiController]
@@ -14,15 +18,20 @@ namespace NiN3.WebApi.Controllers
     public class RapportController : ControllerBase
     {
         private readonly IRapportService _rapportService;
-        private readonly IConfiguration _configuration;
+        private readonly NiN3DataSource _dataSource;
+        private readonly IWebHostEnvironment _environment;
 
-        public RapportController(IRapportService rapportService, IConfiguration configuration)
+        public RapportController(IRapportService rapportService, NiN3DataSource dataSource, IWebHostEnvironment environment)
         {
             _rapportService = rapportService;
-            _configuration = configuration;
+            _dataSource = dataSource;
+            _environment = environment;
         }
 
-        
+        /// <summary>
+        /// Henter kodeoversikten for versjon 3.0 som en CSV-fil.
+        /// </summary>
+        /// <returns>En UTF-8-kodet CSV-fil med filnavnet kodeoversikt.csv.</returns>
         [HttpGet("kodeoversikt")]
         [ProducesResponseType(StatusCodes.Status200OK)]
         public IActionResult Kodeoversikt()
@@ -35,6 +44,10 @@ namespace NiN3.WebApi.Controllers
             return File(result, "text/csv; charset=utf-8", "kodeoversikt.csv");            
         }
 
+        /// <summary>
+        /// Laster ned en tabulatordelt CSV-fil med kartleggingsoversikt for versjon 3.0.
+        /// </summary>
+        /// <returns>En CSV-fil kodet som UTF-8 med BOM, med filnavnet «drupalimport_kartleggingsenheter.csv».</returns>
         [HttpGet("drupalimport")]
         [ProducesResponseType(StatusCodes.Status200OK)]
         [ApiExplorerSettings(IgnoreApi = true)]
@@ -81,15 +94,23 @@ namespace NiN3.WebApi.Controllers
             }
         }*/
 
+        /// <summary>
+        /// Henter Excel-rapporten for den forespurte API-versjonen.
+        /// </summary>
+        /// <returns>Den versjonsspesifikke Excel-filen som en nedlastbar fil.</returns>
         [HttpGet("exceldata")]
         [ProducesResponseType(StatusCodes.Status200OK)]
         public IActionResult GetRapportData()
         {
-            string filePath = Path.Combine(Directory.GetCurrentDirectory(), "report_data/3_0", "nin3_0.xlsx");
+            string filePath = Path.Combine(_environment.ContentRootPath, _dataSource.ReportPath);
             byte[] fileBytes = System.IO.File.ReadAllBytes(filePath);
-            return File(fileBytes, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "nin3_0.xlsx");
+            return File(fileBytes, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", Path.GetFileName(filePath));
         }
 
+        /// <summary>
+        /// Henter datoen for dataene.
+        /// </summary>
+        /// <returns>Et HTTP 200-svar med datoen for dataene.</returns>
         [HttpGet("dataDateTime")]
         [ProducesResponseType(StatusCodes.Status200OK)]
         public IActionResult GetDataDate()

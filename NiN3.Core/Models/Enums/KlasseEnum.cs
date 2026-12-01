@@ -2,6 +2,9 @@
 
 namespace NiN3.Core.Models.Enums
 {
+    /// <summary>
+    /// Represents a class category in the NiN classification system.
+    /// </summary>
     public enum KlasseEnum
     {
         //[Description("")]

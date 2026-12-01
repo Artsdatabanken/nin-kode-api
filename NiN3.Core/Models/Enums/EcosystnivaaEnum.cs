@@ -13,9 +13,11 @@ namespace NiN3.Core.Models.Enums
         [EnumMember(Value = "A")]
         [Description("Abiotisk")]
         A,
+
         [EnumMember(Value = "B")]
         [Description("Biotisk")]
         B,
+
         [EnumMember(Value = "C")]
         [Description("Økodiversitet")]
         C
