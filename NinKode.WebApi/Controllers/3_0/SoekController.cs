@@ -9,7 +9,8 @@ namespace NiN3.WebApi.Controllers
     /// Endepunkter for søk i NiN-koder.
     /// </summary>
     [ApiVersion("3.0")]
-    [ApiVersion("3.0-v2026")]
+    [ApiVersion("3.0-v2027")]
+    [ApiVersion("3.0-v2026", Deprecated = true)]
     [ApiController]
     [Route("{version:regex(^v):apiVersion}/soek"), Tags("Søk")]
     public class SoekController : ControllerBase

@@ -326,6 +326,7 @@ NiN-3.0-T-C-PE-NA-MB-TA03-M005-13;høgstaude-fjelleng;TA03-M005-13
 NiN-3.0-T-C-PE-NA-MB-TA03-M005-14;kalkfattig fjell-fukthei;TA03-M005-14
 NiN-3.0-T-C-PE-NA-MB-TA03-M005-15;intermediær til svakt kalkfattig fjell-fukthei;TA03-M005-15
 NiN-3.0-T-C-PE-NA-MB-TA03-M005-16;kalkrik fjell-fukteng;TA03-M005-16
+NiN-3.0-T-C-PE-NA-MB-TA03-M005-17;kalkfattig fukt-leside;TA03-M005-17
 NiN-3.0-T-C-PE-NA-MB-TA04-M005-01;kalkfattig arktisk-alpin grasmark;TA04-M005-01
 NiN-3.0-T-C-PE-NA-MB-TA04-M005-02;intermediær til litt kalkrik arktisk-alpin grasmark;TA04-M005-02
 NiN-3.0-T-C-PE-NA-MB-TA04-M005-03;temmelig til ekstremt kalkrik arktisk-alpin grasmark;TA04-M005-03
@@ -426,9 +427,9 @@ NiN-3.0-T-C-PE-NA-MB-TE03-M005-02;intermediær til sterkt kalkrik åpen sand- og
 NiN-3.0-T-C-PE-NA-MB-TE03-M005-03;intermediær til litt kalkrik åpen stein- og blokk-flomfastmark;TE03-M005-03
 NiN-3.0-T-C-PE-NA-MB-TE03-M005-04;sterkt kalkrik åpen stein- og blokk-flomfastmark;TE03-M005-04
 NiN-3.0-T-C-PE-NA-MB-TE04-M005-01;langvarig oversvømt flommark;TE04-M005-01
-NiN-3.0-T-C-PE-NA-MB-TE05-M005-01;kalkfattig oppfrysingsmark;TE05-M005-01
 NiN-3.0-T-C-PE-NA-MB-TE05-M005-02;intermediær til litt kalkrik oppfrysingsmark;TE05-M005-02
 NiN-3.0-T-C-PE-NA-MB-TE05-M005-03;sterkt kalkrik oppfrysingsmark;TE05-M005-03
+NiN-3.0-T-C-PE-NA-MB-TE05-M005-01;kalkfattig oppfrysingsmark;TE05-M005-01
 NiN-3.0-T-C-PE-NA-MB-TE06-M005-01;beskyttet til litt eksponert marin driftvoll;TE06-M005-01
 NiN-3.0-T-C-PE-NA-MB-TE06-M005-02;svært til ekstremt eksponert marin driftvoll;TE06-M005-02
 NiN-3.0-T-C-PE-NA-MB-TE06-M005-03;brakkvannsdriftvoll;TE06-M005-03
@@ -482,15 +483,15 @@ NiN-3.0-T-C-PE-NA-MB-TG01-M005-31;udifferensiert historisk silt- og leirskred;TG
 NiN-3.0-T-C-PE-NA-MB-TG01-M005-32;skogsmarkspreget historisk silt- og leirskred;TG01-M005-32
 NiN-3.0-T-C-PE-NA-MB-TG01-M005-33;udifferensiert historisk skred av sand og grus;TG01-M005-33
 NiN-3.0-T-C-PE-NA-MB-TG01-M005-34;skogsmarkspreget historisk skred av sand og grus;TG01-M005-34
-NiN-3.0-T-C-PE-NA-MB-TG01-M005-35;historisk steinskred;TG01-M005-35
+NiN-3.0-T-C-PE-NA-MB-TG01-M005-35;udifferensiert historisk steinskred;TG01-M005-35
 NiN-3.0-T-C-PE-NA-MB-TG01-M005-36;skogsmarkspreget historisk steinskred;TG01-M005-36
-NiN-3.0-T-C-PE-NA-MB-TG01-M005-37;historisk jordskred;TG01-M005-37
+NiN-3.0-T-C-PE-NA-MB-TG01-M005-37;udifferensiert historisk jordskred;TG01-M005-37
 NiN-3.0-T-C-PE-NA-MB-TG01-M005-38;snøleiepreget historisk jordskred;TG01-M005-38
 NiN-3.0-T-C-PE-NA-MB-TG01-M005-39;skogsmarkspreget historisk jordskred;TG01-M005-39
 NiN-3.0-T-C-PE-NA-MB-TG01-M005-40;synkehull i permafrost;TG01-M005-40
 NiN-3.0-T-C-PE-NA-MB-TG01-M005-41;flomskredmateriale;TG01-M005-41
 NiN-3.0-T-C-PE-NA-MB-TH01-M005-01;kalkfattig avskoget bærlynghei;TH01-M005-01
-NiN-3.0-T-C-PE-NA-MB-TH01-M005-02;intermediær til litt kalkrik bærlynghei;TH01-M005-02
+NiN-3.0-T-C-PE-NA-MB-TH01-M005-02;intermediær til litt kalkrik avskoget bærlynghei;TH01-M005-02
 NiN-3.0-T-C-PE-NA-MB-TH01-M005-03;klart kalkrik avskoget bærlynghei;TH01-M005-03
 NiN-3.0-T-C-PE-NA-MB-TH01-M005-04;kalkfattig avskoget lynghei;TH01-M005-04
 NiN-3.0-T-C-PE-NA-MB-TH01-M005-05;intermediær til litt kalkrik avskoget lynghei;TH01-M005-05
@@ -498,11 +499,12 @@ NiN-3.0-T-C-PE-NA-MB-TH01-M005-06;klart kalkrik avskoget lynghei;TH01-M005-06
 NiN-3.0-T-C-PE-NA-MB-TH01-M005-07;kalkfattig avskoget lavhei;TH01-M005-07
 NiN-3.0-T-C-PE-NA-MB-TH01-M005-08;intermediær til litt kalkrik avskoget lavhei;TH01-M005-08
 NiN-3.0-T-C-PE-NA-MB-TH01-M005-09;klart kalkrik avskoget lavhei;TH01-M005-09
-NiN-3.0-T-C-PE-NA-MB-TH01-M005-10;avskoget storbregne-fjelleng;TH01-M005-10
-NiN-3.0-T-C-PE-NA-MB-TH01-M005-11;avskoget høgstaude-fjelleng;TH01-M005-11
-NiN-3.0-T-C-PE-NA-MB-TH01-M005-12;avskoget kalkfattig fjell-fukthei;TH01-M005-12
-NiN-3.0-T-C-PE-NA-MB-TH01-M005-13;avskoget intermediær til svakt kalkfattig fjell-fukthei;TH01-M005-13
-NiN-3.0-T-C-PE-NA-MB-TH01-M005-14;avskoget kalkrik fjell-fukteng;TH01-M005-14
+NiN-3.0-T-C-PE-NA-MB-TH01-M005-10;avskoget storbregne-eng;TH01-M005-10
+NiN-3.0-T-C-PE-NA-MB-TH01-M005-11;avskoget høgstaude-eng;TH01-M005-11
+NiN-3.0-T-C-PE-NA-MB-TH01-M005-12;kalkfattig avskoget lyng-fukthei;TH01-M005-12
+NiN-3.0-T-C-PE-NA-MB-TH01-M005-13;intermediær til litt kalkrik avskoget lyng-fukthei;TH01-M005-13
+NiN-3.0-T-C-PE-NA-MB-TH01-M005-14;klart kalkrik avskoget lyng-fukthei;TH01-M005-14
+NiN-3.0-T-C-PE-NA-MB-TH01-M005-15;kalkfattig avskoget bærlyng-fukthei;TH01-M005-15
 NiN-3.0-T-C-PE-NA-MB-TI01-M005-01;grøftet eller markforstyrret klart endret friskere ikke-kalkrik skog;TI01-M005-01
 NiN-3.0-T-C-PE-NA-MB-TI01-M005-02;grøftet eller markforstyrret klart endret friskere kalkskog;TI01-M005-02
 NiN-3.0-T-C-PE-NA-MB-TI01-M005-03;grøftet eller markforstyrret klart endret tørrere ikke-kalkrik skog;TI01-M005-03
@@ -558,9 +560,10 @@ NiN-3.0-T-C-PE-NA-MB-TL01-M005-05;intermediær til litt kalkrik, intermediær ti
 NiN-3.0-T-C-PE-NA-MB-TL01-M005-06;sterkt kalkrik, intermediær til tørkeutsatt ny eng med semi-naturlig preg;TL01-M005-06
 NiN-3.0-T-C-PE-NA-MB-TL01-M005-07;intermediær til litt kalkrik frisk ny eng med semi-naturlig preg med klar kildevannspåvirkning;TL01-M005-07
 NiN-3.0-T-C-PE-NA-MB-TL01-M005-08;sterkt kalkrik frisk ny eng med semi-naturlig preg med klar kildevannspåvirkning;TL01-M005-08
-NiN-3.0-T-C-PE-NA-MB-TM01-M005-01;hard sterkt endret fastmark av lite modifisert substrat;TM01-M005-01
+NiN-3.0-T-C-PE-NA-MB-TM01-M005-01;sterkt endret fast fjell;TM01-M005-01
 NiN-3.0-T-C-PE-NA-MB-TM01-M005-02;hulrom i hard sterkt endret fastmark;TM01-M005-02
 NiN-3.0-T-C-PE-NA-MB-TM01-M005-03;hard sterkt endret fastmark av sterkt modifisert eller endret substrat;TM01-M005-03
+NiN-3.0-T-C-PE-NA-MB-TM01-M005-04;hard sterkt endret fastmark av stein og blokker;TM01-M005-04
 NiN-3.0-T-C-PE-NA-MB-TM02-M005-01;ny hard fastmark på tørrlagt innsjøbunn;TM02-M005-01
 NiN-3.0-T-C-PE-NA-MB-TM02-M005-02;ny hard fastmark på tørrlagt elvebunn;TM02-M005-02
 NiN-3.0-T-C-PE-NA-MB-TM03-M005-01;sterkt endret fastmark med dekke av jord eller blandet sediment;TM03-M005-01
@@ -597,8 +600,8 @@ NiN-3.0-T-C-PE-NA-MB-VA01-M005-04;litt kalkfattig til svakt intermediært nedre 
 NiN-3.0-T-C-PE-NA-MB-VA01-M005-05;sterkt intermediær til litt kalkrik mykmatte til øvre fastmatte;VA01-M005-05
 NiN-3.0-T-C-PE-NA-MB-VA01-M005-06;sterkt intermediær til litt kalkrikt nedre tuenivå;VA01-M005-06
 NiN-3.0-T-C-PE-NA-MB-VA01-M005-07;temmelig kalkrik mykmatte til øvre fastmatte;VA01-M005-07
-NiN-3.0-T-C-PE-NA-MB-VA01-M005-08;temmelig til ekstremt kalkrikt nedre tuenivå;VA01-M005-08
 NiN-3.0-T-C-PE-NA-MB-VA01-M005-09;ekstremt kalkrik mykmatte til øvre fastmatte;VA01-M005-09
+NiN-3.0-T-C-PE-NA-MB-VA01-M005-08;temmelig til ekstremt kalkrikt nedre tuenivå;VA01-M005-08
 NiN-3.0-T-C-PE-NA-MB-VA01-M005-10;temmelig til svært kalkfattig mattenivå i myrkant;VA01-M005-10
 NiN-3.0-T-C-PE-NA-MB-VA01-M005-11;temmelig til svært kalkfattig tuenivå i myrkant;VA01-M005-11
 NiN-3.0-T-C-PE-NA-MB-VA01-M005-12;litt kalkfattig til svakt intermediært mattenivå i myrkant;VA01-M005-12
@@ -609,6 +612,9 @@ NiN-3.0-T-C-PE-NA-MB-VA01-M005-16;temmelig kalkrikt mattenivå i myrkant;VA01-M0
 NiN-3.0-T-C-PE-NA-MB-VA01-M005-17;ekstremt kalkrikt mattenivå i myrkant;VA01-M005-17
 NiN-3.0-T-C-PE-NA-MB-VA01-M005-18;temmelig til ekstremt kalkrikt nedre tuenivå i myrkant;VA01-M005-18
 NiN-3.0-T-C-PE-NA-MB-VA01-M005-19;kalkrikt mattenivå i myrkant med saltpåvirkning;VA01-M005-19
+NiN-3.0-T-C-PE-NA-MB-VA02-M005-01;kalkfattigtil svakt intermediær grunn våtmark;VA02-M005-01
+NiN-3.0-T-C-PE-NA-MB-VA02-M005-02;sterkt intermediær til litt kalkrik grunn våtmark;VA02-M005-02
+NiN-3.0-T-C-PE-NA-MB-VA02-M005-03;temmelig til ekstremt kalkrik grunn våtmark;VA02-M005-03
 NiN-3.0-T-C-PE-NA-MB-VB01-M005-01;svært til temmelig kalkfattig myr- og sumpskogsmark;VB01-M005-01
 NiN-3.0-T-C-PE-NA-MB-VB01-M005-02;litt kalkfattig til svakt intermediær kildesumpskogsmark, myr- og sumpskogsmark;VB01-M005-02
 NiN-3.0-T-C-PE-NA-MB-VB01-M005-03;sterkt intermediær til litt kalkrik kildesumpskogsmark, myr- og sumpskogsmark;VB01-M005-03
