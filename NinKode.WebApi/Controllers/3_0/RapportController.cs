@@ -11,7 +11,8 @@ namespace NiN3.WebApi.Controllers
     /// Tilbyr endepunkter for å hente rapportdata for versjon 3.0.
     /// </summary>
     [ApiVersion("3.0")]
-    [ApiVersion("3.0-v2026")]
+    [ApiVersion("3.0-v2027")]
+    [ApiVersion("3.0-v2026", Deprecated = true)]
     [ApiController]
     //[Route("v3.0/rapporter"), Tags("Rapporter")]
     [Route("{version:regex(^v):apiVersion}/rapporter"), Tags("Rapporter")]

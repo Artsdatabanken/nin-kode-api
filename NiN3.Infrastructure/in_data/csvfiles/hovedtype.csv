@@ -37,6 +37,7 @@ FL-A07;bresjødelta;A;0;07;FL-A
 FL-A08;spylefelt;A;0;08;FL-A
 FL-A09;spylerenne;A;0;09;FL-A
 FL-A10;tunneldal;A;0;10;FL-A
+FL-A11;randås;A;0;11;FL-A
 FL-B01;korallrev;B;0;01;FL-B
 FL-C01;flomkanal fra bresjøtapping;C;0;01;FL-C
 FL-C02;flombanke fra bresjøtapping;C;0;02;FL-C
@@ -131,7 +132,7 @@ FL-L07;snøskredformer;L;0;07;FL-L
 FL-L08;talus;L;0;08;FL-L
 FL-L09;talusvoll;L;0;09;FL-L
 FL-L10;undersjøiske skredformer;L;0;10;FL-L
-FL-M01;havbunnskanal;M;|;01;FL-M
+FL-M01;havbunnskanal;M;0;01;FL-M
 FL-M02;konturitt;M;0;02;FL-M
 FL-M03;havbunnssedimentbanke;M;0;03;FL-M
 FL-M04;strømgrop;M;0;04;FL-M
@@ -192,12 +193,15 @@ IB-N01;reguleringsbasseng;N;0;01;IB-N
 IB-N02;sedimentbunn-basseng;N;0;02;IB-N
 IB-N03;fastfjellsbasseng;N;0;03;IB-N
 IB-N04;basseng i nytt materiale;N;0;04;IB-N
+LA-I;-;I;0;-;LA-I
 LA-I01;innlandsås- og fjellandskap;I;0;01;LA-I
 LA-I02;innlandsdallandskap;I;0;02;LA-I
 LA-I03;innlandsslettelandskap;I;0;03;LA-I
+LA-K;-;K;0;-;LA-K
 LA-K01;kystås- og kystfjellandskap;K;0;01;LA-K
 LA-K02;fjordlandskap;K;0;02;LA-K
 LA-K03;kystslettelandskap;K;0;03;LA-K
+LA-M;-;M;0;-;LA-M
 LA-M01;marine ås- og fjellandskap;M;0;01;LA-M
 LA-M02;marine dallandskap;M;0;02;LA-M
 LA-M03;marine sletter;M;0;03;LA-M
@@ -209,7 +213,7 @@ LI-FS05;dødt organisk materiale i ferskvann;FS;0;05;LI-FS
 LI-FS06;syntetiske livsmedier i ferskvann;FS;0;06;LI-FS
 LI-FU01;substratfrie livsmedier i ferskvann;FU;0;01;LI-FU
 LI-MS01;hardbunn i marine systemer;MS;0;01;LI-MS
-LI-MS02;bløtbunni marine systemer;MS;0;02;LI-MS
+LI-MS02;bløtbunn i marine systemer;MS;0;02;LI-MS
 LI-MS03;biogene karbonatsubstrater fra døde organismer i marine systemer;MS;0;03;LI-MS
 LI-MS04;levende organismer med karbonatsubstrater i marine systemer;MS;0;04;LI-MS
 LI-MS05;levende marine planter;MS;0;05;LI-MS
@@ -372,6 +376,7 @@ NA-TO02;oppdyrket mark med semi-naturlig engpreg;T;O;02;NA-T
 NA-TO03;oppdyrket varig eng;T;O;03;NA-T
 NA-TO04;upløyd jordbruksmark med intensivt hevdpreg;T;O;04;NA-T
 NA-VA01;åpen jordvannsmyr;V;A;01;NA-V
+NA-VA02;åpen grunn våtmark;V;A;02;NA-V
 NA-VB01;myr- og sumpskogsmark;V;B;01;NA-V
 NA-VC01;åpen nedbørsmyr;V;C;01;NA-V
 NA-VC02;torvmarkskilde;V;C;02;NA-V

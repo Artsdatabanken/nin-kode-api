@@ -16,6 +16,7 @@ public sealed class NiN3DataSource
         var key = version switch
         {
             var v when v == new ApiVersion(3, 0) => "NiN3",
+            var v when v == new ApiVersion(3, 0, "v2027") => "NiN3",
             var v when v == new ApiVersion(3, 0, "v2026") => "NiN3V2026",
             _ => throw new InvalidOperationException($"Ingen NiN3-datakilde er konfigurert for API-versjon '{version}'.")
         };

@@ -37,9 +37,9 @@ NiN-3.0-T-C-PE-NA-VM-FB01-12;F;B;01;12;svært kalkrike lagdelte innsjø-vannmass
 NiN-3.0-T-C-PE-NA-VM-FB01-13;F;B;01;13;svært kalkfattige og klare lagdelte innsjø-vannmassesystemer med komplekst fiskesamfunn;FB01-13
 NiN-3.0-T-C-PE-NA-VM-FB01-14;F;B;01;14;svært kalkfattige og humøse lagdelte innsjø-vannmassesystemer med komplekst fiskesamfunn;FB01-14
 NiN-3.0-T-C-PE-NA-VM-FB01-15;F;B;01;15;noe kalkfattige og klare lagdelte innsjø-vannmassesystemer med komplekst fiskesamfunn;FB01-15
-NiN-3.0-T-C-PE-NA-VM-FB01-16;F;B;01;16;noe kalkfattige og humøse lagdelte innsjø-vannmassesystemer med komplekst fiskesamfunn;FB01-16
 NiN-3.0-T-C-PE-NA-VM-FB01-17;F;B;01;17;moderat kalkrike lagdelte innsjø-vannmassesystemer med komplekst fiskesamfunn;FB01-17
 NiN-3.0-T-C-PE-NA-VM-FB01-18;F;B;01;18;svært kalkrike lagdelte innsjø-vannmassesystemer med komplekst fiskesamfunn;FB01-18
+NiN-3.0-T-C-PE-NA-VM-FB01-16;F;B;01;19;noe kalkfattige og humøse lagdelte innsjø-vannmassesystemer med komplekst fiskesamfunn;FB01-16
 NiN-3.0-T-C-PE-NA-VM-FB02-01;F;B;02;01;svært kalkfattige og klare grunne innsjø-vannmassesystemer med enkelt fiskesamfunn;FB02-01
 NiN-3.0-T-C-PE-NA-VM-FB02-02;F;B;02;02;svært kalkfattige og humøse grunne innsjø-vannmassesystemer med enkelt fiskesamfunn;FB02-02
 NiN-3.0-T-C-PE-NA-VM-FB02-03;F;B;02;03;noe kalkfattige og klare grunne innsjø-vannmassesystemer med enkelt fiskesamfunn;FB02-03
@@ -55,9 +55,9 @@ NiN-3.0-T-C-PE-NA-VM-FB02-12;F;B;02;12;svært kalkrike grunne innsjø-vannmasses
 NiN-3.0-T-C-PE-NA-VM-FB02-13;F;B;02;13;svært kalkfattige og klare grunne innsjø-vannmassesystemer med komplekst fiskesamfunn;FB02-13
 NiN-3.0-T-C-PE-NA-VM-FB02-14;F;B;02;14;svært kalkfattige og humøse grunne innsjø-vannmassesystemer med komplekst fiskesamfunn;FB02-14
 NiN-3.0-T-C-PE-NA-VM-FB02-15;F;B;02;15;noe kalkfattige og klare grunne innsjø-vannmassesystemer med komplekst fiskesamfunn;FB02-15
-NiN-3.0-T-C-PE-NA-VM-FB02-16;F;B;02;16;noe kalkfattige og humøse grunne innsjø-vannmassesystemer med komplekst fiskesamfunn;FB02-16
 NiN-3.0-T-C-PE-NA-VM-FB02-17;F;B;02;17;moderat kalkrike grunne innsjø-vannmassesystemer med komplekst fiskesamfunn;FB02-17
 NiN-3.0-T-C-PE-NA-VM-FB02-18;F;B;02;18;svært kalkrike grunne innsjø-vannmassesystemer med komplekst fiskesamfunn;FB02-18
+NiN-3.0-T-C-PE-NA-VM-FB02-16;F;B;02;19;noe kalkfattige og humøse grunne innsjø-vannmassesystemer med komplekst fiskesamfunn;FB02-16
 NiN-3.0-T-C-PE-NA-VM-FB03-01;F;B;03;01;elvevannmassesystemer uten fisk;FB03-01
 NiN-3.0-T-C-PE-NA-VM-FB03-02;F;B;03;02;elvevannmassesystemer med fisk;FB03-02
 NiN-3.0-T-C-PE-NA-VM-FC01-01;F;C;01;01;kalkfattige turbide bresjø-vannmassesystemer;FC01-01
@@ -307,6 +307,7 @@ NiN-3.0-T-C-PE-NA-MB-IA01-01;I;A;01;01;varig snø;IA01-01
 NiN-3.0-T-C-PE-NA-MB-IA01-02;I;A;01;02;jevn breoverflate;IA01-02
 NiN-3.0-T-C-PE-NA-MB-IA01-03;I;A;01;03;kryokonitt-preget breoverflate;IA01-03
 NiN-3.0-T-C-PE-NA-MB-IA01-04;I;A;01;04;snø- og issystemer på havis;IA01-04
+NiN-3.0-T-C-PE-LA-0-K001-001;K;0;01;001;kystås- og kystfjellandskap;K01-001
 NiN-3.0-T-C-PE-LA-0-K002-001;K;0;02;001;åpent fjordlandskap;K02-001
 NiN-3.0-T-C-PE-LA-0-K002-002;K;0;02;002;åpent fjordlandskap med bygd/bebyggelse;K02-002
 NiN-3.0-T-C-PE-LA-0-K002-003;K;0;02;003;åpent fjordlandskap med bygd/bebyggelse og jordbruk;K02-003
@@ -915,8 +916,9 @@ NiN-3.0-T-C-PE-NA-MB-TA03-11;T;A;03;11;ekstremt kalkrik og saltanriket fjell-lav
 NiN-3.0-T-C-PE-NA-MB-TA03-12;T;A;03;12;storbregne-fjelleng;TA03-12
 NiN-3.0-T-C-PE-NA-MB-TA03-13;T;A;03;13;høgstaude-fjelleng;TA03-13
 NiN-3.0-T-C-PE-NA-MB-TA03-14;T;A;03;14;kalkfattig fjell-fukthei;TA03-14
-NiN-3.0-T-C-PE-NA-MB-TA03-15;T;A;03;15;intermediær til svakt kalkfattig fjell-fukthei;TA03-15
+NiN-3.0-T-C-PE-NA-MB-TA03-15;T;A;03;15;intermediær til litt klalkrik fjell-fukthei;TA03-15
 NiN-3.0-T-C-PE-NA-MB-TA03-16;T;A;03;16;kalkrik fjell-fukteng;TA03-16
+NiN-3.0-T-C-PE-NA-MB-TA03-17;T;A;03;17;kalkfattig fukt-leside;TA03-17
 NiN-3.0-T-C-PE-NA-MB-TA04-01;T;A;04;01;kalkfattig arktisk-alpin grasmark;TA04-01
 NiN-3.0-T-C-PE-NA-MB-TA04-02;T;A;04;02;intermediær til litt kalkrik arktisk-alpin grasmark;TA04-02
 NiN-3.0-T-C-PE-NA-MB-TA04-03;T;A;04;03;temmelig til ekstremt kalkrik arktisk-alpin grasmark;TA04-03
@@ -1123,7 +1125,7 @@ NiN-3.0-T-C-PE-NA-MB-TG01-49;T;G;01;49;skogsmarkspreget historisk jordskred;TG01
 NiN-3.0-T-C-PE-NA-MB-TG01-50;T;G;01;50;synkehull i permafrost;TG01-50
 NiN-3.0-T-C-PE-NA-MB-TG01-51;T;G;01;51;flomskredmateriale;TG01-51
 NiN-3.0-T-C-PE-NA-MB-TH01-01;T;H;01;01;kalkfattig avskoget bærlynghei;TH01-01
-NiN-3.0-T-C-PE-NA-MB-TH01-02;T;H;01;02;intermediær til litt kalkrik bærlynghei;TH01-02
+NiN-3.0-T-C-PE-NA-MB-TH01-02;T;H;01;02;intermediær til litt kalkrik avskoget bærlynghei;TH01-02
 NiN-3.0-T-C-PE-NA-MB-TH01-03;T;H;01;03;klart kalkrik avskoget bærlynghei;TH01-03
 NiN-3.0-T-C-PE-NA-MB-TH01-04;T;H;01;04;kalkfattig avskoget lynghei;TH01-04
 NiN-3.0-T-C-PE-NA-MB-TH01-05;T;H;01;05;intermediær til litt kalkrik avskoget lynghei;TH01-05
@@ -1131,11 +1133,12 @@ NiN-3.0-T-C-PE-NA-MB-TH01-06;T;H;01;06;klart kalkrik avskoget lynghei;TH01-06
 NiN-3.0-T-C-PE-NA-MB-TH01-07;T;H;01;07;kalkfattig avskoget lavhei;TH01-07
 NiN-3.0-T-C-PE-NA-MB-TH01-08;T;H;01;08;intermediær til litt kalkrik avskoget lavhei;TH01-08
 NiN-3.0-T-C-PE-NA-MB-TH01-09;T;H;01;09;klart kalkrik avskoget lavhei;TH01-09
-NiN-3.0-T-C-PE-NA-MB-TH01-10;T;H;01;10;avskoget storbregne-fjelleng;TH01-10
-NiN-3.0-T-C-PE-NA-MB-TH01-11;T;H;01;11;avskoget høgstaude-fjelleng;TH01-11
-NiN-3.0-T-C-PE-NA-MB-TH01-12;T;H;01;12;avskoget kalkfattig fjell-fukthei;TH01-12
-NiN-3.0-T-C-PE-NA-MB-TH01-13;T;H;01;13;avskoget intermediær til svakt kalkfattig fjell-fukthei;TH01-13
-NiN-3.0-T-C-PE-NA-MB-TH01-14;T;H;01;14;avskoget kalkrik fjell-fukteng;TH01-14
+NiN-3.0-T-C-PE-NA-MB-TH01-10;T;H;01;10;avskoget storbregne-eng;TH01-10
+NiN-3.0-T-C-PE-NA-MB-TH01-11;T;H;01;11;avskoget høgstaude-eng;TH01-11
+NiN-3.0-T-C-PE-NA-MB-TH01-12;T;H;01;12;kalkfattig avskoget lyng-fukthei;TH01-12
+NiN-3.0-T-C-PE-NA-MB-TH01-13;T;H;01;13;intermediær til litt kalkrik avskoget lyng-fukthei;TH01-13
+NiN-3.0-T-C-PE-NA-MB-TH01-14;T;H;01;14;klart kalkrik avskoget lyng-fukthei;TH01-14
+NiN-3.0-T-C-PE-NA-MB-TH01-15;T;H;01;15;kalkfattig avskoget bærlyng-fukthei;TH01-15
 NiN-3.0-T-C-PE-NA-MB-TI01-01;T;I;01;01;grøftet eller markforstyrret klart endret friskere ikke-kalkrik skog;TI01-01
 NiN-3.0-T-C-PE-NA-MB-TI01-02;T;I;01;02;grøftet eller markforstyrret klart endret friskere kalkskog;TI01-02
 NiN-3.0-T-C-PE-NA-MB-TI01-03;T;I;01;03;grøftet eller markforstyrret klart endret tørrere ikke-kalkrik skog;TI01-03
@@ -1192,9 +1195,10 @@ NiN-3.0-T-C-PE-NA-MB-TL01-05;T;L;01;05;intermediær til litt kalkrik, intermedi�
 NiN-3.0-T-C-PE-NA-MB-TL01-06;T;L;01;06;sterkt kalkrik, intermediær til tørkeutsatt ny eng med semi-naturlig preg;TL01-06
 NiN-3.0-T-C-PE-NA-MB-TL01-07;T;L;01;07;intermediær til litt kalkrik frisk ny eng med semi-naturlig preg med klar kildevannspåvirkning;TL01-07
 NiN-3.0-T-C-PE-NA-MB-TL01-08;T;L;01;08;sterkt kalkrik frisk ny eng med semi-naturlig preg med klar kildevannspåvirkning;TL01-08
-NiN-3.0-T-C-PE-NA-MB-TM01-01;T;M;01;01;hard sterkt endret fastmark av lite modifisert substrat;TM01-01
+NiN-3.0-T-C-PE-NA-MB-TM01-01;T;M;01;01;sterkt endret fast fjell;TM01-01
 NiN-3.0-T-C-PE-NA-MB-TM01-02;T;M;01;02;hulrom i hard sterkt endret fastmark;TM01-02
 NiN-3.0-T-C-PE-NA-MB-TM01-03;T;M;01;03;hard sterkt endret fastmark av sterkt modifisert eller endret substrat;TM01-03
+NiN-3.0-T-C-PE-NA-MB-TM01-04;T;M;01;04;hard sterkt endret fastmark av stein og blokker;TM01-04
 NiN-3.0-T-C-PE-NA-MB-TM02-01;T;M;02;01;ny hard fastmark på tørrlagt innsjøbunn;TM02-01
 NiN-3.0-T-C-PE-NA-MB-TM02-02;T;M;02;02;ny hard fastmark på tørrlagt elvebunn;TM02-02
 NiN-3.0-T-C-PE-NA-MB-TM03-01;T;M;03;01;sterkt endret fastmark med dekke av jord eller blandet sediment;TM03-01
@@ -1285,6 +1289,7 @@ NiN-3.0-T-C-LI-0-0-TS011-02;TS;0;11;02;fuglegjødsel;TS11-02
 NiN-3.0-T-C-LI-0-0-TS012-01;TS;0;12;01;syntetiske livsmedier på land;TS12-01
 NiN-3.0-T-C-LI-0-0-TU001-01;TU;0;01;01;snø;TU01-01
 NiN-3.0-T-C-LI-0-0-TU001-02;TU;0;01;02;is;TU01-02
+NiN-3.0-T-C-LI-0-0-TU002-01;TU;0;02;01;luft;TU02-01
 NiN-3.0-T-C-PE-NA-MB-VA01-01;V;A;01;01;temmelig til svært kalkfattig mykmatte;VA01-01
 NiN-3.0-T-C-PE-NA-MB-VA01-02;V;A;01;02;temmelig til svært kalkfattig nedre fastmatte;VA01-02
 NiN-3.0-T-C-PE-NA-MB-VA01-03;V;A;01;03;temmelig til svært kalkfattig øvre fastmatte;VA01-03
@@ -1317,6 +1322,9 @@ NiN-3.0-T-C-PE-NA-MB-VA01-29;V;A;01;29;temmelig til ekstremt kalkrikt nedre tuen
 NiN-3.0-T-C-PE-NA-MB-VA01-30;V;A;01;30;intermediær til litt kalkrik kildemyr;VA01-30
 NiN-3.0-T-C-PE-NA-MB-VA01-31;V;A;01;31;temmelig kalkrik kildemyr;VA01-31
 NiN-3.0-T-C-PE-NA-MB-VA01-32;V;A;01;32;kalkrikt mattenivå i myrkant med saltpåvirkning;VA01-32
+NiN-3.0-T-C-PE-NA-MB-VA02-01;V;A;02;01;kalkfattigtil svakt intermediær grunn våtmark;VA02-01
+NiN-3.0-T-C-PE-NA-MB-VA02-02;V;A;02;02;sterkt intermediær til litt kalkrik grunn våtmark;VA02-02
+NiN-3.0-T-C-PE-NA-MB-VA02-03;V;A;02;03;temmelig til ekstremt kalkrik grunn våtmark;VA02-03
 NiN-3.0-T-C-PE-NA-MB-VB01-01;V;B;01;01;svært til temmelig kalkfattig myr- og sumpskogsmatte;VB01-01
 NiN-3.0-T-C-PE-NA-MB-VB01-02;V;B;01;02;svært til temmelig kalkfattig myr- og sumpskogstue;VB01-02
 NiN-3.0-T-C-PE-NA-MB-VB01-03;V;B;01;03;litt kalkfattig til svakt intermediær myr- og sumpskogsmatte;VB01-03
@@ -1325,8 +1333,8 @@ NiN-3.0-T-C-PE-NA-MB-VB01-05;V;B;01;05;sterkt intermediær til litt kalkrik myr-
 NiN-3.0-T-C-PE-NA-MB-VB01-06;V;B;01;06;sterkt intermediær til litt kalkrik myr- og sumpskogstue;VB01-06
 NiN-3.0-T-C-PE-NA-MB-VB01-07;V;B;01;07;temmelig til ekstremt kalkrik myr- og sumpskogsmatte;VB01-07
 NiN-3.0-T-C-PE-NA-MB-VB01-08;V;B;01;08;temmelig til ekstremt kalkrik myr- og sumpskogstue;VB01-08
-NiN-3.0-T-C-PE-NA-MB-VB01-09;V;B;01;09;litt kalkfattig til svakt intermediær kildesumpskogsmark;VB01-09
-NiN-3.0-T-C-PE-NA-MB-VB01-10;V;B;01;10;sterkt intermediær til litt kalkrik kildesumpskogsmark;VB01-10
+NiN-3.0-T-C-PE-NA-MB-VB01-09;V;B;01;09;svakt intermediær til litt kalkrik kildesumpskogsmark;VB01-09
+NiN-3.0-T-C-PE-NA-MB-VB01-10;V;B;01;10;temmelig kildesumpskogsmark;VB01-10
 NiN-3.0-T-C-PE-NA-MB-VC01-01;V;C;01;01;nedbørsmyr-mykmatte;VC01-01
 NiN-3.0-T-C-PE-NA-MB-VC01-02;V;C;01;02;nedre nedbørsmyr-fastmatte;VC01-02
 NiN-3.0-T-C-PE-NA-MB-VC01-03;V;C;01;03;øvre nedbørsmyr-fastmatte;VC01-03

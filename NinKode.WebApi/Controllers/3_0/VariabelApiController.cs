@@ -12,7 +12,8 @@ namespace NiN3.WebApi.Controllers
     /// Tilbyr API-endepunkter for å hente variabelkoder, klasser, variabelnavn og måleskalaer for versjon 3.0.
     /// </summary>
     [ApiVersion("3.0")]
-    [ApiVersion("3.0-v2026")]
+    [ApiVersion("3.0-v2027")]
+    [ApiVersion("3.0-v2026", Deprecated = true)]
     [ApiController]
     [Route("{version:regex(^v):apiVersion}/variabler"), Tags("Variabelkoder")]
     public class VariabelApiController : Controller

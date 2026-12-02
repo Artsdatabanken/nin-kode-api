@@ -25,3 +25,166 @@ Versjon;Tidspunkt;Beskrivelse
 3.0;20240530;M005, kartleggingsenheter, duplikate (5 objekter) (#115)
 3.0;20240530;M020, kartleggingsenheter, duplikate (11 objekter) (#116)
 3.0;20240530;Variabelnavn LM-HR og MO-IM/SH hadde duplikate langkoder (#119)
+3.0;20241115;FL-J03: rettet opp Hogback, var kommet noen feil inn i kodeleddene.
+3.0;20241115;SA-AA,SA-FA,SA-HA: la inn nye variabler SA-AA, SA-FA, SA-HA. 
+3.0;20241115;NA-OB01: rettet kodeledd 6 fra NB til MB
+3.0;20241115;M020/M020kode: endret M020/M020kode fra 3 til 4 for å matche M020navn og aggregering til M050. 
+3.0;20241120;: Endret funksjon i M005-kode, M020-kode og M050-kode for å generere koder når en grunntype "nesten alltid" skal inngå i kartleggingsenheten (eks: M020 = 01* gir M020-kode = NiN3.0-x-x-x-M020-01)
+3.0;20241120;FA02-(01-05): endret til stor bokstav i definisjonsgrunnlag:  [VT_0Ab] ->  [VT_0AB]
+3.0;20241120;FA02-17: rettet definisjonsgrunnlag fra KA_w til KA_abcdefghij
+3.0;20241120;FA02-17: rettet definisjonsgrunnlag fra KA_w til KA_abcdefghij
+3.0;20241120;LI-MS02: rettet duplikat av langkode og kortkode for to grunntyper i samme hovedtype
+3.0;20241122;LM-VM: rettet feil i formel for sammenstilling av langkode
+3.0;20241218;TC02-05: endret grunntypenavn fra "karstgrotte og overheng" til "kalkgrotte" 
+3.0;20241218;NA-TF01: endret definisjonsgrunnlag fra "SS_k(-)" til "SS_jk" 
+3.0;20241218;VA01-20: fjernet "… i myrkant" fra grunntypenavn 
+3.0;20241218;VB01-09: dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M020 (#02/03)
+3.0;20241218;VB01-10: endret  M005 fra 3 til 4
+3.0;20241219;LO-DV: Endret navn på variabel fra "Dødvedobjekt" til "Dødvedobjekt i elveløp"
+3.0;20241219;NO-NB: Endret VarNavn fra "nakent berg på skogbunnen" til "nakent berg på marka" 
+3.0;20241219;NO-AT-S: Endre fra "alle gamle trær av gitt takson" til "alle gamle trær av gitt treslag" 
+3.0;20241219;NO-XK: endre fr "kelogadd" til "kelo-vedobjekt" 
+3.0;20241219;NO-XP: endre til "avbarket vedobjekt i eller langs rennende vann" (legger til "..eller langs..")  
+3.0;20241219;RM-MT: Ny variabel, oppsto etter behov ifm. Rødlistearbeidet juni2024
+3.0;20250107;NA-TA01: Endret noen grunntypenavn ifb. Diverse rettinger etter endring av RS-tallet for LM-UE endret fre 2-4 og for LM-SV fra 4-6. nye KLE i M005 og M020 og nye aggregeringer. Etter rettinger fra RH, AB og HB/NHM.
+3.0;20250129;LM-SO_B: rettet trinnbetegnelse
+3.0;20250109;LM-RU: Endret variabelnavn fra "rasmark" til "rasutsatthet" i henhold til variabeltrinnene.
+3.0;20250129;SA-DL og SA-DM: endret "feltsjikt" til "bunnsjikt" i variabelnavnet
+3.0;20250130;SA-LT: Nye variabler 
+3.0;20250130;SA-MT: Nye variabler
+3.0;20250203;SA-HF: fjernet variabel
+3.0;20250203;SA-HH: fjernet
+3.0;20250203;SA-HS: fjernet
+3.0;20250206;NO-XI: fjernet variabel
+3.0;20250206;NO-XT: fjernet variabel
+3.0;20250206;NO-GA_S: endre fra variabelgruppe NO til RA.
+3.0;20250206;NO-LA_S: endre fra variabelgruppe NO til RA.
+3.0;20250204;AD-TP: endret måleskala fra SI til SO
+3.0;20250204;VS-SS: Endret trinnverdi fra W til 0.
+3.0;20250205;MD-FR: Endrer måleskala fra SO til SI, og trinn fra K1…etc til KA-KD.
+3.0;20250205;TF-TP: Endrer trinnkode fra A,B etc til KA,KB etc.
+3.0;20250205;RM-MT: Endrer trinnkode fra A,B etc til KA,KB etc. 
+3.0;20250205;LM-ED: Endrer trinnkode fra A,B etc til KA,KB etc. 
+3.0;20250205;LM-EF: Endrer trinnkode fra A,B etc til KA,KB etc.
+3.0;20250205;LM-EL: Endrer trinnkode fra A,B etc til KA,KB etc.
+3.0;20250205;LM-EP: Endrer trinnkode fra A,B etc til KA,KB etc.
+3.0;20250205;LM-ES: Endrer trinnkode fra A,B etc til KA,KB etc.
+3.0;20250205;LM-ET: Endrer trinnkode fra A,B etc til KA,KB etc.
+3.0;20250206;MD-BF: Endrer kodeledd 6 fra GE til FE.
+3.0;20250206;MD-BK: Endrer kodeledd 6 fra GE til FE.
+3.0;20250206;MD-BS: Endrer kodeledd 6 fra GE til FE.
+3.0;20250206;MD-AK: Endrer kodeledd 6 fra GE til FE.
+3.0;20250206;LM-IG: Endrer fra binær til SI-måleskala med trinn K0 og KA
+3.0;20250206;LM-II: Endrer fra binær til SI-måleskala med trinn K0 og KA
+3.0;20250206;LM-IU: Endrer fra binær til SI-måleskala med trinn K0 og KA
+3.0;20250206;MD-BF: Endrer fra binær til SI-måleskala med trinn K0 og KA
+3.0;20250206;MD-BK: Endrer fra binær til SI-måleskala med trinn K0 og KA
+3.0;20250206;MD-BS: Endrer fra binær til SI-måleskala med trinn K0 og KA
+3.0;20250206;MD-AK: Endrer fra binær til SI-måleskala med trinn KA og KB
+3.0;20250206;SA-AA: Koder om trinn i henhold til trinnkoding i variabelen SA-AD (B = bartrær, E = edellauvtrær, L= boreale lauvtrær og V = pil og vier)
+3.0;20250512;LA-K01: Mangler grunntypenavn på  (den eneste) grunntypen under kystås og -slettelandskap. Hente fra hovedtypenavnet siden det kun er 1 grunntype? (Grunntypen bygges ikke på nettsiden pga manlger grunntypenavn)
+3.0;20250512;TU02-01: mangler grunntypenavn på (den eneste) grunntypen under livsmedium luft. Bygger ikke grunntype på nett. Navngi "Luft".
+3.0;20250729;RM-SA: rettet feil i kolonne L "Varkode 2" fra "SA" til "SE". Følgefeil ved kjøring av csvbuilder ved mapping mellom grunntyper og variabelen LM-SA
+3.0;20260303;RM-IP_bc: rettet kjed.sammen()-funksjon til lankgode på linjer for trinnene b og c.
+3.0;20260414;NA-TA01: Rettet GT-nummer i henhold til RH splitvar kodebase, NiN2-oversettelse og M0005. GT-numrene 16-17-18 og 19 var feil.
+3.0;20260518;LM-DL: endret variabeltrinnavn sublittoral skal være sublitoral.
+3.0;20260727;NA-VB01: Endret aggregering av grunnype VB01-10 fra M020-02 til M020-03, og M050-01 til M050-02 [klart kalkrik..].
+3.0;20260727;NA-TA01: Lagt til definisjonsgrunnlag for hovedtypen, LM-DK_GH (store blokker og fast fjell) og LM-SA_0 uten påvirkning av marin salinitet.
+3.0;20261029;LC01-05: Endret definisjonsgrunnlag KA_w til KA_abcdefghi for å støtte kodebasen. 
+3.0;20261029;VM01-04: Endret definisjonsgrunnlag KA_w til KA_abcdefghi for å støtte kodebasen. 
+3.0;20261029;VM01-06: Endret definisjonsgrunnlag KA_w til KA_abcdefghi for å støtte kodebasen. 
+3.0;20261029;FA02-17: Endret definisjonsgrunnlag KA_w til KA_abcdefghi for å støtte kodebasen. 
+3.0;20261029;OC01-03, -06, -10, -14: rettet definisjonsgrunnlag LM-DK_Y til LM-DK_H
+3.0;20261029;OC02-04, -08, -09: rettet definisjonsgrunnlag LM-DK_Y til LM-DK_H
+3.0;20261029;NA-TC01: rettet definisjonsgrunnlag fra LM-SA_b til LM-SA_bcdefgh ("fra ultrabrakt til normalsalt")
+3.0;20261029;TN-TC02: rettet definisjonsgrunnlag fra LM-GS_a til LM-GS_abcdy
+3.0;20261029;NA-TC03: rettet definisjonsgrunnlag fra LM-SA_b til LM-SA_bcdefgh ("fra ultrabrakt til normalsalt")
+3.0;20261029;NA-TC04: rettet definisjonsgrunnlag fra LM-SF_b til LM-SF_by. Bør også LM-SA_z være definisjonen? Evt. ta over for LM-SF_by?
+3.0;20261030;NA-TC05 : rettet definisjonsgrunnlag fra LM-SA_b til LM-SA_bcdefgh ("fra ultrabrakt til normalsalt")
+3.0;20261030;NA-TC06: rettet definisjonsgrunnlag fra LM-NG_b, LM-HF_c til LM-NG_bcdy, LM-HF_cdz. NB: Beskrivelse på nett sier både minst HF_c og HF_bcd
+3.0;20261030;NA-TC07: rettet definisjonsgrunnlag fra LM-NG_b, LM-HF_0 til LM-NG_bcdy, LM-HF_0a. LM-VI_a ikke nevnt i beskrivelse på nett?
+3.0;20261030;NA-TC08: rettet definisjonsgrunnlag fra LM-SV_A til LM-SV_abcdefg
+3.0;20261030;NA-TD02: rettet definisjonsgrunnlag LM-PF_A, LM-FU_b til LM-PF_A, LM-FU_bcdy. NB: På nett beskrives "klart flomskredutsatt LM-FU_b", men ingen trinn heter "klart flomskredutsatt". I tillegg nevnes ikke LM-PF på nett. 
+3.0;20261030;NA-TD04: rettet definisjonsgrunnlag fra LM-VS_b til LM-VS_bcde
+3.0;20261030;NA-TD05: rettet definisjonsgrunnlag fra LM-NB_b til LM-NB_bc
+3.0;20261030;NA-TD06: rettet definisjonsgrunnlag fra LM-VI_b til LM-VI_bcy
+3.0;20261030;NA-TE01: rettet definisjonsgrunnlag fra LM-SS_i(-) til LM-SS_bcdefghi
+3.0;20261030;NA-TE02: rettet definisjonsgrunnlag fra LM-SU_b til LM-SU_bcdy
+3.0;20261030;NA-TE03: rettet definisjonsgrunnlag fra LM-VF_f, LM-TV_i(?) til LM-VF_fghy, LM-TV_abcdefghi. NB: bør presisere definisjon på nett (hva betyr "LM-TV_i eller lavere", og hva betyr "LM-VF_f eller høyere"?)
+3.0;20261030;NA-TE04: rettet definisjonsgrunnlag fra LM-OV_A, LM-TV_h(?), til LM-OV_A, LM-TV_defgh
+3.0;20261030;NA-TE05: rettet definisjonsgrunnlag fra LM-OF_b til LM-OF_bcdy
+3.0;20261030;NA-TE06: rettet definisjonsgrunnlag fra LM-ST_J, LM-TV_i(?), LM-SA_b til LM-ST_J, LM-TV_ijk, LM-SA_bcdefgh
+3.0;20261030;NA-TE07: rettet definisjonsgrunnlag fra LM-ST_J, LM-TV_i(-), LM-SA_0a til LM-ST_J, LM-TV_ghi, LM-SA_0a 
+3.0;20261030;NA-TE08: rettet definisjonsgrunnlag fra LM-VF_f, LM-TV_i(?) til LM-VF_fghy, LM-TV_abcdefghi 
+3.0;20261030;NA-TF02: rettet definisjonsgrunnlag fra LM-VF_a til LM-VF_abcde
+3.0;20261030;NA-TH01: La til definisjonsgrunnlag RM-SO_abcd boreonemoral til nordboreal. Legge til hevdintensitet? Åpning av tresjiktet (LM-HA_?) Hlstingsintensitet LM-HH_a (Svak beitepåvirkning i utmark)? KM-BT aktuelt beitetrykk_01?
+3.0;20261030;NA-TK01: rettet definisjonsgrunnlag fra LM-HA_b til LM-HA_bcy
+3.0;20261030;NA-TK02: rettet definisjonsgrunnlag fra LM-SA-b til LM-SA_bcdefgh, og LM-TV_k(-) til LM-TV_fghijk, og LM-HH_b til LM-HH_bcy NB: "minst LM-HH_b" eller skal det være "kun" LM-HH_b?
+3.0;20261030;NA-VC02: rettet definisjonsgrunnlag fra LM-KI_d til LM-KI_defy, og la til LM-SV_0ab. NB_ NA-VC02 og NA-VC03 har samme definisjon, og skilles kun på torvakkumulering som ikke har en tydelig variabeldefinisjon. 
+3.0;20261030;NA-VC03: rettet definisjonsgrunnlag fra LM-KI_d til LM-KI_defy, og la til LM-SV_0ab. NB_ NA-VC02 og NA-VC03 har samme definisjon, og skilles kun på torvakkumulering som ikke har en tydelig variabeldefinisjon. 
+3.0;20261030;NA-VE01: rettet definisjonsgrunnlag fra LM-OF_b til LM-OF_bcdy, NB: på nett står ikke variabeltrinndefinisjoner, og beskrivelsen sier "betydelig preg av oppfrysing".
+3.0;20261030;NA-VF02: definisjonsgrunnlag beskrivelse på nett feil "Unntaksvis finnes hovedtypen også langs svært roligflytende elver (MD-MB_1).". Hva menes emd MD-MB_1, og skal det egentlig være LM-VT_B (vanntilførsel fra stilleflytende elver)? Endret på nett til LM-VT_B.
+3.0;20261030;NA-LA01: La til LM-DL_0abcde i definisjonsgrunnlag. 
+3.0;20261030;NA-LA02: La til LM-DL_0abcde i definisjonsgrunnlag. 
+3.0;20261030;NA-LA03: La til LM-DL_y i definisjonsgrunnlag.
+3.0;20261030;NA-LC04: Rettet definisjonsgrunnlag fra LM-OM_b til LM-OM_by
+3.0;20261030;NA-LC06: Rettet definisjonsgrunnlag fra LM-NG_b til LM-NG_bcdy
+3.0;20261030;NA-MA01: La til LM-DL_abcde, LM-TV_ i definisjonsgrunnlag.
+3.0;20261030;NA-MA02: LM-DL_abcde, LM-TV_0
+3.0;20261030;NA-MA03: La til LM-DL_y i definisjonsgrunnlaget
+3.0;20261030;NA-MA04: LM-DL_0, LM-TV_abcdefgh 
+3.0;20261030;NA-MA05: LM-DL_0, LM-TV_abcdefgh 
+3.0;20261030;NA-MA06: La til LM-DL_y i definisjonsgrunnlaget.
+3.0;20261104;TH01-02: La til "avskoget" i grunntypenavnet.
+3.0;20261113;AD-ØD_F: Nytt variabeltrinn, F, Økologisk differensiert mark med myrpreg
+3.0;20261113;AD-IE: Nytt variabelnavn, fra "suksesjonsstadium" til "Stadium i langvarig suksesjon", for å skille tydelig fra andre suksesjonsvariabler
+3.0;20261113;AD-IK: Ny variabel, stadium i kortvarig suksesjon, til årsjul 2026-2027. 
+3.0;20261113;AD-SS: Ny variabel, omtalt som AD-SX under utredningsarbeidet i NiN3SD5 om suksesjoner
+3.0;20261113;AD-FB: Ny variabel, foreslått ifbm. FOU-prosjekt om revidert kartleggingsmetodikk i skogvernkartlegging. 
+3.0;20261113;AD-FL: Ny variabel, foreslått ifbm. FOU-prosjekt om revidert kartleggingsmetodikk i skogvernkartlegging. 
+3.0;20261113;SA-AD: Nye forenklede trinnavn
+3.0;20261113;SA-AR: Ny variabel, foreslått ifbm. FOU-prosjekt om revidert kartleggingsmetodikk i skogvernkartlegging. 
+3.0;20261113;SA-EA: Ny variabel
+3.0;20261113;SA-EL: Ny variabel
+3.0;20261113;SA-EM: Ny variabel
+3.0;20261113;NO-MA, -MB, -MC, -MD: treslagsspesifikke, derfor lagt inn kodesuffix -S
+3.0;20261113;NO-ME, -MF, -MG, -MH: nye variabler for store trær uasnett treslag (summerer opp over alle streslag for variablene NO-MA, -MB, -MC, -MD)
+3.0;20261113;NO-XC: Ny variabel
+3.0;20261113;NO-XV: ny variabel
+3.0;20261113;LM-ST_K: Ny substrattype, trinn K kalkmergel
+3.0;20261113;LM-KR_0: nytt trinn, nulltrinn
+3.0;20261113;LM-KP_0: nytt trinn, nulltrinn
+3.0;20261113;LM-KP_P: nytt trinn, ny klasse P torvtekt
+3.0;20261113;LM-VI_b: RH har justert inngangskravet til VI for rabbe til VI_b, og betegnelsene bør justeres deretter. Det er gjort for å harmonisere bruken av VI med RU, SU, FU, OF etc."Temmelig sterkt vindpreget " -> "Klart vindpreget"
+3.0;20261116;LM-VR: Ny variabel vannforstyrrelsesregime, som ogsa var med i NiN2. Enkel faktorvariabel med måleskala SI. 2 klasser, for A Bølgepåvirknning og B tidevannsstrømpåvirkning. (i NiN2 heter den vannpåvirkningsregime, og skiller mellom stress pga tidevann eller forstyrrelse pga bølger. Bør den hete vannpåvirkningsregime?) https://artsdatabanken.no/Pages/179782/ 
+3.0;20261116;KM-KP_0: Nytt variabeltrinn, 0-trinn ingen påvirkning
+3.0;20261116;KM-KR: Nytt nulltrinn, og ny trinninndeling som deler trinn A inn i 7 trinn for kategori av gjenoptatt jordbrukspraksis, og nytt trinn L fjerning av spesifikke arter. Gamle trinn i tabell til høyre her i loggen
+3.0;20261116;KM-SI: Ny variabel, utfyller aktuelt beitetrukk.
+3.0;20261116;MO-AL: Ny måleskala, endret fra DT* til BK.
+3.0;20261116;MO-BB: Ny måleskala, endret fra DT* til P*
+3.0;20261116;MO-DE: Ny måleskala, endret fra DT* til B.
+3.0;20261116;MO-ED: Ny måleskala, endret fra DT* til P*
+3.0;20261116;MO-EI: Ny måleskala, endret fra DT* til P*
+3.0;20261116;MO-EL: Ny måleskala, endret fra DT* til P*
+3.0;20261116;MO-EM: Ny måleskala, endret fra DT* til P*
+3.0;20261116;MO-ES: Ny måleskala, endret fra DT* til P*
+3.0;20261116;MO-FB: Ny måleskala, endret fra DT* til P*
+3.0;20261116;MO-HE: Ny måleskala, endret fra DT* til BK.
+3.0;20261116;MO-IL: Ny måleskala, endret fra DT* til P*
+3.0;20261116;MO-IM: Ny måleskala, endret fra DT* til P*.
+3.0;20261116;MO-MU: Ny måleskala, endret fra DT* til P*.
+3.0;20261116;MO-TD: Ny måleskala, endret fra DT* til P*.
+3.0;20261116;MO-TL: Ny måleskala, endret fra DT* til P*.
+3.0;20261116;MO-TM: Ny måleskala, endret fra DT* til P*.
+3.0;20261116;MO-UE: Ny måleskala, endret fra DT* til P*.
+3.0;20261116;MO-VD: Ny måleskala, endret fra DT* til P*.
+3.0;20261116;TA03-17: Ny grunntype, fyller økologisk rom for kombinasjonen av variablene som definerer i hovedtypen.
+3.0;20261116;TH01-15: Ny grunntype, fyller økologisk rom for kombinasjonen av variablene som definerer i hovedtypen.
+3.0;20261116;NA-VA02: Ny hovedtype, manglende type i realisert prosess-underkategori for åpen grunn våtmark i normal variasjonsbredde. 
+3.0;20261116;TH01-10 - -15: Navnejusteringer av grunntyper og M005 for konsistent navnsetting innen hovedtypen. Kontrollsjekk navnsettingen.
+3.0;20261116;FL-A11: Ny hovedtype, mangel oppdaget av landform-ekspertgruppe ifbm. Rødlistearbeidet 2025
+3.0;20261116;NA-VB01-09 og -10: justerte grunntypenavn for å passe med hovedtypeinndelingen og navnsettingen av kalktrinnene.
+3.0;20261123;VS-SS: Endret måleskala fra SI til SO
+3.0;20261123;RM-MB-S: La til kodesuffix -S for art
+3.0;20261124;NA-MF01: Endret Definisjonsgrunnlag fra LM-SA_e(-) til LM-SA_bcde
+3.0;20261124;NA-SC02: endret definisjonsgrunnlag fra LM-DL_e(-) til LM-DL_abcde
