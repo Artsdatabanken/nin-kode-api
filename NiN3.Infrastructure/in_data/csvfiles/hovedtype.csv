@@ -193,15 +193,12 @@ IB-N01;reguleringsbasseng;N;0;01;IB-N
 IB-N02;sedimentbunn-basseng;N;0;02;IB-N
 IB-N03;fastfjellsbasseng;N;0;03;IB-N
 IB-N04;basseng i nytt materiale;N;0;04;IB-N
-LA-I;-;I;0;-;LA-I
 LA-I01;innlandsås- og fjellandskap;I;0;01;LA-I
 LA-I02;innlandsdallandskap;I;0;02;LA-I
 LA-I03;innlandsslettelandskap;I;0;03;LA-I
-LA-K;-;K;0;-;LA-K
 LA-K01;kystås- og kystfjellandskap;K;0;01;LA-K
 LA-K02;fjordlandskap;K;0;02;LA-K
 LA-K03;kystslettelandskap;K;0;03;LA-K
-LA-M;-;M;0;-;LA-M
 LA-M01;marine ås- og fjellandskap;M;0;01;LA-M
 LA-M02;marine dallandskap;M;0;02;LA-M
 LA-M03;marine sletter;M;0;03;LA-M
