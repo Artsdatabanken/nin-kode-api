@@ -1,27 +1,525 @@
-Versjon;Tidspunkt;Beskrivelse
-3.0;20231213;Endepunkt:kodeForGrunntype: Grunntype.Variabeltrinn uten trinn gir Error (feilretting)(prev. #223)
-3.0;20231213;Trinn:Stor bokstav i navn (prev. #219)
-3.0;20240108;Endpunkt: kodeForKartleggin1gsenhet, http500-feil (prev. #226)
-3.0;20240108;Kartleggingsenheter: M020 manglet navn (prev. #240)
-3.0;20240226;Endring av kortkoder og langkoder for hovedtyper og grunntyper(prev. #261)
-3.0;20240410;Grunntype-variabeltrinn, 2 manglet pga skrivefeil(PD_* endret til PF_*)(prev. #82)
-3.0;20240410;Fjernet duplikat trinn KA-a (måleskala: KA-SO/Variabelnavn:LM-KA)(#66)
-3.0;20240410;Grunntype-variabeltrinn, skrivefeil varkode2/kobling (Jb_* endret til JP_*)(#76)
-3.0;20240410;Grunntype_variabeltrinn, feil trinn-notasjon (19 'nye' trinn) (#64)
-3.0;20240415;Variabelnavn-konverteringer som manglet (#89)
-3.0;20240415;Feil: konverteringer for variabelnavn, trinn-konverteringer var blandet med variabelnavn (#86)
-3.0;20240415;Trinn, alle kortkoder var feil er nå korrigert (#87)
-3.0;20240415;Trinn har fått langkode (#85)
-3.0;20240425;grunntype-variabeltrinn, korrigering (#91)
-3.0;20240425;hovedtype-variabeltrinn, korrigering (#92)
-3.0;20240429;Definisjonsgrunnlag/variabeltrinn grunntype: "bP_" leses nå inn som "BP_", varkode2 er kun store bokstaver, berører grunntyper I01-001 til I03-036 (#104)
-3.0;20240429;Endringslogg: Fane i rapport, exceldata (#95)
-3.0;20240503;Rettet skrivefeil på definisjonsgrunnlag for hovedtype NA-SC02 (#109)
-3.0;20240507;Konverteringer for trinn, samt egen fane i rapport exceldata (#88)
-3.0;20240530;Variabeltrinn som manglet pga feiltolking av måleskala(DT*,P*) (#117)
-3.0;20240530;9 hovedtyper(naturkompleks) som manglet pga manglende hovedtypegruppe (#108)
-3.0;20240530;Duplikate grunntyper FB03-01, SC05-01 (#105)
-3.0;20240530;Duplikate hovedtyper(naturkompleks) 3stk (#103)
-3.0;20240530;M005, kartleggingsenheter, duplikate (5 objekter) (#115)
-3.0;20240530;M020, kartleggingsenheter, duplikate (11 objekter) (#116)
-3.0;20240530;Variabelnavn LM-HR og MO-IM/SH hadde duplikate langkoder (#119)
+Kode;Dato;Rad;Endret av;Beskrivelse av endringen
+NA-TO02;20230122;T1467-8;RH;HB melder inn: Oversettelsen skal være til T41, ikke T44. Rettet i rødt.
+LM-VS_y;20230123;V571;RH;AB melder at trinnbetegnelsen z bør endres til y; RH enig
+LJ01_01;20230124;T880-81;RH;Kol. N: Navn skal være 'klart endret'
+NA-V;20230124;T1478;RH;Lagt inn manglende rad for HTG Våtmarkssystemer
+NA-I;20230124;T1610;RH;Lagt inn manglende rad for HTG Snø- og issystemer
+TA01;20230126;T1033-73;RH/AB;TA01: Endret rekkefølgen på grunntyper til overensstemmelse med NiN 2
+TA03;20230126;T1105-21;RH;K1 overflødig i GT-definisjonene; KI lagt til som oLKM
+TA03;20230126;T1117-21;RH/AB;TA03: Flyttet radene T1115-19 (UF_bc & VM_bc) tre rader opp for konsistens med TH01
+TC03;20230127;T1163-70;RH;Kol. S: Flyttet hakeparentes så TV ikke sto inni hakeparentesen
+TC03;20230127;T1171-2;RH/AB;Kol. S: Endret DK_EF -> DK_CD
+TC05;20230127;T1177;RH/AB;Kol. S: +oLKM KA
+TC06;20230127;T1184;RH/AB;Kol. S: +oLKM KI
+TD01;20230127;T1204-5;RH/AB;Nye GT satt inn for KA_bc|ghi
+TE03;20230127;T1255;RH/AB;Kol. S: VF som oLKM
+TL01-07;20230126;T1427;RH/AB;Retta trykkfeil KA_bc -> KA_def
+TH01;20230126;T1355;RH/AB;TH01: Tatt ut KI av grunntypedef., satt inn KI som oLKM; endra hovedtypenavneforslag
+VC01;20230126;T1531-32;RH/AB;Utvidet definisjonen av MF-trinn for to grunntyper
+VI01;20230204;T1583-7;RH/AB;Ny hovedtype VI01, klart endret våtmarksskog, som må være med (er ingen 'snipp')
+LM-MV_G;20230204;V894;RH/AB;Ny, manglende klasse for treslagsskifte og planting som gir opphav til klart endret skog på våtmark
+VK02-04;20230204;T1596;RH/AB;La til i-trinnet på KA i kolonne S
+VM01-04;20230204;T1601;RH/AB;Rettet VT-klasse til C i kolonne S
+VM01-05;20230204;T1602;RH/AB;La til i-trinnet på KA i kolonne S
+LM-SN_C;20230204;V192;RH/AB;Rettet typo: 'kryokonitt-preget breoverflate'
+TB01;20230204;T1123;RH/AB;Lagt til oLKM SA for å kunne beskrve saltsprutpåvirket skogsmark, f.eks. rognedominert skog på eksponerte steder langs nordlandskysten
+MA04-14;20230204;T652;RH/AB;Rettet ST_F -> ST_E i kol. S
+MC01-07;20230204;T718;RH/AB;Slettet BU .. i kol. S
+MC01;20230204;T711;RH/AB;Lagt til BU som oLKM
+MC02;20230204;T725;RH/AB;Lagt til VF som oLKM
+MC02;20230204;T726-30;RH/AB;Rettet feil grunntypenummer (og koder)
+MC03;20230204;T738-40;RH/AB;Slettet duplikat av KA i kol. S
+MC04;20230204;T744-6;RH/AB;Manglet basistrinn d i angivelsen av trinn for FI
+MC05;20230204;T747;RH/AB;Lagt til KA som oLKM
+LA02-33;20230204;T836;RH;Rettet kol. T og U; dette er en ny grunntype
+NA-TH01;20230206;T1355;HB;Oversettelsen skal være til T31, ikke T17
+NA;20230207;NA;KON;Lagt til kolonne til engelsk term for variabler og typer
+FL-F03;20230213;T48;RH/LE;Endret innhold i parentes (fra: 'talus-opphav')
+NA-OA02;20230214;T950-966;RH/AB;Feil i  nummereringen av alle grunntyper f.o.m. 4; hoppet over 4 og 10
+OA02-14;20230214;T381;RH/AB;Feil i KA-angivelse; fra [KA_abdefghi -> KA_ab
+TM-E;20230220;T248-51;RH;Gjenopprettet gruppa Blandingsmyrmassiv og flyttet øyblandingsmyr, palsmyr og strengblandingsmyr over i den nyopprettete gruppa
+TS07-04;20230220;T1884;RH/FØ;Linje fjernet; to typer slått sammen etter innspill fra FØ
+TS08-05;20230220;T1891;RH/FØ;Linje fjernet; to typer slått sammen etter innspill fra FØ
+TK02-03;20230220;T1412;HB;Endret innhold i definisjonsgrunnlag fra [TV_fghigk], ST_A til [TV_fghijk], ST_A
+TM-F01;20230220;T253;AL;Endret hovetypenavn fra 'mellomstillingsmassiv' til 'mellomstillingsmyr'.
+MA01;20230223;T588ff;Trine Bekkby/RH;Korrigert oversettelse av flere grunntyper
+MA01-04;20230223;T641;Trine Bekkby/RH;Korrigert grunntypedefinisjon; DL_abcd skal være DL_a
+LM-MY_G;20230227;V894;BD/RH;Ny klasse lagt til i LM-MY
+LM-MY;20230227;V897-904;BD/RH;Endret navn på MY så variabelen skal fange opp fysiske endringer i vannsystemer, både bunn og vannmasser
+NIN-3.0-V;20230308;1;OB;Endret alle kolonneoverskirfter på variabelarket fra "f" til opprinnelige overskrifter. Sannsynligvis noen som utilsiktet har endret alle til "f" en gang
+RM-SO;20230311;V109-115;RH;Rettet feil i teksten i kolonne M; skal være "bioklimatiske soner"
+RM-SO_g;20230311;V115;RH;Navn på trinn skal være "høgalpin/nordarktisk"; dette er nå rettet
+TN03;20230311;T1463-4;RH;Lagt til "Vegkanter, " først i hovedtypenavn; må ha blitt glemt. Det er mange vegkanter som har sterkt hevdpreg fordi de skjøttes som plen.
+TM;20230311;T232;RH;Etter mye fram og tilbake, har kategorien end opp med å hete "Torvmassiv" (jf. siste versjon av NTNU-rapporten),
+IB-G01-04;20230312;T202-5;RH;Teknisk feil;  typenavnene sto under gruppenavn og i kolonna for typenavn sto "basseng i avsnørt havbukt"
+LO;20230312;V40-56;RH;Endringen fra torvmarksmassiv til torvmassiv må også gjelde variablene som inneholder 'tiorvmassiv'; disse er nå endret
+LO-FS;20230312;V46;RH;Oppdaget plutselig at "tuestreng" mangler som myrstruktur; ubegripelig hvordan det har skjedd. Den er nå lagt til (se neste rad). For å få til en konsistent koding, er koden for fastmattestreng endret til LO-SF og variabelen flyttet til riktig plasss i alfabetet i rad 50
+LO-ST;20230312;V52;RH;Satt inn ny variabel for tuestreng (begrunnelse over), som ny rad. Endret alle henvisninger til rader lengre ned i regnearket.
+NA;20230314;Kolonne X og Z;AKW;Kopierte inn kolonner i "Variabler-fanen" for gjennomarbeidede navn. Kolonne X: "Variabelnavn AKW-RH" og Z: "Trinn/klassebetegnelse AKW-RH", Rød skrift der vi synes der er vrient og gjerne vil ha kommentarer.
+MD-FR;20230314;V758-762;RH;Denne variabelen i kategorien naturgitt miljødynamikk, er en enkel miljøfaktor og ikke en enkel miljøgradient. Kodeledd 6 FG/EK er derfor endret fra GK til FK, og klassene er kodet K1, K2, K3 og K4 i stedet for 1, 2, 3 og 4
+LM-OR_y;20230315;V414;RH;Lagt til et endetrinn for denne variabelen, for harmonisering med VS som har et slikt endetrinn
+LM-MV_G;20230321;V895;RH;Liten endring i klassebetegnelsen for å fange opp hele spekteret av mulige påvirkninger som gir opphav til kalrt endret våtmarksskog
+LM-MT_T;20230321;V887-892;RH;I etterkant av skogdynamikkprosjektoppfølgingsmøtet: Lagt til ny klasse av MT for treslagsskifte innen bar- eller lauvskog
+TI01;20230321;T1371-8;RH;Rettet feil (jf. Skogdynamikkprosjektrapporten): Kombinasjonene av MT-basisklasser som definerer grunntypoeseriene er MT_OP|QRS, ikke MT_OPQ|RS.
+TM06;20230321;T1456-7;RH;Rettet feil (jf. Skogdynamikkprosjektrapporten): Kombinasjonene av MT-basisklasser som definerer grunntypoeseriene er MT_OP|QRS, ikke MT_OPQ|RS.
+FL-C01;20230327;T23;RH/LE;Rettet navn etter forslag fra Lars/NGU
+NA-TC01;20230327;T1145;RH;Lagt til NG som oLKM i TC01
+SSLM_y;20230330;V468;RH;Feil trinnbetegnelse; her var betegnelsen for trinn 0 bare repetert for trinn y!
+NA-TD03;20230401;T1219;RH;Lagt til SV som oLKM for TD03
+NA-TK01;20230409;T1370-80;RH;Endret navn til "... skogsmark" iht. NiNnot242
+NA-TM06;20230409;T1455-7;RH;Endret navn til "... skogsmark" iht. NiNnot242
+NA-TB01;20230410;T1126;RH;Lagt til OV som uLKM
+NA-TE04;20230410;T1262;RH;Definerende LKM for hovedtypen er TV(h-), ikke i-!
+LM-HM_c;20230411;V954;RH/HB;Endra navn på trinnet, tatt ut "eller ny"
+LM-HM_d;20230411;V955;RH/HB;Inkludert nytt basistrinn d for "sporadisk pløyd mark"
+NA-TO02;20230411;T1467-8;HB/RH;Endret fra HH_y til HH_b og HM_y til HM_c
+NA-TO03;20230411;T1469;HB/RH;Endret fra HM_c til HM_d
+NA-RD06;20230412;T1235-9;RH;Endret inngangstrinn for dLKM VI fra VI_a til VI_b i tråd med praksis for RU, SU, IF etc.
+NA-TD02;20230415;T1217;RH;Lagt til PF_A som definerebde LKM for flomskredmark
+IB-I08;20230417;T216;RH;Forenklet navn
+IB-I;20230417;T208-217;RH;Endret navn (tilbake til) elvesediment-basseng
+IB-I04;20230417;T231;RH;Forenklet navn
+IB-A02;20230418;T181;RH;Type som av en uforståelig grunn har falt ut etter å ha vært med hele vegen; jeg har rettet opp alle tidligere radhenvisninger
+LI-TS04;20230418;T1860-61;RH/AKW;Byttet om rekkefølgen på to grunntyper
+NA-MA;20230418;T587-787;TCvS/AKW/RH;Byttet om rekkefølgen på marine hovedtyper etter innspill fra TCvS
+NO-M?;20230419;V1205-7;RH;Splittet NO-MS Store trær med treslagsspesifikk inngangsverdi i fire variabler for ulike persentaler som inngngsverdi i henhold til NiNnot243e3
+VA-01-01;20230419;T1475;RH;Feil angivelse av MF i grunntypedefinsjonen
+LM-DL_y;20230425;V294;RH/AKW;Korrigert betegnelse for endetrinnet
+FM05-02;20230426;T1763;RH/BD/AKW;Satt inn grunntype som av ukjent årsak har falt ut
+NA_LA02-03;20230426;T803-840;BD/AKW/RH;Flyttet grunntypen for grotte-sedimentbunn fra NA-LM02 til NA-LM03, og endret grunntypedefinisjonene tilsvarende (Fjernet GS fra NA-LA02=
+LM-MS;20230429;V887-892;RH;Opprettet ny LM, LM-MS i rader V863-869 og tilordnet tidligere MT_OPQRST til denne nye variabelen
+LM-MS_G;20230429;V873;RH;Opprettet ny klasse for langvarige mellomsuksesjonstadier
+NA-TI01;20230429;T1370-1380;RH;Endret LM-angivelsen fra MT til TS og basisklassener fra OPQRST til ABCDEF
+TM06-03;20230429;T1458;RH;Ny grunntype av sterkt endret skogsmark for mellomsuksesjonsstadium
+LM-MS_C;20230429;V866;RH;Ny basisklasse for skogsmark endret på grunn av gjennomgripende gjødsling; endret referanser til basisklasse i NA-TI01 og NA-TM06
+LM-MS_E;20230430;V868;RH;Ny basisklasse for skogsmark endret på grunn av planting av fremmed treslag; endret referanser til basisklasse i NA-TI01 og NA-TM06
+LM-DK_H;20230502;V147;AKW/RH;Endret basisklassebetegnelse fra DK_Y til DK_H
+NA-LA01;20230502;T802;BD/RH;Slettet tidligere LA01-13, som inkluderes i LA03-04, og endret navn fra afotisk innsjø-sedimentbunn til afotisk innsjøbunn
+KM-AS_KC;20230502;V994;RH;Satt inn manglende klasse for gjødsling
+NA-TB01;20230502;T1126;RH;Slettet OV fra oLKM-lista; langvarig oversvømt skogsmark skal definisjonsmessig plasseres i NA-TF02
+NA-TI01;20230503;T1390;RH;Slettet HG pg KI som oLKM
+NA-MB02-03;20230505;T705-710;TCvS/RH;Endret rekkefølgen på de to hovedtypene og gjorde nødvendige endringer
+NA-LC04-07;20230509;T870;BD/RH;Uteglemt grunntype
+LM-MS_J;20230512;V873;RH;Ny basisklasse
+NA-TM06;20230513;T1455-8;RH;Endret definisjon og betegnelse på basisklasser
+LM-DK_0;20230520;V139;RH;Retta feil i kodestrengen
+NA-TE03;20230529;T1255;RH;Slettet en oLKM i NA-TE03 (HH)
+NA-TE08;20230529;T1284;RH;La til HT som oLKM i NA-TE08
+NA-TA01;20230529;T1090-1;RH;La til LM-SV_ef i definisjonsgrunnlaget for disse to grunntypene
+NA-TA02;20230530;T1095;RH;Lagt til HH som oLKM i NA-TA02
+21/6 - kodebase etablert;NA;NA;NA;NA
+NA-TC06;20230705;T1170;RH;Endret dLKM for typen fra RU_b til HF_c
+NA-TD01;20230705;T1190-2;RH;Flyttet klammeparentesene i grunntypedefinisjonene i tråd med linjene under
+NA-TE02;20230706;T1239-40;RH;Rettet opp feil i grunntypedefinisjonene (feil klassebetegnelser for LM-DK)
+VD,ØD;20230710;V1228-33;RH;Kodene i kol. A var erstattet av tekst (som var feil, bl.a. mht kodeelement 5). Erstattet den faste teksten med formler.
+NA-TG01;20230710;T1325-8, 1340;RH;Angivelsen av DK-trinn i kolonne S (definisjonsgrunnlag) var ikke korrekt, men er nå gjennomgått og rettet opp. Navnene må korrigeres deretter.
+NA-TM03;20230712;T1228-9;RH;De to grunntypene som er angitt på disse radene skal slettes; de er ikke kompatible med definisjonen av hovedtypen!! Jeg har valgt å markere radene med mørk farge og slette grunntypenummeret istedenfor å slette hele raden, for å unngå forviklinger med radnummerhenvisningene.
+NA-TM03;20230712;T1230-4;RH;Grunntypenumrene er endret
+NA-TN01;20230713;T1445;RH;Informasjon i kolonne S manglet; nå lagt til
+KM-AJ-KH;20230713;V990;RH;Ubegripelig, men gjødsling manglet som klasse for nåtidig jordbruksaktivitet! Satte derfor inn ny rad for den nye klassen.
+NA-TN02;20230713;T1447;RH;Endret definisjon fra HH_b til HH_c
+NA-TN03;20230713;T1449;RH;Endret definisjon fra HH_c til HH_d
+AD-TP;20230715;V1225-8;RH;Endret variabelkategori for AD-TP fra FK til GK, og flyttet variabelen til rett plass i arket, bakerst innenfor sin kategori (radene 1238-41).
+NA-VA01;20230716;T1495;RH;Lagt til KA_d i definisjonen av grunntypen
+NA-VB01;20230717;T1507-9;RH;Rettet opp i inkonsistens: Grunntype 11 går ut og definisjonene av grunntypene 9 og 10 harmoniseres med definisjonene av de tilsvarende, kildevannspåvirkete grunntypene i NA-VA01
+NA-VF02;20230717;T1558;RH;Fjernet KA_c fra grunntypedefinisjonen
+LM-VT;20230717;V214-6;RH;Jeg har skrevet om så mange unntak fra typisk jordvannstilførsel (for havvann og kildevann) at det er uholdbart ikke å opprette egne klasser for disse. VT omfatter nå seks klasser i stedet for 4.
+NA-VC01;20230717;T1510;RH;I tråd med endringen i VT-klasseinndelingen, er hovedtypen nå betinget av VT_E
+NA-VF01;20230717;T1555;RH;I tråd med endringen i VT-klasseinndelingen, er hovedtypen nå betinget av VT_E
+NA-VF02;20230717;T1557-60;RH;I tråd med endringen i VT-klasseinndelingen, er SA byttet ut med VT som bLKM
+NA-VC01;20230717;T1511-8;RH;Her har det skjedd store glipper: (1) Når beslutningen om å skille ut nedbørsmyr-skogsmarka som egen hovedtype ble tatt, ble det ikke tatt høyde for at at det er ikke en stor nok nisje igjen til åpen nedbørmyr-kant når myrskogsmarka er skilt ut som egen hovedtype! Dermed må grunntypen for dette slettes. Til nød er det greit å inkludere MF som oLKM for de sjeldne tilfellene det eventuelt måtte finnes tuer med myrkant-preg (Vaccinium-arter) og der trær mangler. (2) LM-VI Vindutsatthet har, i likhet med mange andre LKM-er som definerer fastmarkshovedtyper, fått et nytt a-trinn for å gjøre det mulig å beskrive en så svak påvirkning at det ikke er grunnlag for tilordning til en spesiell hovedtype. Ved konverteringen fra NiN2 til NiN 3 ble dette glemt for nedbørsmyr. Nå er grunntypedefinisjonene rettet opp! (3) Vindutsatte, rabbepregete tuer er nødvendigvis begrenset til øvre tuenivå (TV_k).
+TC05-01;20230718;T1164;HB;Endret SA_efg til SA_fgh for salte enger
+TC05-02;20230718;T1165;HB;Endret SA_efg til SA_fgh for salte enger
+TC05-03;20230718;T1166;HB;Endret SA_efg til SA_fgh for salte enger
+TC05-04;20230718;T1167;HB;Endret SA_efg til SA_fgh for salte enger
+TC05-05;20230718;T1168;HB;Endret SA_efg til SA_fgh for salte enger
+TC05-06;20230718;T1169;HB;Endret SA_bcd til SA_bcde for brakkvannseng
+TE06-01;20230718;T1263;HB;Endret SA_efg til SA_fgh for salte marine driftvoller
+TE06-02;20230718;T1264;HB;Endret SA_efg til SA_fgh for salte marine driftvoller
+TE06-03;20230718;T1265;HB;Endret SA_efg til SA_fgh for salte marine driftvoller
+TE06-04;20230718;T1266;HB;Endret SA_efg til SA_fgh for salte marine driftvoller
+TE06-05;20230718;T1267;HB;Endret SA_bcd til SA_bcde for brakkvannsdriftvoll
+NA-VC05;20230719;T1549-51;RH;Endret oversettelse til "ny" for disse tre grunntypene.
+NA-TC03;20230723;T1152,1154;HB/RH;Endret oversettelse; flyttet 'T11-2' fra grunntype 6 til grunntype 4
+NA-VM01;20230723;T1587,1589;RH;Rettet LKM-klasseangivelsn for VT fra VT_C til VT_E
+NA-VM04;20230724;T1595-7;RH;Her har det dessverre gått helt galt under arbeidet med typeinndelingen! Nå når jeg har skullet beskrive typene, har jeg måttet gå til bunns i hvordan hver type skal forstås og avgrenses, blant annet ved å finlese tidligere notater. Da viser det seg at denne hovedtypen (NA-VM04) skal ha tre grunntyper. De er nå lagt inn.
+NA-TD04;20230726;T1212;HB;Endret NiN2-kode fra T16 til T15
+TD04-01;20230726;T1213;HB;Endret NiN2-kode fra T16 til T15
+TD04-02;20230726;T1214;HB;Endret NiN2-kode fra T16 til T15
+TD04-03;20230726;T1215;HB;Endret NiN2-kode fra T16 til T15
+TD04-04;20230726;T1216;HB;Endret NiN2-kode fra T16 til T15
+TD04-05;20230726;T1217;HB;Endret NiN2-kode fra T16 til T15
+TH01;20230811;T1348-50;RH;Lagt til basistrinn LM-UF_h i typedefinisjonen
+SA-FS_D;20230825;V1100;BD/RH;Basistrinn D manglet; nå lagt inn
+NA-FC05;20230825;T1727-8;BD/RH;Feil i kolonne S; variabelangivelsen sI skulle vært SB, og er nå rettet
+NA-FB01;20230825;T1682-7;BD/RH;Endret FS_C til FS_CD i kol. S
+NA-FB02;20230825;T1701-6;BD/RH;Endret FS_C til FS_CD i kol. S
+TF-RK;20230828;V715-718;RH;Feil variabelnavn; rettet
+LA-K03;20230828;T506-568;RH;Rettet i kolonne S 'Rk' til 'RK'
+RM-VE;20230829;V116-120;RH;Flyttet RM-VE fra abiotisk regional miljøgradient til Naturgitte strukturerende og funksjonelle artsgrupper, der denne gradienten burde vært plassert. Nå som rader 1124-8
+NK-C;20230830;T1751;ABS/RH;Av en eller annen grunn, manglet navnet på naturkompleks-hovedtypegruppa. Det er nå satt inn.
+NA;NA;NA;NA;NA
+NO-L*;20230917;V1167-80;AB/RH;Det har skjedd noe feil med nummereringen av disse variablene. På samme måte som variablene NO-G* over, skulle disse vært nummerert fra 1 og oppover istf fra 0 til 13!
+TC03-11;20230927;T1159;HB;Endret fra ST_0Ab til ST_0AB (Det skal vel være store bokstaver for trinnene i ST)
+NA-TL01;20231002;T1408;HB;Strøket HH under oLKM, siden kun ett trinn HH_b er aktuell
+NA-OC02;20231013;T973-976, 981;RH;Feil i definisjonen av fire grunntyper; det sto: JV_0a, skal være JV_a
+NA-FA01;20231014;T1640;RH;Endret liste av oLKM-er
+NA-FA02;20231014;T1647;RH;Endret liste av oLKM-er
+NA-FB01;20231014;T1665;RH;Endret liste av oLKM-er
+NA-FB02;20231014;T1684;RH;Endret liste av oLKM-er
+NA-FB03;20231014;T1703;RH;Endret liste av oLKM-er
+NA-FC01;20231014;T1706-9;RH;Endret definisjon av hovedtypen fra TU_a til TU_b, og av alle grunntypene (bc|y). Fordi basistrinn a har betegnelsen "litt turbid", må grunntypenavnene på 01 og 02 endres fra "litt turbid" til "turbid"
+NA-LA01;20231014;T776-788;RH;Definisjonsgrunnlaget for grunntypene skal ikke omfatte LM-GS (etter at grunntypen for grottebunn er flyttet til NA-LA03.
+NA-FC02;20231014;T1710;RH;Definisjonsgrunnlaget for hovedtypen endret fra GS_a til GS_y
+KM-MK;20231016;V968-977;RH;Den egentlige basisklassen "ingen" mangler, mens det som var angitt som basisklasse K0 egentlig skulle være KA etc. Jeg har satt inn ei ny rad 968 for basisklassen som manglet og forskjøvet kodene ett hakk nedover, slik at "forsuring" nå blir basisklasse KI.
+NA-OC02;20231017;T981;RH;Endret definisjonsgrunnlaget for grunntypen fra JV_0a til JV_a
+NA-FB02;20231017;T1684;RH;Lagt til LM-SM som oLKM i denne hovedtypen.
+NA-TC03;20231019;T717;RH;Feil angivelse av TH-trinn son definerer hovedtrypen; endret fra TH_d til TH_y
+NA-OA01;20231021;T930-931;RH;Slettet VF basistrinn i begge grunntypedefinisjonene (det finnes ikke noe trinn 'VF_i'
+NA-VC01;20231021;T1513-4;RH;Feil i nummereringen av grunntypene; 06 var hoppet over!! Rettet 07 -> 06 og 08 -> 07 i kol. Q
+NA-MC05;20231021;T1533;RH;Retta KK i lista over oLKM (kol. T) til KA
+NA-MC04;20231021;T722;RH;Lagt til DL som oLKM i denne hovedtypen
+NA-MC05;20231021;T738;RH;Lagt til basistrinn y i definisjonen av grunntypen, dvs. DL_e -> DL_ey
+NA-MM02;20231021;T771;RH;Lagt til MK som oLKM i MM02
+NA-SC01;20231022;T1610;RH;Rettet feil trinnangivelse i celle S1610, fra z til y, og fjernet LM-HV som dLKM
+NA-SC01;20231022;T1611;RH;La til A i definisjonsgrunnlaget for grunntypen, så det ble HV-ABE
+NA-SC02;20231022;T1613;RH;Endret hovedtypens definisjonsgrunnlag fra DL_abcde til DL_e(-)
+NA-SC03;20231023;T1619;RH;Rettet feil trinnangivelse i celle S1619, fra z til y
+NA-SM03;20231023;T1633;RH;Lagt til MK som oLKM
+NA-SC05;20231023;T1624;RH;Lagt til SA og SM som oLKM
+NA-SA01;20231023;T1607-9;RH;I samråd med AKW forenklet navnet på NA-SC01 ved å droppe "sør for iskanten". Det er i tråd med navnsettingen av normale hovedtyper i andre hovedtypegruper, der vi ikke spesifiserer egenskaper som skiller fra spesielle hovedtyper i hovedtypenavnet.
+NA-SC06;20231023;T1627;RH;Forenklet definisjonsgrunnlaget for hovedtypen til PI_A. De andre LKM er ikke nødvendig for å definere hovedtypen!
+NA-MA02;20231023;T602-610;AEN/RH;Rettet HF_y til HF_z
+NA-MC02;20231023;T712-6;AEN/RH;Rettet HF_y til HF_z
+LM-KA_j;20231023;V360;AEN/RH;Rettet trinnbetegnelse
+NA-SC07;20231023;T1630;RH;Slettet TH som en av to dLKM for hovedtypen og endret dLKM fra IT til IS_A
+LC01-05;20231023;T840;AEN/RH;Lagt til [KA_w] i grunntypedefinisjonen
+SC07-02;20231023;T1632;TCvS/RH;Lagt til basistrinn SA_h i grunntypedefinisjonen; strøk "nesten" i grunntypenavnet
+NA-TC04;20231024;T1160;RH;Fjernet SA som dLKM for hovedtypen TC04
+RM-NH;20231025;V63-4;RH;Endret klassebetegnelser (de gamle var misvisende)
+NA-TK01;20231101;T1367;RH/HB;La til HR som oLKM i semi-naturlig eng
+NA-TK02;20231101;T1395;RH/HB;La til HR som oLKM i semi-naturlig strandeng
+NA-TO03;20231101;T1453;RH/HB;La til HR som oLKM i oppdyrket varig eng
+LM-KP;20231102;V906-918;RH;Rettet langkoder; siste ledd hadde forskjøvet seg
+LM-KP;20231102;V919;RH;La til ny klasse KU
+LM-KR;20231102;V930;RH;La til ny klasse KU
+KM-KP;20231102;V1038;RH;La til ny klasse KU
+KM-KR;20231102;V1045;RH;La til ny klasse KU
+NA-LA03;20231102;T823-5;AEN/RH;La til GS i grunntypedefinisjonene
+NA-LM03;20231102;T881,883;BD/RH;Dette trodde jeg var gjort for lenge sden; det er i hvert fall lenge siden det ble bestemt: Tidligere grunntyper LM03-02 og -04 eksisterer ikke og må slettes. Da rykker tidligere LM03-03 opp og blir LM03-02. Det får ingen konsekvenser for KE, men kodene for kartleggingsenhetene er basert på det sorterte regneraket natursystemTyper og er fortsatt feil. Jeg har ikke tstt sjansen på å røre dette artket, så dette må Øyvind gjøre.
+NA-OA02;20231102;T950;AEN/RH;Leddet GS_0abcd manglet i grunntypedefinisjonen; lagt til nå og merket med grønt i masterarket.
+NA-TG01;20231102;T1338;AEN/RH;Leddet ØD_0ABC mangler i grunntypedefinisjonen; lagt til nå og merket med grønt i masterarket.
+NA-TM03;20231102;T1426-30;AEN;Leddet DK_0ABCD i hakeparentes mangler i grunntypedefinisjonen av disse fem grunntypene; lagt til nå og merket med grønt i masterarket.
+NA-OA01;20231106;T922-5;BD/RH;Rettet skrivefeil: KA_cfefgh til KA_cdefgh
+I01-001:I01-054;20240423;T279-332;ST;Definisjonsgrunnlag: rettet skrivefeil Jb_* til JP_*
+TG01-38;20240425;T1325;ST;Definisjonsgrunnlag: rettet skrivefeil PD_* til PF_*
+*;20240426;V;ST;Opprettet kolonnene FP og SP, kolonner U & V, i variabelfanen slik at disse verdiene blir maskinlesbare
+LI-MS;20240426;T1765;ST;Skrivefeil: Hovedtypenavn: 'bløtbunni marine systemer' endret til 'bløtbunn i marine systemer'
+NA;20240426;T1445;ST;Skrivefeil: Hovedtypenavn: 'Vegkanter..' endret til 'vegkanter'
+GT: NK-C01;20240529;T1746;ST;7 HTG endret fra 0 til C
+GT: NK-C01;20240529;T1746;ST;Hovedtypegruppenavn fra 0 til "naturkompleks betinget av miljøstress"
+GT: NK-D01;20240529;T1755;ST;7 HTG endret fra 0 til D
+GT: NK-D01;20240529;T1756;ST;Hovedtypegruppenavn fra 0 til "naturkompleks betinget av regulerende forstyrrelse"
+GT: NK-C02;20240529;T1747;ST;7 HTG endret fra 0 til C
+GT: NK-C02;20240529;T1747;ST;Hovedtypegruppenavn endret fra 0 til "naturkompleks betinget av miljøstress"
+GT: NK-D02;20240529;T1756;ST;7 HTG endret fra 0 til D
+GT: NK-D02;20240529;T1756;ST;Hovedtypegruppenavn endret fra 0 til "naturkompleks betinget av regulerende forstyrrelse"
+GT: NK-E02;20240529;T1760;ST;7 HTG endret fra 0 til E
+GT: NK-E02;20240529;T1760;ST;Hovedtypegruppenavn endret fra 0 til "naturkompleks betinget av destabiliserende forstyrrelse"
+GT: NK-D03;20240529;T1757;ST;7 HTG endret fra 0 til D
+GT: NK-D03;20240529;T1757;ST;Hovedtypegruppenavn endret fra 0 til "naturkompleks betinget av regulerende forstyrrelse"
+GT: NK-C03;20240529;T1748;ST;7 HTG endret fra 0 til C
+GT: NK-C03;20240529;T1748;ST;Hovedtypegruppenavn endret fra 0 til "naturkompleks betinget av miljøstress"
+GT: NK-E03;20240529;T1761;ST;7 HTG endret fra 0 til E
+GT: NK-E03;20240529;T1761;ST;Hovedtypegruppenavn endret fra 0 til "naturkompleks betinget av destabiliserende forstyrrelse"
+GT: NK-C04;20240529;T1749;ST;7 HTG endret fra 0 til C
+GT: NK-C04;20240529;T1749;ST;Hovedtypegruppenavn endret fra 0 til "naturkompleks betinget av miljøstress"
+GT: NK-C05;20240529;T1750;ST;7 HTG endret fra 0 til C
+GT: NK-C05;20240529;T1750;ST;Hovedtypegruppenavn endret fra 0 til "naturkompleks betinget av miljøstress"
+GT: NK-C06;20240529;T1751;ST;7 HTG endret fra 0 til C
+GT: NK-C06;20240529;T1751;ST;Hovedtypegruppenavn endret fra 0 til "naturkompleks betinget av miljøstress"
+GT: NK-C07;20240529;T1752;ST;7 HTG endret fra 0 til C
+GT: NK-C07;20240529;T1752;ST;Hovedtypegruppenavn endret fra 0 til "naturkompleks betinget av miljøstress"
+GT: NK-C08;20240529;T1753;ST;7 HTG endret fra 0 til C
+GT: NK-C08;20240529;T1753;ST;Hovedtypegruppenavn endret fra 0 til "naturkompleks betinget av miljøstress"
+GT: NK-E01;20240529;T1759;ST;7 HTG endret fra 0 til E
+GT: NK-E01;20240529;T1759;ST;Hovedtypegruppenavn endret fra 0 til "naturkompleks betinget av destabiliserende forstyrrelse"
+FB03-02;20240529;T1703;ST;[11 GT] endret fra "01" til "02"
+SC05-02;20240529;T1624;ST;[11 GT] endret fra "01" til "02"
+TB01-07;20240530;T1117;ST;[M005] endret fra "4" til "7" (lyngskog)
+TB01-10;20240530;T1120;ST;[M005] endret fra "4" til "10" (lavskog)
+TB01-08;20240530;T1118;ST;[M005] endret fra "5" til "8" (lyng-lågurtskog)
+TB01-11;20240530;T1121;ST;[M005] endret fra "5" til "11" (lav-lågurtskog)
+TB01-09;20240530;T1119;ST;[M005] endret fra "6" til "9" (kalk-lyngskog)
+TB01-12;20240530;T1122;ST;[M005] endret fra "6" til "12" (kalk-lavskog)
+LM-HR;20240530;V6;ST;VarNavn endret fra 'hevdregime' til 'semi-naturlig hevdregime' slik at LM-HR ikke leses dobbelt inn til nin-kodeapi
+MO-IM;20240530;V798;ST;Langkode-formel endret radnummer fra 819 til 798 slik at langkode blir riktig(/unik)
+TB01-07-12,16-18;20240612;NA;SA;[M005] endret 7 til 12 og la til 16-18
+NA;NA;NA;NA;NA
+FL-J03;20241115;T101;ÅMN;rettet opp Hogback, var kommet noen feil inn i kodeleddene.
+SA-AA,SA-FA,SA-HA;20241115;V1095-1112;ÅMN;la inn nye variabler SA-AA, SA-FA, SA-HA.
+NA-OB01;20241115;T952;ÅMN;rettet kodeledd 6 fra NB til MB
+M005-kode, M020-kode, M050-kode;20241115;Ark:Typer;ÅMN;endret funksjon for å kjede sammen koder til kartleggingsenhetene, slik at koden bygges fra kun arket "Typer" uten å hente /matche navn og koder fra andre (midlertidige arbeids-)ark.
+M020/M020kode;20241115;Ark:Typer;ÅMN;endret M020/M020kode fra 3 til 4 for å matche M020navn og aggregering til M050.
+MA01-15;20241115;589;ÅMN;dupliserer rad 589 for å dele grunntypen på to kartleggingshenheter i M005 ("#01/02)
+MA02-14;20241118;605;ÅMN;dupliserer rad 605 (x4) for å dele grunntypen på flere kartleggingsenheter i samme0 M005. (#02/03/05/06)
+MA02-15;20241118;609;ÅMN;dupliserer rad 609 for å dele grunntypen på to kartleggingsenheter (#10/11)
+MA06-26;20241118;684;ÅMN;dupliserer rad for å dele grunntypen på tre kartleggingsenheter i M020 og M050 (#01/03/09)
+MA06-27;20241118;687;ÅMN;dupliserer rad for å dele grunntypen på to kartleggingsenheter i M020 og M050 (#03/09)
+MA06-28;20241118;689;ÅMN;dupliserer rad for å dele grunntypen på to kartleggingsenheter i M020 og M050 (#01/03)
+MA06-29;20241118;691;ÅMN;dupliserer rad for å dele grunntypen på to kartleggingsenheter i M020 og M050 (#02/04))
+MC01-04;20241118;711;ÅMN;dupliserer rad for å dele grunntypen på to kartleggingsenheter i M005 og M020 (#01/02))
+MC01-05;20241118;713;ÅMN;dupliserer rad for å dele grunntypen på to kartleggingsenheter i M005 og M020 (#01/02))
+MC02-06;20241118;721;ÅMN;dupliserer rad for å dele grunntypen på to kartleggingsenheter i  M020 (#01/02))
+MC02-10;20241118;726;ÅMN;dupliserer rad for å dele grunntypen i 4 kartleggingsenheter i M005 (#02/03/04/05)
+MC02-12;20241118;731;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#07/08) og i M020 (#03/04)
+LA02-09;20241118;815;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M050 (#01/02)
+LA02-14;20241118;821;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M050 (#01/02)
+LA02-25;20241118;833;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M050 (#03/04)
+LA02-30;20241118;839;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M050 (#03/04)
+OA02-01;20241118;952;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M050 (#01/02)
+OA02-02;20241118;954;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M050 (#01/02)
+OA02-03;20241118;956;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M050 (#01/02)
+OA02-06;20241118;960;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M050 (#03/04)
+OA02-07;20241118;962;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M050 (#03/04)
+OA02-08;20241118;964;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M050 (#03/04)
+OA02-11;20241118;968;ÅMN;dupliserer rad for å dele grunntypen på 3 kartleggingsenheter i M050 (#05/06/07)
+OA02-12;20241118;971;ÅMN;dupliserer rad for å dele grunntypen på 3 kartleggingsenheter i M050 (#05/06/07)
+OA02-13;20241118;974;ÅMN;dupliserer rad for å dele grunntypen på 3 kartleggingsenheter i M050 (#05/06/07)
+OA02-17;20241118;980;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M050 (#01/02)
+OA02-18;20241118;982;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M050 (#03/04)
+TA01-78;20241119;1110;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M020 (#02/03) og M050 (#01/02)
+TA01-80;20241119;1113;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M020 (#02/03) og M050 (#01/02)
+TE01-05;20241120;1267;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M005 (#03/05), M020 (#02/04) og M050 (#01/02)
+TE01-08;20241120;1271;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M005 (#03/05), M020 (#02/04) og M050 (#01/02)
+TE01-09;20241120;1273;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M020 (#02/04) og M050 (#01/02)
+TG01-02;20241120;1329;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M020 (#02/03)
+TG01-07;20241120;1335;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M020 (#02/03)
+TI01-09;20241120;1405;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M020 (#01/03)
+Ti01-10;20241120;1407;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M020 (#02/04)
+TK01-25;20241120;1434;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M020 (#02/05)
+TK01-26;20241120;1436;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M020 (#03/06)
+VA01-32;20241120;1539;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M050 (#01/02)
+VK02-04;20241120;1623;ÅMN;dupliserer rad for å dele grunntypen på 3 kartleggingsenheter i M005 (#01/02/03)  og 2 i M020 (#01/02)
+NA;20241120;Ark:typer;ÅMN;Endret funksjon i M005-kode, M020-kode og M050-kode for å generere koder når en grunntype "nesten alltid" skal inngå i kartleggingsenheten (eks: M020 = 01* gir M020-kode = NiN3.0-x-x-x-M020-01)
+FA02-(01-05);20241120;T1695-1699;ÅMN;endret til stor bokstav i definisjonsgrunnlag:  [VT_0Ab] ->  [VT_0AB]
+FA02-17;NA;NA;NA;definisjonsgrunnlag sier KA_w, men w er ikke definert. Skal det være KA_abcdefghij?
+LC01-05;NA;NA;NA;definisjonsgrunnlag sier KA_w, men w er ikke definert. Skal det være KA_abcdefghij?
+LI-MS02;20241120;T11815-1816;ÅMN;rettet duplikat av langkode og kortkode for to grunntyper i samme hovedtype
+NA;NA;NA;NA;NA
+LM-VM;20241122;V555;ÅMN;rettet feil i formel for sammenstilling av langkode
+TC02-05;20241218;T1178;ÅMN;endret grunntypenavn fra "karstgrotte og overheng" til "kalkgrotte" etter endring i NiN3.0_splitvar_RH_20241216.
+NA-TF01;20241218;T1317;ÅMN;endret definisjonsgrunnlag fra "SS_k(-)" til "SS_jk" etter endring i NiN3.0_SplitVar_RH_20241216
+VA01-20;20241218;T1527;ÅMN;fjernet "… i myrkant" fra grunntypenavn etter endring i NiN3.0_SplitVar_RH_20241216
+VB01-09;20241218;T1550;ÅMN;dupliserer rad for å dele grunntypen på 2 kartleggingsenheter i M020 (#02/03) etter endring i NiN3.0_splitvar_RH_20241216
+VB01-10;20241218;T1552;ÅMN;endret  M005 fra 3 til 4 etter endring i NiN3.0_SplitVar_RH_20241216
+LO-DV;20241219;V28;ÅMN;Endret navn på variabel fra "Dødvedobjekt" til "Dødvedobjekt i elveløp" etter endring av RH i SplitVar_RH_20241216.
+NO-NB;20241219;V59;ÅMN;Endret VarNavn fra "nakent berg på skogbunnen" til "nakent berg på marka" etter endring av RH i SplitVar..
+NO-AT-S;20241219;V1215;ÅMN;Endre fra "alle gamle trær av gitt takson" til "alle gamle trær av gitt treslag"  etter endring av RH i SplitVar_RH_20241216.
+NO-XK;20241219;V1220;ÅMN;endre fr "kelogadd" til "kelo-vedobjekt" etter endring av RH i SplitVar_RH_20241216.
+NO-XP;20241219;V1223;ÅMN;endre til "avbarket vedobjekt i eller langs rennende vann" (legger til "..eller langs..")  etter endring av RH i SplitVar_RH_20241216.
+RM-MT;20241219;V70-72;ÅMN;Ny variabel, oppsto etter behov ifm. Rødlistearbeidet juni2024
+TA01-41;20250107;T1073;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#01/02)
+TA01-44;20250107;T1077;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#05/06)
+TA01-47;20250107;T1081;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#09/10)
+TA01-50;20250107;T1085;ÅMN;dupliserer rad for å dele grunntypen i 4 kartleggingsenheter i M005 (#13/14/17/18)
+TA01-51;20250107;T1089;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#15/19)
+TA01-52;20250107;T1091;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#16/20)
+TA01-53;20250107;T1093;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#01/02)
+TA01-54;20250107;T1095;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#03/04)
+TA01-55;20250107;T1097;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#05/06)
+TA01-56;20250107;T1099;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#07/08)
+TA01-57;20250107;T1101;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#09/10)
+TA01-58;20250107;T1103;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#11/12)
+TA01-59;20250107;T1105;ÅMN;dupliserer rad for å dele grunntypen i 4 kartleggingsenheter i M005 (#13/14/17/18)
+TA01-60;20250107;T1109;ÅMN;dupliserer rad for å dele grunntypen i 4 kartleggingsenheter i M005 (#15/16/19/20)
+TA01-61;20250107;T1113;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#01/02)
+TA01-62;20250107;T1115;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#03/04)
+TA01-63;20250107;T1117;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#05/06)
+TA01-64;20250107;T1119;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#07/08)
+TA01-65;20250107;T1121;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#09/10)
+TA01-66;20250107;T1123;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#11/12)
+TA01-67;20250107;T1125;ÅMN;dupliserer rad for å dele grunntypen i 4 kartleggingsenheter i M005 (#13/14/17/18)
+TA01-68;20250107;T1129;ÅMN;dupliserer rad for å dele grunntypen i 4 kartleggingsenheter i M005 (#15/16/19/20)
+TA01-69;20250107;T1133;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#01/02)
+TA01-70;20250107;T1135;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#03/04)
+TA01-71;20250107;T1137;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#05/06)
+TA01-72;20250107;T1139;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#07/08)
+TA01-73;20250107;T1141;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#09/10)
+TA01-74;20250107;T1143;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M005 (#11/12)
+TA01-75;20250107;T1145;ÅMN;dupliserer rad for å dele grunntypen i 4 kartleggingsenheter i M005 (#13/14/17/18)
+TA01-76;20250107;T1149;ÅMN;dupliserer rad for å dele grunntypen i 4 kartleggingsenheter i M005 (#15/16/19/20)
+TA01-78;20250107;T1154;ÅMN;dupliserer rad for å dele grunntypen i 2 kartleggingsenheter i M050 (#01/02)
+NA-TA01;20250107;NA;ÅMN;Endret noen grunntypenavn ifb. Diverse rettinger etter endring av RS-tallet for LM-UE endret fre 2-4 og for LM-SV fra 4-6. nye KLE i M005 og M020 og nye aggregeringer. Etter rettinger fra RH, AB og HB.
+LM-SO_B;20250129;V195;ÅMN;mangler trinnbetegnelse i celle Q. Endret til samme som celle AD(opprinnelig trinnbetegnelse).
+LM-RU;20250109;V415;ÅMN;Endret variabelnavn fra "rasmark" til "rasutsatthet" i henhold til variabeltrinnen.
+4 stk grunntyper;NA;NA;ÅMN;definisjonsgrunnlag KA_w gir feil når nettsidene bygges. Ser ut til å gjelde 4 grunntyper. Kode for bygging av nettsidene endret av Stein 20.01.2025 og fungerer nå for disse typene.
+SA-DL og SA-DM;20250129;V1178-1179M;ÅMN;endret "feltsjikt" til "bunnsjikt" i variabelnavnet
+SA-LT;20250130;V1166;ÅMN;Nye variabler jf. Splitvar. Satt inn ny rad
+SA-MT;20250130;V1167;ÅMN;Nye variabler jf. Splitvar. Satt inn ny rad
+SA-HF;20250203;V1182;ÅMN;Fjernet etter endring i SplitVar /RH.
+SA-HH;20250203;V1183;ÅMN;Fjernet etter endring i SplitVar /RH.
+SA-HS;20250203;V1184;ÅMN;Fjernet etter endring i SplitVar /RH.
+variabler - "templater";20250203;V2-V16;ÅMN;Fjerner rader under rad "templater". Lagret her til høyre.
+NO-XI;20250206;1220;ÅMN;fjerne jf. Diskusjon med RH
+NO-XT;20250206;V1226;ÅMN;fjerne jf. Diskusjon med RH
+NO-GA_S;20250206;V1208;ÅMN;endre fra NO til RA i henhold til endringer i splitvar.
+NO-LA_S;20250206;V1211;ÅMN;endre fra NO til RA i henhold til endringer i splitvar.
+AD-TP;20250204;V1251-54;ÅMN;endret måleskala fra SI til SO
+VS-SS;20250204;V1304;ÅMN;Endret trinnverdi fra W til 0.
+MD-FR;20250205;V744-747;ÅMN;Endrer måleskala fra SO til SI, og trinn fra K1…etc til KA-KD. Jf diskusjon med RH
+TF-TP;20250205;V675-686;ÅMN;Endrer trinnkode fra A,B etc til KA,KB etc. jf diskusjon med RH
+RM-MT;20250205;V56-57;ÅMN;Endrer trinnkode fra A,B etc til KA,KB etc. jf diskusjon med RH
+LM-ED;20250205;V203-211;ÅMN;Endrer trinnkode fra A,B etc til KA,KB etc. jf diskusjon med RH
+LM-EF;20250205;V213-215;ÅMN;Endrer trinnkode fra A,B etc til KA,KB etc. jf diskusjon med RH
+LM-EL;20250205;V217-222;ÅMN;Endrer trinnkode fra A,B etc til KA,KB etc. jf diskusjon med RH
+LM-EP;20250205;V225-231;ÅMN;Endrer trinnkode fra A,B etc til KA,KB etc. jf diskusjon med RH
+LM-ES;20250205;V233-242;ÅMN;Endrer trinnkode fra A,B etc til KA,KB etc. jf diskusjon med RH
+LM-ET;20250205;V244-253;ÅMN;Endrer trinnkode fra A,B etc til KA,KB etc. jf diskusjon med RH
+MD-BF;20250206;V746-748;ÅMN;Endrer kodeledd 6 fra GE til FE jf diskusjon med RH.
+MD-BK;20250206;V749-751;ÅMN;Endrer kodeledd 6 fra GE til FE jf diskusjon med RH.
+MD-BS;20250206;V752-754;ÅMN;Endrer kodeledd 6 fra GE til FE jf diskusjon med RH.
+MD-AK;20250206;V775-777;ÅMN;Endrer kodeledd 6 fra GE til FE jf diskusjon med RH.
+LM-IG;20250206;V254-56;ÅMN;Endrer fra binær til SI-måleskala med trinn K0 og KA
+LM-II;20250206;V257-259;ÅMN;Endrer fra binær til SI-måleskala med trinn K0 og KA
+LM-IU;20250206;V260-262;ÅMN;Endrer fra binær til SI-måleskala med trinn K0 og KA
+MD-BF;20250206;V746-748;ÅMN;Endrer fra binær til SI-måleskala med trinn K0 og KA
+MD-BK;20250206;V749-751;ÅMN;Endrer fra binær til SI-måleskala med trinn K0 og KA
+MD-BS;20250206;V752-754;ÅMN;Endrer fra binær til SI-måleskala med trinn K0 og KA
+MD-AK;20250206;V775-777;ÅMN;Endrer fra binær til SI-måleskala med trinn KA og KB
+SA-AA;20250206;V1098-1101;ÅMN;Koder om trinn i henhold til trinnkoding i variabelen SA-AD (B = bartrær, E = edellauvtrær, L= boreale lauvtrær og V = pil og vier)
+bygd 11.02.2025.;NA;NA;NA;NA
+LA-K01;20250512;T477;ÅMN;Mangler grunntypenavn på  (den eneste) grunntypen under kystås og -slettelandskap. Hente fra hovedtypenavnet siden det kun er 1 grunntype? (Grunntypen bygges ikke på nettsiden pga manlger grunntypenavn)
+TU02-01;20250512;T1995;ÅMN;mangler grunntypenavn på (den eneste) grunntypen under livsmedium luft. Bygger ikke grunntype på nett. Navngi "Luft"?
+NA-TA01-16,17,18;20250606;Typer;ÅMN;rettet grunntypenummer. Tidligere eksisterte ikke nr 16, mens nr. 19 var dobbel.
+NA-FA02-16;20250623;typer;ÅMN;rettet grunntypenummer fra 18 til 16.
+RM-SA;20250729;V95;ÅMN;rettet feil i kolonne L "Varkode 2" fra "SA" til "SE". Følgefeil ved kjøring av csvbuilder ved mapping mellom grunntyper og variabelen LM-SA
+bygd 30.07.2025;NA;NA;NA;NA
+RM-IP_bc;20260303;Variabler;ÅMN;rettet kjed.sammen()-funksjon til lankgode på linjer for trinnene b og c.
+NA-TB01-19;20260414;typer;ÅMN;endret grunntypenummer fra 19 til 16, etter utsjekk med RH sin splitvar. 19 finnes ikke i denne hovedtypen
+NA-TG01-19;20260414;typer;ÅMN;endret grunntypenummer fra 19 til 16, etter utsjekk med RH sin splitvar. To grunntyper hadde nr 19. "Fjellhei-, leside- eller grasmarkspreget moreneblokkmark" endret til 16.
+NA-TK01-19;20260414;typer;ÅMN;endret grunntypenummer fra 19 til 16, etter utsjekk med RH sin splitvar. To grunntyper hadde nr 19. "kalkfattig åpen semi-naturlig ikke markryddet tørreng" endret til 16.
+NA-TA01;20260414;typer;ÅMN;Rettet GT-nummer i henhold til RH splitvar kodebase, NiN2-oversettelse og M0005. GT-numrene 16-17-18 og 19 var feil. Nå rettet
+LM-DL;20260518;Variabler;ÅMN;endret variabeltrinnavn iht. kommentar fra HaraldBratli; sublittoral skal være sublitoral.
+NA-VB01;20260727;typer;ÅMN;Endret aggregering av grunnype VB01-10 fra M020-02 til M020-03, og M050-01 til M050-02 [klart kalkrik..] etter utsjekk med RH.
+NA-TA01;20260727;Typer;ÅMN;Lagt til definisjonsgrunnlag for hovedtypen, LM-DK_GH (store blokker og fast fjell) og LM-SA_0 uten påvirkning av marin salinitet.
+Natursystem, Landskap;20261026;Typer;ÅMN;Endret definisjonsgrunnlagkoder til fulle kortkoder. Dobbeltsjekket mot variablene for å sikre at det ikke kom inn misfårståelser. 76 ulike variabler endret til full kortkode. NB: Må justere csv-builder slik at ut_data/grunntype_variabeltrinn_mapping.csv og ut_data/hovedtype_variabeltrinn_mapping.csv blir korrekt!
+LC01-05;20261029;Typer;ÅMN;Endret definisjonsgrunnlag KA_w til KA_abcdefghi for å støtte kodebasen.
+VM01-04;20261029;Typer;ÅMN;Endret definisjonsgrunnlag KA_w til KA_abcdefghi for å støtte kodebasen.
+VM01-06;20261029;Typer;ÅMN;Endret definisjonsgrunnlag KA_w til KA_abcdefghi for å støtte kodebasen.
+FA02-17;20261029;Typer;ÅMN;Endret definisjonsgrunnlag KA_w til KA_abcdefghi for å støtte kodebasen.
+OA02-17 og -18;20261029;Typer;ÅMN;Definisjonsgrunnlag feil? Hva betyr SM_d+ fra beskrivelsen på nett? Endrer også LM-NT_y (finnes ikke) til LM-NT_c (endetrinnet i LM-NT).
+OC01-03, -06, -10, -14;20261029;Typer;ÅMN;rettet definisjonsgrunnlag LM-DK_Y til LM-DK_H
+OC02-04, -08, -09;20261029;Typer;ÅMN;rettet definisjonsgrunnlag LM-DK_Y til LM-DK_H
+NA-TC01;20261029;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-SA_b til LM-SA_bcdefgh ("fra ultrabrakt til normalsalt")
+TN-TC02;20261029;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-GS_a til LM-GS_abcdy
+NA-TC03;20261029;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-SA_b til LM-SA_bcdefgh ("fra ultrabrakt til normalsalt")
+NA-TC04;20261029;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-SF_b til LM-SF_by. Bør også LM-SA_z være definisjonen? Evt. ta over for LM-SF_by?
+NA-TC05;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-SA_b til LM-SA_bcdefgh ("fra ultrabrakt til normalsalt")
+NA-TC06;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-NG_b, LM-HF_c til LM-NG_bcdy, LM-HF_cdz. NB: Beskrivelse på nett sier både minst HF_c og HF_bcd
+NA-TC07;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-NG_b, LM-HF_0 til LM-NG_bcdy, LM-HF_0a. LM-VI_a ikke nevnt i beskrivelse på nett?
+NA-TC08;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-SV_A til LM-SV_abcdefg
+NA-TD02;20261030;Typer;ÅMN;rettet definisjonsgrunnlag LM-PF_A, LM-FU_b til LM-PF_A, LM-FU_bcdy. NB: På nett beskrives "klart flomskredutsatt LM-FU_b", men ingen trinn heter "klart flomskredutsatt". I tillegg nevnes ikke LM-PF på nett.
+NA-TD04;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-VS_b til LM-VS_bcde
+NA-TD05;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-NB_b til LM-NB_bc
+NA-TD06;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-VI_b til LM-VI_bcy
+NA-TE01;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-SS_i(-) til LM-SS_bcdefghi
+NA-TE02;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-SU_b til LM-SU_bcdy
+NA-TE03;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-VF_f, LM-TV_i(‒) til LM-VF_fghy, LM-TV_abcdefghi. NB: bør presisere definisjon på nett (hva betyr "LM-TV_i eller lavere", og hva betyr "LM-VF_f eller høyere"?)
+NA-TE04;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-OV_A, LM-TV_h(‒), til LM-OV_A, LM-TV_defgh
+NA-TE05;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-OF_b til LM-OF_bcdy
+NA-TE06;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-ST_J, LM-TV_i(‒), LM-SA_b til LM-ST_J, LM-TV_ijk, LM-SA_bcdefgh
+NA-TE07;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-ST_J, LM-TV_i(-), LM-SA_0a til LM-ST_J, LM-TV_ghi, LM-SA_0a
+NA-TE08;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-VF_f, LM-TV_i(‒) til LM-VF_fghy, LM-TV_abcdefghi
+NA-TF02;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-VF_a til LM-VF_abcde
+NA-TH01;20261030;Typer;ÅMN;La til definisjonsgrunnlag RM-SO_abcd boreonemoral til nordboreal. Legge til hevdintensitet? Åpning av tresjiktet (LM-HA_?) Hlstingsintensitet LM-HH_a (Svak beitepåvirkning i utmark)? KM-BT aktuelt beitetrykk_01?
+NA-TK01;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-HA_b til LM-HA_bcy
+NA-TK02;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-SA-b til LM-SA_bcdefgh, og LM-TV_k(-) til LM-TV_fghijk, og LM-HH_b til LM-HH_bcy NB: "minst LM-HH_b" eller skal det være "kun" LM-HH_b?
+NA-VC02;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-KI_d til LM-KI_defy, og la til LM-SV_0ab. NB_ NA-VC02 og NA-VC03 har samme definisjon, og skilles kun på torvakkumulering som ikke har en tydelig variabeldefinisjon.
+NA-VC03;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-KI_d til LM-KI_defy, og la til LM-SV_0ab. NB_ NA-VC02 og NA-VC03 har samme definisjon, og skilles kun på torvakkumulering som ikke har en tydelig variabeldefinisjon.
+NA-VE01;20261030;Typer;ÅMN;rettet definisjonsgrunnlag fra LM-OF_b til LM-OF_bcdy, NB: på nett står ikke variabeltrinndefinisjoner, og beskrivelsen sier "betydelig preg av oppfrysing".
+NA-VF02;20261030;Typer;ÅMN;definisjonsgrunnlag beskrivelse på nett feil "Unntaksvis finnes hovedtypen også langs svært roligflytende elver (MD-MB_1).". Hva menes emd MD-MB_1, og skal det egentlig være LM-VT_B (vanntilførsel fra stilleflytende elver)? Endret på nett til LM-VT_B.
+NA-LA01;20261030;Typer;ÅMN;La til LM-DL_0abcde i definisjonsgrunnlag.
+NA-LA02;20261030;Typer;ÅMN;La til LM-DL_0abcde i definisjonsgrunnlag.
+NA-LA03;20261030;Typer;ÅMN;La til LM-DL_y i definisjonsgrunnlag.
+NA-LC04;20261030;Typer;ÅMN;Rettet definisjonsgrunnlag fra LM-OM_b til LM-OM_by
+NA-LC06;20261030;Typer;ÅMN;Rettet definisjonsgrunnlag fra LM-NG_b til LM-NG_bcdy
+NA-MA01;20261030;Typer;ÅMN;La til LM-DL_abcde, LM-TV_ i definisjonsgrunnlag.
+NA-MA02;20261030;Typer;ÅMN;LM-DL_abcde, LM-TV_0
+NA-MA03;20261030;Typer;ÅMN;La til LM-DL_y i definisjonsgrunnlaget
+NA-MA04;20261030;Typer;ÅMN;LM-DL_0, LM-TV_abcdefgh
+NA-MA05;20261030;Typer;ÅMN;LM-DL_0, LM-TV_abcdefgh
+NA-MA06;20261030;Typer;ÅMN;La til LM-DL_y i definisjonsgrunnlaget.
+TH01-02;20261104;Typer;ÅMN;La til "avskoget" i grunntypenavnet.
+AD-ØD_F;20261113;Variabler;ÅMN;Nytt variabeltrinn, F, Økologisk differensiert mark med myrpreg
+AD-IE;20261113;Variabler;ÅMN;Nytt variabelnavn, fra "suksesjonsstadium" til "Stadium i langvarig suksesjon", for å skille tydelig fra andre suksesjonsvariabler
+AD-IK;20261113;Variabler;ÅMN;Ny variabel, stadium i kortvarig suksesjon, til årsjul 2026-2027.
+AD-SS;20261113;Variabler;ÅMN;Ny variabel, omtalt som AD-SX under utredningsarbeidet i NiN3SD5 om suksesjoner
+AD-FB;20261113;Variabler;ÅMN;Ny variabel, foreslått ifbm. FOU-prosjekt om revidert kartleggingsmetodikk i skogvernkartlegging.
+AD-FL;20261113;Variabler;ÅMN;Ny variabel, foreslått ifbm. FOU-prosjekt om revidert kartleggingsmetodikk i skogvernkartlegging.
+SA-AD;20261113;Variabler;ÅMN;Nye forenklede trinnavn
+SA-AR;20261113;Variabler;ÅMN;Ny variabel, foreslått ifbm. FOU-prosjekt om revidert kartleggingsmetodikk i skogvernkartlegging.
+SA-EA;20261113;Variabler;ÅMN;Ny variabel
+SA-EL;20261113;Variabler;ÅMN;Ny variabel
+SA-EM;20261113;Variabler;ÅMN;Ny variabel
+NO-MA, -MB, -MC, -MD;20261113;Variabler;ÅMN;treslagsspesifikke, derfor lagt inn kodesuffix -S
+NO-ME, -MF, -MG, -MH;20261113;Variabler;ÅMN;nye variabler for store trær uasnett treslag (summerer opp over alle streslag for variablene NO-MA, -MB, -MC, -MD)
+NO-XC;20261113;Variabler;ÅMN;Ny variabel
+NO-XV;20261113;Variabler;ÅMN;ny variabel
+LM-ST_K;20261113;Variabler;ÅMN;Ny substrattype, trinn K kalkmergel
+LM-KR_0;20261113;Variabler;ÅMN;nytt trinn, nulltrinn
+LM-KP_0;20261113;Variabler;ÅMN;nytt trinn, nulltrinn
+LM-KP_P;20261113;Variabler;ÅMN;nytt trinn, ny klasse P torvtekt
+LM-VI_b;20261113;Variabler;ÅMN;RH har justert inngangskravet til VI for rabbe til VI_b, og betegnelsene bør justeres deretter. Det er gjort for å harmonisere bruken av VI med RU, SU, FU, OF etc."Temmelig sterkt vindpreget " -> "Klart vindpreget"
+LM-VR;20261116;Variabler;ÅMN;Ny variabel vannforstyrrelsesregime, som ogsa var med i NiN2. Enkel faktorvariabel med måleskala SI. 2 klasser, for A Bølgepåvirknning og B tidevannsstrømpåvirkning. (i NiN2 heter den vannpåvirkningsregime, og skiller mellom stress pga tidevann eller forstyrrelse pga bølger. Bør den hete vannpåvirkningsregime?) https://artsdatabanken.no/Pages/179782/
+KM-KP_0;20261116;Variabler;ÅMN;Nytt variabeltrinn, 0-trinn ingen påvirkning
+KM-KR;20261116;Variabler;ÅMN;Nytt nulltrinn, og ny trinninndeling som deler trinn A inn i 7 trinn for kategori av gjenoptatt jordbrukspraksis, og nytt trinn L fjerning av spesifikke arter. Gamle trinn i tabell til høyre her i loggen
+KM-SI;20261116;Variabler;ÅMN;Ny variabel, utfyller aktuelt beitetrukk.
+MO-AL;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til BK.
+MO-BB;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til P*
+MO-DE;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til B.
+MO-ED;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til P*
+MO-EI;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til P*
+MO-EL;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til P*
+MO-EM;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til P*
+MO-ES;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til P*
+MO-FB;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til P*
+MO-HE;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til BK.
+MO-IL;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til P*
+MO-IM;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til P*.
+MO-MU;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til P*.
+MO-TD;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til P*.
+MO-TL;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til P*.
+MO-TM;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til P*.
+MO-UE;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til P*.
+MO-VD;20261116;Variabler;ÅMN;Ny måleskala, endret fra DT* til P*.
+TA03-17;20261116;Typer;ÅMN;Ny grunntype, fyller økologisk rom for kombinasjonen av variablene som definerer i hovedtypen.
+TH01-15;20261116;Typer;ÅMN;Ny grunntype, fyller økologisk rom for kombinasjonen av variablene som definerer i hovedtypen.
+NA-VA02;20261116;Typer;ÅMN;Ny hovedtype, manglende type i realisert prosess-underkategori for åpen grunn våtmark i normal variasjonsbredde.
+TH01-10 - -15;20261116;Typer;ÅMN;Navnejusteringer av grunntyper og M005 for konsistent navnsetting innen hovedtypen. Kontrollsjekk navnsettingen.
+FL-A11;20261116;Typer;ÅMN;Ny hovedtype, mangel oppdaget av landform-ekspertgruppe ifbm. Rødlistearbeidet 2025
+NA-VB01-09 og -10;20261116;Typer;ÅMN;justerte grunntypenavn for å passe med hovedtypeinndelingen og navnsettingen av kalktrinnene.
+VS-SS;20261123;Variabler;ÅMN;Endret måleskala fra SI til SO
+RM-MB-S;20261123;Variabler;ÅMN;La til kodesuffix -S for art
+NA-MF01;20261124;Typer;ÅMN;Endret Definisjonsgrunnlag fra LM-SA_e(-) til LM-SA_bcde
+NA_SC02;20261124;Typer;ÅMN;endret definisjonsgrunnlag fra LM-DL_e(-) til LM-DL_abcde
+NA;NA;NA;NA;NA
+NA;NA;NA;NA;NA
+NA;NA;NA;NA;NA
+NA;NA;NA;NA;NA
+NA;NA;NA;NA;NA
+NA;NA;NA;NA;NA
+NA;NA;NA;NA;NA
+NA;NA;NA;NA;NA
+NA;NA;NA;NA;NA
+NA;NA;NA;NA;NA
+forslag til justeringer:;NA;NA;NA;Legge til kolonner i Typer for å indikere mapping av (grunn-/hoved-)typer mot andre typologier, som IUCN GET, EU-typologien, m.fl.?
+NiN-3.0-T-C-PE-NA-MB-VA01-01;NA;Typer;NA;kartleggingsenheter nye navn i kartleggingsveilederen?
+NA-VF02;NA;Typer;NA;definisjonsgrunnlag stemmer ikke overens mellom HT og GT? HT: VT_ABD, GT: VT_A eller VT_D (VT_B mangler)
+TK01-27;NA;TYper;ÅMN;definisjon av grunntypen LM-KA_fghi? Eller LM-KA_ghi? Alle andre grunntyper har LM-KA_ghi eller _def, men denne er eneste med LM-SS_ghi (stabilisert sand), så den må kanskje romme større kalkvariasjon også?
+NA-TA01;NA;typer;ÅMN;aggregeringer av fosseberg og knauser, og flomsoneberg og knauser til M020 ikke konsekvent og logisk mtp. Definisjonsgrunnlag. Se f.eks. LM-UE_0abc aggregeres til M020-02 som er uttørkingseksponert.
+AD-TP;NA;variabler;ÅMN;PÅ nett står det måleskala SI (ikke ordnet faktro), mens i kodebasen er det SO (ordnet). Trinnene er også ordnet. Endre på nett?
+naturkompleks;NA;naturkompleks;NA;hva betyr definisjonsgrunnlaget?
+definisjonsgrunnlag rasmark og rasmarkeng;NA;typer;ÅMN;Rasmarkeng har definisjon LM-RU_b, og rasmark har LM-RU_d, dvs det er et område i mellom som er et økologisk hull i systemet. Hvor skal områder som er LM-RU_c?
+LM-HM;NA;variabler;ÅMN;måleskala SI pånett, SO her, trinn 0,a,b,c,d,y. Endre til SI og trinn A;B,C,D,e
+NA;NA;variabler;NA;Har vi variabel som er dekkende for torvdannende våtmarkssystem? Nei, prosessunderkategori

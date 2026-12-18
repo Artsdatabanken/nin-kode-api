@@ -17,6 +17,7 @@ namespace NiN3.Infrastructure.Services
     {
         private readonly ILogger<TypeApiService> _logger;
         private readonly NiN3DbContext _context;
+        private readonly NiNkodeMapper _kodeMapper;
         private IConfiguration _conf;
         private IMapper _mapper;
         private List<CsvdataImporter_htg_ht_gt_mapping> csvdataImporter_Htg_Ht_Gt_Mappings;
@@ -25,9 +26,13 @@ namespace NiN3.Infrastructure.Services
         private ILogger<TypeApiService> logger;
 
         public TypeApiService(NiN3DbContext context, ILogger<TypeApiService> logger)
+            : this(context, logger, NiNkodeMapper.Instance) { }
+
+        public TypeApiService(NiN3DbContext context, ILogger<TypeApiService> logger, NiNkodeMapper kodeMapper)
         {
             _context = context;
             _logger = logger;
+            _kodeMapper = kodeMapper ?? throw new ArgumentNullException(nameof(kodeMapper));
         }
 
         /// <summary>
@@ -38,7 +43,7 @@ namespace NiN3.Infrastructure.Services
         /// <returns>A VersjonDto containing all codes for the given version.</returns>
         public async Task<VersjonDto> AllCodesAsync(string versjon, string typename)
         {
-            var mapper = NiNkodeMapper.Instance;
+            var mapper = _kodeMapper;
             var query = _context.Versjon
                 .AsNoTracking()
                 .AsSplitQuery();   
@@ -95,13 +100,12 @@ namespace NiN3.Infrastructure.Services
              .AsNoTracking()
              .First();
             //return type != null ? _mapper.Map<TypeDto>(type) : null;
-            return type != null ? NiNkodeMapper.Instance.Map(type) : null;
+            return type != null ? _kodeMapper.Map(type) : null;
         }
 
         public KlasseDto GetTypeklasse(string kortkode, string versjon) {
-            //var mapper = NiNkodeMapper.Instance;
             var alleKortkoderForType = _context.AlleKortkoder.Where(a => a.Kortkode == kortkode && a.Versjon.Navn == versjon).FirstOrDefault();
-            return alleKortkoderForType != null ? NiNkodeMapper.Instance.Map(alleKortkoderForType) : null;            
+            return alleKortkoderForType != null ? _kodeMapper.Map(alleKortkoderForType) : null;
             //return alleKortkoderForType != null ? _mapper.Map<KlasseDto>(alleKortkoderForType) : null;
         }
 
@@ -126,7 +130,7 @@ namespace NiN3.Infrastructure.Services
                 .AsNoTracking()
                 .ToList();
             hovedtypegruppe.Konverteringer = konverteringer;
-            return hovedtypegruppe != null ? NiNkodeMapper.Instance.Map(hovedtypegruppe) : null;
+            return hovedtypegruppe != null ? _kodeMapper.Map(hovedtypegruppe) : null;
         }
 
         public HovedtypeDto GetHovedtypeByKortkode(string kode, string versjon)
@@ -166,7 +170,7 @@ namespace NiN3.Infrastructure.Services
                 .Include(k => k.Versjon).Include(k => k.ForrigeVersjon)
                 .AsNoTracking()
                 .ToList();
-                hovedtypeDto = NiNkodeMapper.Instance.Map(hovedtype);              
+                hovedtypeDto = _kodeMapper.Map(hovedtype);
                 foreach (var variabeltrinn in hovedtypeDto.Variabeltrinn)
                 {
                     variabeltrinn.Maaleskala.Trinn = variabeltrinn.Maaleskala.Trinn.OrderBy(t => t.Verdi).ToList();
@@ -199,7 +203,7 @@ namespace NiN3.Infrastructure.Services
                 .Include(k => k.Versjon).Include(k => k.ForrigeVersjon)
                 .AsNoTracking()
                 .ToList();
-                gtd = NiNkodeMapper.Instance.Map(grunntype);
+                gtd = _kodeMapper.Map(grunntype);
                 // Sort Trinn by Verdi here
                 foreach (var variabeltrinn in gtd.Variabeltrinn)
                 {
@@ -241,7 +245,7 @@ namespace NiN3.Infrastructure.Services
             }
 
             var firstKartleggingsenhet = kartleggingsenheter.FirstOrDefault();
-            return firstKartleggingsenhet != null ? NiNkodeMapper.Instance.Map(firstKartleggingsenhet, includeHierarchy) : null;
+            return firstKartleggingsenhet != null ? _kodeMapper.Map(firstKartleggingsenhet, includeHierarchy) : null;
         }
 
          public IEnumerable<KartleggingsenhetDto> GetAllKartleggingsenheterByKortkode(string kode, string versjon, bool includeHierarchy)
@@ -275,7 +279,7 @@ namespace NiN3.Infrastructure.Services
                     .ToList();
             }
             
-            return kartleggingsenheter.Select(k => NiNkodeMapper.Instance.Map(k, includeHierarchy)).ToList();
+            return kartleggingsenheter.Select(k => _kodeMapper.Map(k, includeHierarchy)).ToList();
         }
 
         public IEnumerable<KartleggingsenhetDto> GetKartleggingsenheter(string versjon, string scale, bool includeHierarchy, int page, int pageSize)
@@ -314,7 +318,7 @@ namespace NiN3.Infrastructure.Services
                     .ToList();
             }
 
-            return kartleggingsenheter.Select(k => NiNkodeMapper.Instance.Map(k, includeHierarchy)).ToList();
+            return kartleggingsenheter.Select(k => _kodeMapper.Map(k, includeHierarchy)).ToList();
         }
 
         private MaalestokkEnum? ParseScale(string scale)

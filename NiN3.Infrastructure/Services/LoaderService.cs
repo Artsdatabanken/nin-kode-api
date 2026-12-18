@@ -24,7 +24,7 @@ namespace NiN.Infrastructure.Services
         public List<CsvdataImporter_hovedtype_grunntype_mapping> csvdataImporter_Hovedtype_Grunntype_Mappings { get; set; }   
         public List<CsvdataImporter_Type_Htg_mapping> csvdataImporter_Type_Htg_Mappings { get; set; }
 
-        string logpath = $"{Path.Combine(Directory.GetParent(Directory.GetCurrentDirectory()).Parent.Parent.Parent.FullName)}\\NiN3.Console\\temp\\nin3LoaderLogg_{DateTime.Now.ToString("yyyyMMddHHmmss")}.log";
+        string logpath = Path.Combine(Directory.GetCurrentDirectory(),"temp",$"nin3LoaderLogg_{DateTime.Now:yyyyMMddHHmmss}.log");
         public List<NiN3.Core.Models.Type> _typer { get; set; }
 
         private Versjon? _versjon;
@@ -166,32 +166,54 @@ namespace NiN.Infrastructure.Services
 
         public void LoadTypeData()
         {
-            WriteToFile("\n\n********  LoadTypeData");
-            var tbls = Tabeller();
-            if (_context.Type.Count() == 0)
+            try
             {
-                var typer = CsvdataImporter_Type.ProcessCSV("in_data/csvfiles/type.csv");
-                foreach (var type in typer)
-                {
-                    var t = new NiN3.Core.Models.Type()
+                WriteToFile("\n\n******** LoadTypeData");
+
+              var tbls = Tabeller();
+
+                if (_context.Type.Count() == 0)
+              {
+                 var typer = CsvdataImporter_Type.ProcessCSV(
+                     "in_data/csvfiles/type.csv"
+                 );
+
+                  foreach (var type in typer)
                     {
-                        Navn = type.Typekategori2!=null?EnumUtil.ToDescriptionBlankIfNull(type.Typekategori2): EnumUtil.ToDescriptionBlankIfNull(type.Typekategori),
-                        Kode = type.Kode,
-                        Ecosystnivaa = type.Ecosystnivaa,
-                        Typekategori = type.Typekategori,
-                        Typekategori2 = type.Typekategori2,
-                        Versjon = Versjon
-                    };
-                    t.Langkode = LangkodeForTypeObject(TypeklasseTypeEnum.T, type.Kode, t);
-                    _context.Add(t);
+                        var t = new NiN3.Core.Models.Type()
+                       {
+                           Navn = type.Typekategori2 != null
+                               ? EnumUtil.ToDescriptionBlankIfNull(type.Typekategori2)
+                               : EnumUtil.ToDescriptionBlankIfNull(type.Typekategori),
+                            Kode = type.Kode,
+                            Ecosystnivaa = type.Ecosystnivaa,
+                            Typekategori = type.Typekategori,
+                            Typekategori2 = type.Typekategori2,
+                            Versjon = Versjon
+                         };
+
+                         t.Langkode = LangkodeForTypeObject(
+                            TypeklasseTypeEnum.T, type.Kode, t
+                        );
+
+                        _context.Add(t);
+                    }
+
+                    _context.SaveChanges();
                 }
-                _context.SaveChanges();
+                else
+                {
+                    WriteToFile("Type table already contains data!");
+                }
             }
-            else
+            catch (Exception ex)
             {
-                WriteToFile("Objecttype <<Type>> allready has data!");
-            }
+            Console.WriteLine(ex.ToString());
+            WriteToFile("LoadTypeData ERROR: " + ex.ToString());
+            throw;
         }
+    }
+
 
 
         /// <summary>
@@ -1579,12 +1601,16 @@ public void CreateDuplikateLangkoderView() {
         public void WriteToFile(string text)
         {
             Console.WriteLine(text);
-            //getstring from current datetime in format yyyyMMddHHmmss
-            //string datetime = DateTime.Now.ToString("yyyyMMddHHmmss");            
-            // This text is added only once to the file.
+
+            var directory = Path.GetDirectoryName(logpath);
+
+            if (!string.IsNullOrEmpty(directory))
+            {
+                Directory.CreateDirectory(directory);
+            }
+
             if (!File.Exists(logpath))
             {
-                // Create a file to write to.
                 using (StreamWriter sw = File.CreateText(logpath))
                 {
                     sw.WriteLine(text);
@@ -1592,13 +1618,11 @@ public void CreateDuplikateLangkoderView() {
             }
             else
             {
-                // This text is always added, making the file longer over time
-                // if it is not deleted.
                 using (StreamWriter sw = File.AppendText(logpath))
                 {
                     sw.WriteLine(text);
                 }
-            }   
+            }
         }
     }
 }
