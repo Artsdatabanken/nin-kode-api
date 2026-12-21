@@ -1,0 +1,960 @@
+Langkode;Trinn;Trinnverdi;MåleskalaNavn
+NiN-3.0-V-A-N-LM-GK-W-AN-0;LM-AN_0;ingen;AN-SO
+NiN-3.0-V-A-N-LM-GK-W-AN-a;LM-AN_a;moderat næringstilførselsreduksjon;AN-SO
+NiN-3.0-V-A-N-LM-GK-W-AN-b;LM-AN_b;sterk næringstilførselsreduksjon;AN-SO
+NiN-3.0-V-A-M-KM-GE-JB-SI-0;KM-SI_0;uten eller minimale spor etter slått;SI-SO
+NiN-3.0-V-A-M-KM-GE-JB-SI-01;KM-SI_01;svake spor etter slått;SI-SO
+NiN-3.0-V-A-M-KM-GE-JB-SI-02;KM-SI_02;moderat slåtteintensitet;SI-SO
+NiN-3.0-V-A-M-KM-GE-JB-SI-03;KM-SI_03;temmelig høy slåtteintensitet;SI-SO
+NiN-3.0-V-A-M-KM-GE-JB-SI-04;KM-SI_04;høy slåtteintensitet;SI-SO
+NiN-3.0-V-A-M-KM-GE-JB-SI-y;KM-SI_y;svært høy slåtteintensitet;SI-SO
+NiN-3.0-V-A-M-KM-GE-JB-BT-0;KM-BT_0;minimalt spor etter beite;BT-SO
+NiN-3.0-V-A-M-KM-GE-JB-BT-1;KM-BT_1;lavt beitetrykk;BT-SO
+NiN-3.0-V-A-M-KM-GE-JB-BT-02;KM-BT_02;moderat beitetrykk;BT-SO
+NiN-3.0-V-A-M-KM-GE-JB-BT-03;KM-BT_03;temmelig høyt beitetrykk;BT-SO
+NiN-3.0-V-A-M-KM-GE-JB-BT-04;KM-BT_04;høyt beitetrykk;BT-SO
+NiN-3.0-V-A-M-KM-GE-JB-BT-y;KM-BT_y;overbeitet;BT-SO
+NiN-3.0-V-A-M-RM-GK-W-AI-0;RM-AI_0;minimal arealbruk;AI-SO
+NiN-3.0-V-A-M-RM-GK-W-AI-a;RM-AI_a;lite arealbruk;AI-SO
+NiN-3.0-V-A-M-RM-GK-W-AI-b;RM-AI_b;bebygde områder;AI-SO
+NiN-3.0-V-A-M-RM-GK-W-AI-c;RM-AI_c;tettbebyggelse;AI-SO
+NiN-3.0-V-A-M-RM-GK-W-AI-d;RM-AI_d;by;AI-SO
+NiN-3.0-V-A-M-RM-GK-W-AI-e;RM-AI_e;stor by;AI-SO
+NiN-3.0-V-A-N-RM-GK-W-KY-0;RM-KY_0;med kystlinje;KY-SO
+NiN-3.0-V-A-N-RM-GK-W-KY-a;RM-KY_a;kystnær;KY-SO
+NiN-3.0-V-A-N-RM-GK-W-KY-b;RM-KY_b;innland;KY-SO
+NiN-3.0-V-B-N-AD-FK-W-UT-0;AD-UT_0;balanse mellom trofiske nivåer;UT-SI
+NiN-3.0-V-B-N-AD-FK-W-UT-A;AD-UT_A;alternativ stabil artssammensetning;UT-SI
+NiN-3.0-V-A-N-RM-GK-W-BA-0;RM-BA_0;Norskehavet;BA-SO
+NiN-3.0-V-A-N-RM-GK-W-BA-a;RM-BA_a;Nordsjøen nord;BA-SO
+NiN-3.0-V-A-N-RM-GK-W-BA-b;RM-BA_b;Nordsjøen sør;BA-SO
+NiN-3.0-V-A-N-RM-GK-W-BA-c;RM-BA_c;Skagerrak vest;BA-SO
+NiN-3.0-V-A-N-RM-GK-W-BA-d;RM-BA_d;Skagerrak øst;BA-SO
+NiN-3.0-V-B-N-SA-FE-AR-AD-0;SA-AD_0;Åpen mark;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-B;SA-AD_B;Uspesifisert barblandingsskog;AD-SI
+NiN-3.0-V-A-N-LM-FK-W-BK-0;LM-BK_0;ikke-avvikende;BK-SI
+NiN-3.0-V-A-N-LM-FK-W-BK-A;LM-BK_A;ultramafisk;BK-SI
+NiN-3.0-V-A-N-LM-FK-W-BK-B;LM-BK_B;jern-rik;BK-SI
+NiN-3.0-V-A-N-LM-FK-W-BK-C;LM-BK_C;kobber-rik;BK-SI
+NiN-3.0-V-A-N-LM-FK-W-BK-D;LM-BK_D;lava;BK-SI
+NiN-3.0-V-A-N-RM-GK-W-SE-a;RM-SE_a;sterkt oseanisk seksjon;SE-SO
+NiN-3.0-V-A-N-RM-GK-W-SE-b;RM-SE_b;klart oseanisk seksjon;SE-SO
+NiN-3.0-V-A-N-RM-GK-W-SE-c;RM-SE_c;svakt oseanisk seksjon;SE-SO
+NiN-3.0-V-A-N-RM-GK-W-SE-d;RM-SE_d;overgangsseksjon;SE-SO
+NiN-3.0-V-A-N-RM-GK-W-SE-e;RM-SE_e;svakt kontinental seksjon;SE-SO
+NiN-3.0-V-A-N-RM-GK-W-SE-f;RM-SE_f;klart kontinental seksjon;SE-SO
+NiN-3.0-V-A-N-RM-GK-W-SO-a;RM-SO_a;nemoral sone;SO-SO
+NiN-3.0-V-A-N-RM-GK-W-SO-a;RM-SO_a;boreonemoral sone;SO-SO
+NiN-3.0-V-A-N-RM-GK-W-SO-b;RM-SO_b;sørboreal sone;SO-SO
+NiN-3.0-V-A-N-RM-GK-W-SO-c;RM-SO_c;mellomboreal sone;SO-SO
+NiN-3.0-V-A-N-RM-GK-W-SO-d;RM-SO_d;nordboreal sone;SO-SO
+NiN-3.0-V-A-N-RM-GK-W-SO-e;RM-SO_e;lavalpin sone;SO-SO
+NiN-3.0-V-A-N-RM-GK-W-SO-f;RM-SO_f;mellomalpin/mellomarktisk sone;SO-SO
+NiN-3.0-V-A-N-RM-GK-W-SO-g;RM-SO_g;høyalpin/nordarktisk sone;SO-SO
+NiN-3.0-V-A-M-LM-FK-W-BM-A;LM-BM_A;introduksjon av fiskeart;BM-SI
+NiN-3.0-V-A-M-LM-FK-W-BM-B;LM-BM_B;bortfall av fiskeart;BM-SI
+NiN-3.0-V-A-M-LM-FK-W-BM-C;LM-BM_C;introduksjon av andre dyregrupper enn fisk;BM-SI
+NiN-3.0-V-A-M-LM-FK-W-BM-D;LM-BM_D;bortfall av andre dyregrupper enn fisk;BM-SI
+NiN-3.0-V-A-M-LM-FK-W-BM-E;LM-BM_E;introduksjon av planteart;BM-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-B2;SA-AD_B2;Barskog;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-B2E;SA-AD_B2E;Barblandingsskog med edellauvtrær;AD-SI
+NiN-3.0-V-A-N-MD-GE-EE-MB-1;MD-BD_0;kald bre;BD-SO
+NiN-3.0-V-A-N-MD-GE-EE-MB-2;MD-BD_01;bre med kalde og tempererte deler;BD-SO
+NiN-3.0-V-A-N-MD-GE-EE-MB-2;MD-BD_y;temperert bre;BD-SO
+NiN-3.0-V-A-N-RM-GK-W-BP-0;RM-BP_0;uten isbrepreg;BP-SO
+NiN-3.0-V-A-N-RM-GK-W-BP-a;RM-BP_a;klart isbrepreget;BP-SO
+NiN-3.0-V-A-N-RM-GK-W-BP-b;RM-BP_b;sterkt isbrepreget;BP-SO
+NiN-3.0-V-B-N-SA-FE-AR-AD-B2L;SA-AD_B2L;Barblandingsskog med boreale lauvtrær;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-B2V;SA-AD_B2V;Barblandingsskog med vier;AD-SI
+NiN-3.0-V-A-N-LM-GK-W-BU-0;LM-BU_0;glatt;BU-SO
+NiN-3.0-V-A-N-LM-GK-W-BU-a;LM-BU_a;ru;BU-SO
+NiN-3.0-V-A-N-LM-GK-W-BU-b;LM-BU_b;svært ru;BU-SO
+NiN-3.0-V-A-N-LM-GK-W-BU-c;LM-BU_c;små hulrom;BU-SO
+NiN-3.0-V-A-N-LM-GK-W-BU-y;LM-BU_y;store hulrom;BU-SO
+NiN-3.0-V-B-N-SA-FE-AR-AD-BE;SA-AD_BE;Blandingsskog av bartrær og edellauvtrær;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-BL;SA-AD_BL;Blandingsskog av bartrær og boreale lauvtrær;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-BV;SA-AD_BV;Blandingsskog av bartrær og vier;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-E;SA-AD_E;Uspesifisert edellauv-blandingsskog;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-E2;SA-AD_E2;Edellauvskog;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-E2B;SA-AD_E2B;Edellauv-blandingsskog med bartrær;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-E2L;SA-AD_E2L;Edellauv-blandingsskog med boreale lauvtrær;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-E2V;SA-AD_E2V;Edellauv-blandingsskog med vier;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-EL;SA-AD_EL;Blandingsskog av edellauvtrær og boreale lauvtrær;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-EV;SA-AD_EV;Blandingsskog av edellauvtrær og vier;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-L;SA-AD_L;Uspesifisert blandingsskog med boreale lauvtrær;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-L2;SA-AD_L2;Boreal lauvtre-skog;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-L2B;SA-AD_L2B;Boreal lauvtre-blandingsskog med bartrær;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-L2E;SA-AD_L2E;Boreal lauvtre-blandingsskog med edellauvtrær;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-L2V;SA-AD_L2V;Boreal lauvtre-blandingsskog med vier;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-LV;SA-AD_LV;Blandingsskog av boreale lauvtrær og vier;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-V;SA-AD_V;Uspesifisert vier-blandingsskog;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-V2;SA-AD_V2;Vierskog;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-V2B;SA-AD_V2B;Vier-blandingsskog med bartrær;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-V2E;SA-AD_V2E;Vier-blandingsskog med edellauvtrær;AD-SI
+NiN-3.0-V-B-N-SA-FE-AR-AD-V2L;SA-AD_V2L;Vier-blandingsskog med boreale lauvtrær;AD-SI
+NiN-3.0-V-A-N-LM-GK-W-DA-0;LM-DA_0;øvre profundal;DA-SO
+NiN-3.0-V-A-N-LM-GK-W-DA-a;LM-DA_a;midtre profundal;DA-SO
+NiN-3.0-V-A-N-LM-GK-W-DA-y;LM-DA_y;nedre profundal;DA-SO
+NiN-3.0-V-A-N-LM-FK-W-DK-0;LM-DK_0;jord eller blandet sediment;DK-SI
+NiN-3.0-V-A-N-LM-FK-W-DK-A;LM-DK_A;leire;DK-SI
+NiN-3.0-V-A-N-LM-FK-W-DK-B;LM-DK_B;silt;DK-SI
+NiN-3.0-V-A-N-LM-FK-W-DK-C;LM-DK_C;sand;DK-SI
+NiN-3.0-V-A-N-LM-FK-W-DK-D;LM-DK_D;grus;DK-SI
+NiN-3.0-V-A-N-LM-FK-W-DK-E;LM-DK_E;stein;DK-SI
+NiN-3.0-V-A-N-LM-FK-W-DK-F;LM-DK_F;blokk;DK-SI
+NiN-3.0-V-A-N-LM-FK-W-DK-G;LM-DK_G;stor blokk;DK-SI
+NiN-3.0-V-A-N-LM-FK-W-DK-H;LM-DK_H;kjempeblokk og fast fjell;DK-SI
+NiN-3.0-V-A-N-LM-GK-W-DL-0;LM-DL_0;øvre sjøkantbelte / øvre strandkantbelte;DL-SO
+NiN-3.0-V-A-N-LM-GK-W-DL-a;LM-DL_a;nedre sjøkantbelte / nedre strandkantbelte;DL-SO
+NiN-3.0-V-A-N-LM-GK-W-DL-b;LM-DL_b;sjøkantnær sublitoral / øvre karplantebelte;DL-SO
+NiN-3.0-V-A-N-LM-GK-W-DL-c;LM-DL_c;øvre sublitoral / nedre karplantebelte;DL-SO
+NiN-3.0-V-A-N-LM-GK-W-DL-d;LM-DL_d;midtre sublitoral / øvre mosebelte;DL-SO
+NiN-3.0-V-A-N-LM-GK-W-DL-e;LM-DL_e;nedre sublitoral / rødalgebelte / nedre mosebelte;DL-SO
+NiN-3.0-V-A-N-LM-GK-W-DL-y;LM-DL_y;afotisk belte;DL-SO
+NiN-3.0-V-A-N-LM-GE-IE-DT-0;LM-DT_0;epilimnion;DT-SO
+NiN-3.0-V-A-N-LM-GE-IE-DT-01;LM-DT_01;øvre metalimnion;DT-SO
+NiN-3.0-V-A-N-LM-GE-IE-DT-02;LM-DT_02;nedre metalimnion;DT-SO
+NiN-3.0-V-A-N-LM-GE-IE-DT-y;LM-DT_y;hypolimnion;DT-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-0;LM-DW_0;usortert materiale;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-01;LM-DW_01;fin leire;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-02;LM-DW_02;middels grov leire;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-03;LM-DW_03;grov leire;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-04;LM-DW_04;svært fin silt;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-05;LM-DW_05;fin silt;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-06;LM-DW_06;middels grov silt;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-07;LM-DW_07;grov silt;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-08;LM-DW_08;svært grov silt;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-09;LM-DW_09;svært fin sand;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-10;LM-DW_10;fin sand;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-11;LM-DW_11;middels grov sand;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-12;LM-DW_12;grov sand;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-13;LM-DW_13;svært grov sand;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-14;LM-DW_14;svært fin grus;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-15;LM-DW_15;fin grus;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-16;LM-DW_16;middels grov grus;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-17;LM-DW_17;grov grus;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-18;LM-DW_18;svært grov grus;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-19;LM-DW_19;små stein;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-20;LM-DW_20;store stein;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-21;LM-DW_21;små blokker;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-22;LM-DW_22;middels store blokker;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-23;LM-DW_23;store blokker;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-24;LM-DW_24;svært store blokker;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-25;LM-DW_25;kjempeblokker;DW-SO
+NiN-3.0-V-A-N-LM-GE-GE-DW-26;LM-DW_26;fast fjell;DW-SO
+NiN-3.0-V-A-M-KM-GE-SE-DA-0;KM-DA_0;ingen død ved;DA-SO
+NiN-3.0-V-A-M-KM-GE-SE-DA-01;KM-DA_01;ubetydelig andel død ved;DA-SO
+NiN-3.0-V-A-M-KM-GE-SE-DA-02;KM-DA_02;svært liten andel død ved, mye mindre enn forventet i skog med naturlig dynamikk;DA-SO
+NiN-3.0-V-A-M-KM-GE-SE-DA-03;KM-DA_03;liten andel død ved, mindre enn forventet i skog med naturlig dynamikk;DA-SO
+NiN-3.0-V-A-M-KM-GE-SE-DA-04;KM-DA_04;middels andel død ved, noe mindre enn forventet i skog med naturlig dynamikk;DA-SO
+NiN-3.0-V-A-M-KM-GE-SE-DA-05;KM-DA_05;stor andel død ved, omtrent som forventet (1/3) i skog med naturlig dynamikk;DA-SO
+NiN-3.0-V-A-M-KM-GE-SE-DA-06;KM-DA_06;svært stor andel død ved, forventet kun i nylig naturlig forstyrret skog;DA-SO
+NiN-3.0-V-A-M-KM-GE-SE-DV-0;KM-DV_0;tilnærmet uten død ved og dødvedvariasjon;DV-SO
+NiN-3.0-V-A-M-KM-GE-SE-DV-01;KM-DV_01;liten dødvedvariasjon  ;DV-SO
+NiN-3.0-V-A-M-KM-GE-SE-DV-02;KM-DV_02;middels dødvedvariasjon;DV-SO
+NiN-3.0-V-A-M-KM-GE-SE-DV-y;KM-DV_y;stor dødvedvariasjon, som forventet i uforstyrret skog;DV-SO
+NiN-3.0-V-A-N-LM-GE-EE-EB-0;LM-EB_0;enkelt løp uten banker;EB-SO
+NiN-3.0-V-A-N-LM-GE-EE-EB-01;LM-EB_01;stedvis forgreinet løp med spredte banker;EB-SO
+NiN-3.0-V-A-N-LM-GE-EE-EB-02;LM-EB_02;dobbelt løp med banker;EB-SO
+NiN-3.0-V-A-N-LM-GE-EE-EB-03;LM-EB_03;forgreinet løp med banker;EB-SO
+NiN-3.0-V-A-N-LM-GE-EE-EB-04;LM-EB_04;sterkt forgreinet løp med banker;EB-SO
+NiN-3.0-V-A-N-LM-GE-EE-EC-0;LM-EC_0;uten sidevegs begrensning;EC-SO
+NiN-3.0-V-A-N-LM-GE-EE-EC-01;LM-EC_01;delvis sidevegs begrenset;EC-SO
+NiN-3.0-V-A-N-LM-GE-EE-EC-02;LM-EC_02;betydelig sidevegs begrenset;EC-SO
+NiN-3.0-V-A-N-LM-GE-EE-EC-y;LM-EC_y;fullstendig sidevegs begrenset;EC-SO
+NiN-3.0-V-A-N-LM-FE-EE-ED-K0;LM-ED_K0;permanent vannførende;ED-SI
+NiN-3.0-V-A-N-LM-FE-EE-ED-KA;LM-ED_KA;semi-permanent vannførende;ED-SI
+NiN-3.0-V-A-N-LM-FE-EE-ED-KB;LM-ED_KB;oftest vannførende;ED-SI
+NiN-3.0-V-A-N-LM-FE-EE-ED-KC;LM-ED_KC;ofte vannførende, oftest med kulper;ED-SI
+NiN-3.0-V-A-N-LM-FE-EE-ED-KD;LM-ED_KD;periodisk vannførende;ED-SI
+NiN-3.0-V-A-N-LM-FE-EE-ED-KE;LM-ED_KE;periodisk vannførende, med kulper;ED-SI
+NiN-3.0-V-A-N-LM-FE-EE-ED-KF;LM-ED_KF;tidvis vannførende;ED-SI
+NiN-3.0-V-A-N-LM-FE-EE-ED-KG;LM-ED_KG;episodisk vannførende, med kulper;ED-SI
+NiN-3.0-V-A-N-LM-FE-EE-ED-KH;LM-ED_KH;episodisk vannførende;ED-SI
+NiN-3.0-V-A-N-LM-FE-EE-ED-KY;LM-ED_KY;tørrlagt;ED-SI
+NiN-3.0-V-A-N-LM-FE-EE-EF-KA;LM-EF_KA;ujevn, uregelmessig lengdeprofil;EF-SI
+NiN-3.0-V-A-N-LM-FE-EE-EF-KB;LM-EF_KB;lengdeprofil med repeterende strukturer;EF-SI
+NiN-3.0-V-A-N-LM-FE-EE-EF-KC;LM-EF_KC;jevn lengdeprofil;EF-SI
+NiN-3.0-V-A-N-LM-GE-EE-EI-0;LM-EI_0;enkelt løp uten øyer;EI-SO
+NiN-3.0-V-A-N-LM-GE-EE-EI-01;LM-EI_01;stedvis forgreinet løp med spredte øyer;EI-SO
+NiN-3.0-V-A-N-LM-GE-EE-EI-02;LM-EI_02;dobbelt løp med øyer;EI-SO
+NiN-3.0-V-A-N-LM-GE-EE-EI-03;LM-EI_03;forgreinet løp med øyer;EI-SO
+NiN-3.0-V-A-N-LM-GE-EE-EI-04;LM-EI_04;sterkt forgreinet løp med øyer;EI-SO
+NiN-3.0-V-A-N-LM-FE-EE-EL-KA;LM-EL_KA;kaskade;EL-SI
+NiN-3.0-V-A-N-LM-FE-EE-EL-KB;LM-EL_KB;trappetrinn;EL-SI
+NiN-3.0-V-A-N-LM-FE-EE-EL-KC;LM-EL_KC;jevn sedimentbunn;EL-SI
+NiN-3.0-V-A-N-LM-FE-EE-EL-KD;LM-EL_KD;kulp-stryk med tverrbanker;EL-SI
+NiN-3.0-V-A-N-LM-FE-EE-EL-KE;LM-EL_KE;kulp-stryk med alternerende sidebanker;EL-SI
+NiN-3.0-V-A-N-LM-FE-EE-EL-KF;LM-EL_KF;fin bunn med eller uten temporære mikroformer;EL-SI
+NiN-3.0-V-A-N-LM-FE-EE-EL-KU;LM-EL_KU;uten tydelig sedimentsortering og karakteristisk lengdeprofil;EL-SI
+NiN-3.0-V-A-N-LM-FE-EE-EP-KA;LM-EP_KA;enkel, rett eller bølgende;EP-SI
+NiN-3.0-V-A-N-LM-FE-EE-EP-KB;LM-EP_KB;enkel, meandrerende;EP-SI
+NiN-3.0-V-A-N-RS-GE-EE-EO-01;RS-EO_01;elvestrekning av første orden;EO-SO
+NiN-3.0-V-A-N-RS-GE-EE-EO-02;RS-EO_02;elvestrekning av andre orden;EO-SO
+NiN-3.0-V-A-N-RS-GE-EE-EO-03;RS-EO_03;elvestrekning av tredje orden;EO-SO
+NiN-3.0-V-A-N-RS-GE-EE-EO-04;RS-EO_04;elvestrekning av fjerde orden;EO-SO
+NiN-3.0-V-A-N-RS-GE-EE-EO-05;RS-EO_05;elvestrekning av femte orden;EO-SO
+NiN-3.0-V-A-N-RS-GE-EE-EO-06;RS-EO_06;elvestrekning av sjette orden;EO-SO
+NiN-3.0-V-A-N-RS-GE-EE-EO-07;RS-EO_07;elvestrekning av sjuende orden;EO-SO
+NiN-3.0-V-A-N-RS-GE-EE-EO-08;RS-EO_08;elvestrekning av åttende orden;EO-SO
+NiN-3.0-V-A-N-LM-FE-EE-EP-KC;LM-EP_KC;forgreinet, vandrende;EP-SI
+NiN-3.0-V-A-N-LM-FE-EE-EP-KD;LM-EP_KD;forgreinet meandrerende;EP-SI
+NiN-3.0-V-A-N-LM-FE-EE-EP-KE;LM-EP_KE;forgreinet, ustabilt;EP-SI
+NiN-3.0-V-A-N-LM-FE-EE-EP-KF;LM-EP_KF;forgreinet, stabilt;EP-SI
+NiN-3.0-V-A-N-LM-FE-EE-EP-KG;LM-EP_KG;vifteformet;EP-SI
+NiN-3.0-V-A-N-LM-FE-EE-ES-K0;LM-ES_K0;fast fjell;ES-SI
+NiN-3.0-V-A-N-LM-FE-EE-ES-KA;LM-ES_KA;karstberg;ES-SI
+NiN-3.0-V-A-N-LM-FE-EE-ES-KB;LM-ES_KB;myrtorv;ES-SI
+NiN-3.0-V-A-N-LM-FE-EE-ES-KC;LM-ES_KC;rasmateriale;ES-SI
+NiN-3.0-V-A-N-LM-FE-EE-ES-KD;LM-ES_KD;morenemateriale;ES-SI
+NiN-3.0-V-A-N-LM-FE-EE-ES-KE;LM-ES_KE;breelvavsetninger;ES-SI
+NiN-3.0-V-A-N-RM-GK-W-FF-0;RM-FF_0;kystvann uten ferskvannsinnflytelse;FF-SO
+NiN-3.0-V-A-N-RM-GK-W-FF-a;RM-FF_a;lite ferskvannspåvirket ytre fjord;FF-SO
+NiN-3.0-V-A-N-RM-GK-W-FF-b;RM-FF_b;moderat ferskvannspåvirket midtre fjord;FF-SO
+NiN-3.0-V-A-N-RM-GK-W-FF-c;RM-FF_c;klart ferskvannspåvirket indre fjord;FF-SO
+NiN-3.0-V-A-N-RM-GK-W-FF-d;RM-FF_d;sterkt ferskvannspåvirket indre fjord;FF-SO
+NiN-3.0-V-A-N-LM-FE-EE-ES-KF;LM-ES_KF;bresjøavsetninger;ES-SI
+NiN-3.0-V-A-N-LM-FE-EE-ES-KG;LM-ES_KG;elveavsetninger;ES-SI
+NiN-3.0-V-A-N-LM-FE-EE-ES-KH;LM-ES_KH;havavsetninger;ES-SI
+NiN-3.0-V-A-N-LM-FE-EE-ES-KU;LM-ES_KU;andre eller uspesifiserte substrater;ES-SI
+NiN-3.0-V-A-N-LM-FE-EE-ET-K0;LM-ET_K0;fast fjell;ET-SI
+NiN-3.0-V-A-N-LM-FE-EE-ET-KA;LM-ET_KA;karstberg;ET-SI
+NiN-3.0-V-A-N-MD-FE-EE-FR-KA;MD-FR_KA;regnflomregime;FR-SI
+NiN-3.0-V-A-N-MD-FE-EE-FR-KB;MD-FR_KB;smelteflomregime;FR-SI
+NiN-3.0-V-A-N-MD-FE-EE-FR-KC;MD-FR_KC;kombinasjonsflom- eller årsflomregime;FR-SI
+NiN-3.0-V-A-N-MD-FE-EE-FR-KD;MD-FR_KD;brefelt-flomregime;FR-SI
+NiN-3.0-V-A-N-LM-FE-EE-ET-KB;LM-ET_KB;myrtorv;ET-SI
+NiN-3.0-V-A-N-LM-FE-EE-ET-KC;LM-ET_KC;rasmateriale;ET-SI
+NiN-3.0-V-A-N-LM-FE-EE-ET-KD;LM-ET_KD;morenemateriale;ET-SI
+NiN-3.0-V-A-N-LM-FE-EE-ET-KE;LM-ET_KE;breelvavsetninger;ET-SI
+NiN-3.0-V-A-N-LM-FE-EE-ET-KF;LM-ET_KF;bresjøavsetninger;ET-SI
+NiN-3.0-V-A-N-LM-FE-EE-ET-KG;LM-ET_KG;elveavsetninger;ET-SI
+NiN-3.0-V-A-N-LM-FE-EE-ET-KH;LM-ET_KH;havavsetninger;ET-SI
+NiN-3.0-V-A-N-LM-FE-EE-ET-KU;LM-ET_KU;andre eller uspesifiserte substrater;ET-SI
+NiN-3.0-V-A-N-LM-GE-EE-EU-0;LM-EU_0;hele elveløpet i dagen;EU-SO
+NiN-3.0-V-A-N-LM-GE-EE-EU-01;LM-EU_01;delvis underjordisk elveløp;EU-SO
+NiN-3.0-V-A-N-LM-GE-EE-EU-02;LM-EU_02;hovedsakelig underjordisk elveløp;EU-SO
+NiN-3.0-V-A-N-LM-GE-EE-EU-y;LM-EU_y;underjordisk elveløp;EU-SO
+NiN-3.0-V-A-N-MD-FE-BE-BF-K0;MD-BF_K0;Bre på fast mark;BF-SI
+NiN-3.0-V-A-N-MD-FE-BE-BF-KA;MD-BF_KA;flytende;BF-SI
+NiN-3.0-V-B-M-AD-GK-W-TE-0;AD-TE_0;ingen endringsgjeld;TE-SO
+NiN-3.0-V-B-M-AD-GK-W-TE-a;AD-TE_a;ubetydelig endringsgjeld;TE-SO
+NiN-3.0-V-B-M-AD-GK-W-TE-b;AD-TE_b;observerbar endringsgjeld;TE-SO
+NiN-3.0-V-B-M-AD-GK-W-TE-c;AD-TE_c;betydelig endringsgjeld;TE-SO
+NiN-3.0-V-B-M-AD-GK-W-TE-d;AD-TE_d;vesentlig endringsgjeld;TE-SO
+NiN-3.0-V-B-M-AD-GK-W-TE-e;AD-TE_e;temmelig stor endringsgjeld;TE-SO
+NiN-3.0-V-B-M-AD-GK-W-TE-f;AD-TE_f;full artsutskifting;TE-SO
+NiN-3.0-V-B-M-AD-GK-W-TE-g;AD-TE_g;mer enn full artsutskifting;TE-SO
+NiN-3.0-V-B-M-AD-GK-W-TE-y;AD-TE_y;mye mer enn full artsutskifting;TE-SO
+NiN-3.0-V-A-M-KM-FE-EE-FY-K0;KM-FY_K0;minimal fysikalsk påvirkning av vann-natur;FY-SI
+NiN-3.0-V-A-M-KM-FE-EE-FY-KA;KM-FY_KA;temperaturregimeendringer;FY-SI
+NiN-3.0-V-A-M-KM-FE-EE-FY-KB;KM-FY_KB;gassovermetning;FY-SI
+NiN-3.0-V-A-M-KM-FE-EE-FY-KU;KM-FY_KU;annen fysikalsk påvirkning;FY-SI
+NiN-3.0-V-A-N-LM-GK-W-FI-0;LM-FI_0;uten finmateriale;FI-SO
+NiN-3.0-V-A-N-LM-GK-W-FI-a;LM-FI_a;finmaterialfattig;FI-SO
+NiN-3.0-V-A-N-LM-GK-W-FI-b;LM-FI_b;litt finmaterialrik;FI-SO
+NiN-3.0-V-A-N-LM-GK-W-FI-c;LM-FI_c;temmelig finmaterialrik;FI-SO
+NiN-3.0-V-A-N-LM-GK-W-FI-d;LM-FI_d;finmaterialrik;FI-SO
+NiN-3.0-V-A-N-LM-GK-W-FI-y;LM-FI_y;finmaterialdominert;FI-SO
+NiN-3.0-V-A-N-LM-FK-W-FK-0;LM-FK_0;ikke-avvikende;FK-SI
+NiN-3.0-V-A-N-LM-FK-W-FK-A;LM-FK_A;gammelt havvann;FK-SI
+NiN-3.0-V-A-N-LM-FK-W-FK-B;LM-FK_B;saltholdig kildevann;FK-SI
+NiN-3.0-V-A-N-LM-FK-W-FK-C;LM-FK_C;jernholdig vann;FK-SI
+NiN-3.0-V-A-N-LM-FK-W-FK-D;LM-FK_D;kalkrikt vann;FK-SI
+NiN-3.0-V-A-N-LM-FK-W-FK-E;LM-FK_E;humusrikt vann;FK-SI
+NiN-3.0-V-A-N-LM-FK-W-FK-F;LM-FK_F;svovelrikt vann;FK-SI
+NiN-3.0-V-A-N-LM-GK-W-FT-0;LM-FT_0;uten fastmarkstorvlag;FT-SO
+NiN-3.0-V-A-N-LM-GK-W-FT-a;LM-FT_a;tynt fastmarkstorvlag;FT-SO
+NiN-3.0-V-A-N-LM-GK-W-FT-b;LM-FT_b;tjukt fastmarkstorvlag;FT-SO
+NiN-3.0-V-A-N-LM-GK-W-FU-0;LM-FU_0;ikke flomskredutsatt;FU-SO
+NiN-3.0-V-A-N-LM-GK-W-FU-a;LM-FU_a;litt flomskredutsatt;FU-SO
+NiN-3.0-V-A-N-LM-GK-W-FU-b;LM-FU_b;temmelig flomskredutsatt;FU-SO
+NiN-3.0-V-A-N-LM-GK-W-FU-c;LM-FU_c;sterkt flomskredutsatt;FU-SO
+NiN-3.0-V-A-N-LM-GK-W-FU-d;LM-FU_d;svært sterkt flomskredutsatt;FU-SO
+NiN-3.0-V-A-N-LM-GK-W-FU-y;LM-FU_y;disruptivt flomskredutsatt;FU-SO
+NiN-3.0-V-A-N-LM-GE-EE-FV-01;LM-FV_01;svært liten flomvannføring;FV-SO
+NiN-3.0-V-A-N-LM-GE-EE-FV-02;LM-FV_02;liten flomvannføring;FV-SO
+NiN-3.0-V-A-N-LM-GE-EE-FV-03;LM-FV_03;temmelig liten flomvannføring;FV-SO
+NiN-3.0-V-A-N-LM-GE-EE-FV-04;LM-FV_04;stor flomvannføring;FV-SO
+NiN-3.0-V-A-N-LM-GE-EE-FV-05;LM-FV_05;svært stor flomvannføring;FV-SO
+NiN-3.0-V-A-N-LM-GK-W-GS-0;LM-GS_0;åpent og eksponert;GS-SO
+NiN-3.0-V-A-N-LM-GK-W-GS-a;LM-GS_a;overheng;GS-SO
+NiN-3.0-V-A-N-LM-GK-W-GS-b;LM-GS_b;grotteinngang;GS-SO
+NiN-3.0-V-A-N-LM-GK-W-GS-c;LM-GS_c;midtre deler av dyp grotte;GS-SO
+NiN-3.0-V-A-N-LM-GK-W-GS-d;LM-GS_d;indre deler av dyp grotte;GS-SO
+NiN-3.0-V-A-N-LM-GK-W-GS-y;LM-GS_y;innerste deler av dyp grotte;GS-SO
+NiN-3.0-V-A-M-LM-GK-W-HA-0;LM-HA_0;ikke tilrettelagt tresjikt;HA-SO
+NiN-3.0-V-A-M-LM-GK-W-HA-a;LM-HA_a;litt åpnet tresjikt;HA-SO
+NiN-3.0-V-A-M-LM-GK-W-HA-b;LM-HA_b;åpent tresjikt;HA-SO
+NiN-3.0-V-A-M-LM-GK-W-HA-c;LM-HA_c;åpnet, skjøttet tresjikt;HA-SO
+NiN-3.0-V-A-M-LM-GK-W-HA-y;LM-HA_y;åpen mark;HA-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-0;LM-HE_0;flatt;HE-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-01;LM-HE_01;tilnærmet flatt;HE-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-02;LM-HE_02;ekstremt slakt;HE-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-03;LM-HE_03;svært slakt;HE-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-04;LM-HE_04;utpreget slakt;HE-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-05;LM-HE_05;temmelig slakt;HE-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-06;LM-HE_06;litt slakt;HE-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-07;LM-HE_07;moderat skrånende;HE-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-08;LM-HE_08;noe bratt;HE-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-09;LM-HE_09;litt bratt;HE-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-10;LM-HE_10;temmelig bratt;HE-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-11;LM-HE_11;utpreget bratt;HE-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-12;LM-HE_12;svært bratt;HE-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-13;LM-HE_13;ekstremt bratt;HE-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-14;LM-HE_14;nær loddrett;HE-SO
+NiN-3.0-V-A-N-LM-GE-EE-HE-15;LM-HE_15;loddrett;HE-SO
+NiN-3.0-V-A-N-LM-GK-W-HF-0;LM-HF_0;flatt;HF-SO
+NiN-3.0-V-A-N-LM-GK-W-HF-a;LM-HF_a;svakt skrånende;HF-SO
+NiN-3.0-V-A-N-LM-GK-W-HF-b;LM-HF_b;sterkt skrånende;HF-SO
+NiN-3.0-V-A-N-LM-GK-W-HF-c;LM-HF_c;bratt;HF-SO
+NiN-3.0-V-A-N-LM-GK-W-HF-d;LM-HF_d;svært bratt;HF-SO
+NiN-3.0-V-A-N-LM-GK-W-HF-z;LM-HF_z;loddrett;HF-SO
+NiN-3.0-V-A-M-LM-GK-W-HG-0;LM-HG_0;uten preg av gjødsling;HG-SO
+NiN-3.0-V-A-M-LM-GK-W-HG-a;LM-HG_a;lav gjødslingsintensitet;HG-SO
+NiN-3.0-V-A-M-LM-GK-W-HG-b;LM-HG_b;intermediær gjødslingsintensitet;HG-SO
+NiN-3.0-V-A-M-LM-GK-W-HG-c;LM-HG_c;sterk gjødslingsintensitet;HG-SO
+NiN-3.0-V-A-M-LM-GK-W-HG-y;LM-HG_y;overgjødslet mark;HG-SO
+NiN-3.0-V-A-M-LM-GK-W-HH-0;LM-HH_0;ingen høsting;HH-SO
+NiN-3.0-V-A-M-LM-GK-W-HH-a;LM-HH_a;lav utnyttingsgrad;HH-SO
+NiN-3.0-V-A-M-LM-GK-W-HH-b;LM-HH_b;ekstensiv utnytting;HH-SO
+NiN-3.0-V-A-M-LM-GK-W-HH-c;LM-HH_c;intensiv utnytting;HH-SO
+NiN-3.0-V-A-M-LM-GK-W-HH-y;LM-HH_y;svært intensiv utnytting;HH-SO
+NiN-3.0-V-A-M-LM-GK-W-HM-0;LM-HM_0;uryddet mark;HM-SO
+NiN-3.0-V-A-M-LM-GK-W-HM-a;LM-HM_a;mark ryddet for stein;HM-SO
+NiN-3.0-V-A-M-LM-GK-W-HM-b;LM-HM_b;ryddet mark med utjevnet overflate;HM-SO
+NiN-3.0-V-A-M-LM-GK-W-HM-c;LM-HM_c;tidligere pløyd mark;HM-SO
+NiN-3.0-V-A-M-LM-GK-W-HM-d;LM-HM_d;sporadisk pløyd mark;HM-SO
+NiN-3.0-V-A-M-LM-GK-W-HM-y;LM-HM_y;regelmessig pløyd mark;HM-SO
+NiN-3.0-V-A-M-LM-FK-W-HR-A;LM-HR_A;beiting;HR-SI
+NiN-3.0-V-A-N-KM-FE-GE-NF-K0;KM-NF_K0;ingen observerbar forstyrrelse;NF-SI
+NiN-3.0-V-A-N-KM-FE-GE-NF-KA;KM-NF_KA;forstyrrelse betinget av dyrs aktivitet;NF-SI
+NiN-3.0-V-A-N-KM-FE-GE-NF-KB;KM-NF_KB;insektangrep;NF-SI
+NiN-3.0-V-A-N-KM-FE-GE-NF-KC;KM-NF_KC;soppangrep;NF-SI
+NiN-3.0-V-A-N-KM-FE-GE-NF-KD;KM-NF_KD;lyng-, lav- og skogbrann;NF-SI
+NiN-3.0-V-A-N-KM-FE-GE-NF-KE;KM-NF_KE;vindrelatert forstyrrelse;NF-SI
+NiN-3.0-V-A-N-KM-FE-GE-NF-KF;KM-NF_KF;tørkebetinget forstyrrelse;NF-SI
+NiN-3.0-V-A-N-KM-FE-GE-NF-KG;KM-NF_KG;flom- og annen fuktighetsrelatert forstyrrelse;NF-SI
+NiN-3.0-V-A-N-KM-FE-GE-NF-KH;KM-NF_KH;frostbetinget forstyrrelse;NF-SI
+NiN-3.0-V-A-N-KM-FE-GE-NF-KU;KM-NF_KU;annen naturgitt forstryrrelse;NF-SI
+NiN-3.0-V-A-N-RM-GK-W-YK-0;RM-YK_0;svært skjermet indre kyst;YK-SO
+NiN-3.0-V-A-N-RM-GK-W-YK-a;RM-YK_a;skjermet indre kyst;YK-SO
+NiN-3.0-V-A-N-RM-GK-W-YK-b;RM-YK_b;middels eksponert kyst;YK-SO
+NiN-3.0-V-A-N-RM-GK-W-YK-c;RM-YK_c;eksponert ytre kyst;YK-SO
+NiN-3.0-V-A-N-RM-GK-W-YK-d;RM-YK_d;svært eksponert ytre kyst;YK-SO
+NiN-3.0-V-A-M-LM-FK-W-HR-B;LM-HR_B;beiting og slått;HR-SI
+NiN-3.0-V-A-M-LM-FK-W-HR-C;LM-HR_C;slått;HR-SI
+NiN-3.0-V-A-M-LM-FK-W-HR-D;LM-HR_D;lyngbrenningsregime;HR-SI
+NiN-3.0-V-A-N-RM-GK-W-IP-0;RM-IP_0;uten innsjøpreg;IP-SO
+NiN-3.0-V-A-N-RM-GK-W-IP-a;RM-IP_a;noe innsjøpreget;IP-SO
+NiN-3.0-V-A-N-RM-GK-W-IP-b;RM-IP_b;klart innsjøpreget;IP-SO
+NiN-3.0-V-A-N-RM-GK-W-IP-c;RM-IP_c;sterkt innsjøpreget;IP-SO
+NiN-3.0-V-A-M-KM-FE-SB-HI-K0;KM-HI_K0;uten tydelige spor etter intermediær hogst;HI-SI
+NiN-3.0-V-A-M-KM-FE-SB-HI-KA;KM-HI_KA;forhåndsrydding;HI-SI
+NiN-3.0-V-A-M-KM-FE-SB-HI-KB;KM-HI_KB;fri tynning;HI-SI
+NiN-3.0-V-A-M-KM-FE-SB-HI-KC;KM-HI_KC;høgtynning;HI-SI
+NiN-3.0-V-A-M-KM-FE-SB-HI-KD;KM-HI_KD;manuell avstandsregulering;HI-SI
+NiN-3.0-V-A-M-KM-FE-SB-HI-KE;KM-HI_KE;gjentatt rydningshogst;HI-SI
+NiN-3.0-V-A-M-KM-FE-SB-HI-KU;KM-HI_KU;uspesifisert intermediær hogst;HI-SI
+NiN-3.0-V-A-M-LM-GK-W-HT-0;LM-HT_0;minimal tråkkpåvirkning;HT-SO
+NiN-3.0-V-A-M-LM-GK-W-HT-a;LM-HT_a;svak tråkkpåvirkning;HT-SO
+NiN-3.0-V-A-M-LM-GK-W-HT-b;LM-HT_b;moderat tråkkpåvirkning;HT-SO
+NiN-3.0-V-A-M-LM-GK-W-HT-c;LM-HT_c;sterk tråkkpåvirkning;HT-SO
+NiN-3.0-V-A-M-LM-GK-W-HT-y;LM-HT_y;disruptiv tråkkpåvirkning;HT-SO
+NiN-3.0-V-A-N-LM-GK-W-HU-0;LM-HU_0;klar;HU-SO
+NiN-3.0-V-A-N-LM-GK-W-HU-a;LM-HU_a;temmelig klar;HU-SO
+NiN-3.0-V-A-N-LM-GK-W-HU-b;LM-HU_b;litt humøs;HU-SO
+NiN-3.0-V-A-N-LM-GK-W-HU-c;LM-HU_c;humøs;HU-SO
+NiN-3.0-V-A-M-RM-GK-W-JP-0;RM-JP_0;uten jordbrukspreg;JP-SO
+NiN-3.0-V-A-M-RM-GK-W-JP-a;RM-JP_a;klart jordbrukspreg;JP-SO
+NiN-3.0-V-A-M-RM-GK-W-JP-b;RM-JP_b;jordbruksdominert;JP-SO
+NiN-3.0-V-A-N-LM-GK-W-HU-y;LM-HU_y;svært humøs;HU-SO
+NiN-3.0-V-A-N-LM-FK-W-HV-A;LM-HV_A;kystvann;HV-SI
+NiN-3.0-V-A-N-LM-FK-W-HV-B;LM-HV_B;atlantisk vann;HV-SI
+NiN-3.0-V-A-N-LM-FK-W-HV-C;LM-HV_C;intermediært vann;HV-SI
+NiN-3.0-V-A-N-LM-FK-W-HV-D;LM-HV_D;dyphavsvann;HV-SI
+NiN-3.0-V-A-N-LM-FK-W-HV-E;LM-HV_E;arktisk vann;HV-SI
+NiN-3.0-V-A-N-LM-FK-W-HY-A;LM-HY_A;mono- og dimiktiske vannmasser;HY-SI
+NiN-3.0-V-A-N-LM-FK-W-HY-B;LM-HY_B;polymiktiske vannmasser;HY-SI
+NiN-3.0-V-A-N-LM-GK-W-IB-0;LM-IB_0;stabilisert breis/isfonn;IB-SO
+NiN-3.0-V-A-N-LM-GK-W-IB-a;LM-IB_a;breis i bevegelse;IB-SO
+NiN-3.0-V-A-N-LM-GK-W-IF-0;LM-IF_0;uten isforstyrrelsespreg;IF-SO
+NiN-3.0-V-A-N-LM-GK-W-IF-a;LM-IF_a;litt isforstyrrelsespreget;IF-SO
+NiN-3.0-V-A-N-LM-GK-W-IF-b;LM-IF_b;klart isforstyrrelsespreget;IF-SO
+NiN-3.0-V-A-N-LM-GK-W-IF-y;LM-IF_y;disruptiv isforstyrrelse;IF-SO
+NiN-3.0-V-A-N-LM-FE-IE-IG-K0;LM-IG_K0;Uten grunnvannskontakt;IG-SI
+NiN-3.0-V-A-N-LM-FE-IE-IG-KA;LM-IG_KA;Med grunnvannskontakt;IG-SI
+NiN-3.0-V-A-N-LM-FE-IE-II-K0;LM-II_K0;Uten innløpsbekk/elv;II-SI
+NiN-3.0-V-A-N-MD-FE-BE-BK-K0;MD-BK_K0;Ikke kalvende;BK-SI
+NiN-3.0-V-A-N-MD-FE-BE-BK-KA;MD-BK_KA;Kalvende;BK-SI
+NiN-3.0-V-A-N-LM-FE-IE-II-KA;LM-II_KA;Med innløpsbekk/elv;II-SI
+NiN-3.0-V-A-N-LM-FK-W-IS-A;LM-IS_A;havis-overside;IS-SI
+NiN-3.0-V-A-N-LM-FK-W-IS-B;LM-IS_B;havis-underside;IS-SI
+NiN-3.0-V-A-N-LM-FK-W-IT-0;LM-IT_0;uten isbunn;IT-SI
+NiN-3.0-V-A-N-LM-FK-W-IT-A;LM-IT_A;med isbunn;IT-SI
+NiN-3.0-V-A-N-LM-FE-IE-IU-K0;LM-IU_K0;Uten utløpsbekk/elv;IU-SI
+NiN-3.0-V-A-N-LM-FE-IE-IU-KA;LM-IU_KA;Med utløpsbekk/elv;IU-SI
+NiN-3.0-V-A-N-LM-GK-W-JF-0;LM-JF_0;stabil jord;JF-SO
+NiN-3.0-V-A-N-LM-GK-W-JF-a;LM-JF_a;klart jordflytpreget;JF-SO
+NiN-3.0-V-A-N-LM-GK-W-JF-b;LM-JF_b;flytjord;JF-SO
+NiN-3.0-V-A-N-LM-GK-W-JV-0;LM-JV_0;uten jordvarmeinnflytelse;JV-SO
+NiN-3.0-V-A-N-LM-GK-W-JV-a;LM-JV_a;litt jordvarmeinfluert;JV-SO
+NiN-3.0-V-A-N-LM-GK-W-JV-b;LM-JV_b;klart jordvarmeinfluert;JV-SO
+NiN-3.0-V-A-N-LM-GK-W-JV-c;LM-JV_c;temmelig sterkt jordvarmeinfluert;JV-SO
+NiN-3.0-V-B-M-AD-GK-W-KU-a;AD-KU_a;pionérfase;KU-SO
+NiN-3.0-V-B-M-AD-GK-W-KU-b;AD-KU_b;byggefase;KU-SO
+NiN-3.0-V-B-M-AD-GK-W-KU-c;AD-KU_c;moden fase;KU-SO
+NiN-3.0-V-B-M-AD-GK-W-KU-d;AD-KU_d;degenereringsfase;KU-SO
+NiN-3.0-V-A-N-LM-GK-W-JV-d;LM-JV_d;sterkt jordvarmeinfluert;JV-SO
+NiN-3.0-V-A-N-LM-GK-W-JV-e;LM-JV_e;svært sterkt jordvarmeinfluert;JV-SO
+NiN-3.0-V-A-N-LM-GK-W-JV-y;LM-JV_y;disruptiv jordvarmeinnflytelse;JV-SO
+NiN-3.0-V-A-N-LM-GK-W-KA-a;LM-KA_a;svært kalkfattig;KA-SO
+NiN-3.0-V-A-N-LM-GK-W-KA-b;LM-KA_b;temmelig kalkfattig;KA-SO
+NiN-3.0-V-A-N-LM-GK-W-KA-c;LM-KA_c;litt kalkfattig;KA-SO
+NiN-3.0-V-A-N-LM-GK-W-KA-d;LM-KA_d;svakt intermediær;KA-SO
+NiN-3.0-V-A-N-LM-GK-W-KA-e;LM-KA_e;sterkt intermediær;KA-SO
+NiN-3.0-V-A-N-LM-GK-W-KA-f;LM-KA_f;litt kalkrik;KA-SO
+NiN-3.0-V-A-N-LM-GK-W-KA-g;LM-KA_g;temmelig kalkrik;KA-SO
+NiN-3.0-V-A-N-LM-GK-W-KA-h;LM-KA_h;svært kalkrik;KA-SO
+NiN-3.0-V-A-M-KM-FE-SB-HG-K0;KM-HG_K0;uten tydelige spor etter lukket gradvis foryngelseshogst;HG-SI
+NiN-3.0-V-A-M-KM-FE-SB-HG-KA;KM-HG_KA;gruppehogst;HG-SI
+NiN-3.0-V-A-M-KM-FE-SB-HG-KB;KM-HG_KB;kanthogst;HG-SI
+NiN-3.0-V-A-M-KM-FE-SB-HG-KC;KM-HG_KC;skjermstillingshogst;HG-SI
+NiN-3.0-V-A-M-KM-FE-SB-HG-KU;KM-HG_KU;uspesifisert lukket gradvis foryngelseshogst;HG-SI
+NiN-3.0-V-A-M-KM-FE-SB-HS-K0;KM-HS_K0;uten tydelige spor etter lukket selektiv hogst;HS-SI
+NiN-3.0-V-A-M-KM-FE-SB-HS-KA;KM-HS_KA;bledningshogst;HS-SI
+NiN-3.0-V-A-M-KM-FE-SB-HS-KB;KM-HS_KB;dimensjonshogst;HS-SI
+NiN-3.0-V-A-M-KM-FE-SB-HS-KC;KM-HS_KC;plukkhogst;HS-SI
+NiN-3.0-V-A-M-KM-FE-SB-HS-KU;KM-HS_KU;uspesifisert lukket selektiv hogst;HS-SI
+NiN-3.0-V-A-N-LM-GK-W-KA-i;LM-KA_i;ekstremt kalkrik;KA-SO
+NiN-3.0-V-A-N-LM-GK-W-KA-j;LM-KA_j;ekstremt kalkrik og saltanriket;KA-SO
+NiN-3.0-V-A-N-LM-GK-W-KI-0;LM-KI_0;ikke kildevannspåvirket;KI-SO
+NiN-3.0-V-A-N-LM-GK-W-KI-a;LM-KI_a;litt kildevannspåvirket;KI-SO
+NiN-3.0-V-A-N-LM-GK-W-KI-b;LM-KI_b;klart kildevannspåvirket;KI-SO
+NiN-3.0-V-A-N-LM-GK-W-KI-c;LM-KI_c;svært klart kildevannspåvirket;KI-SO
+NiN-3.0-V-A-N-LM-GK-W-KI-d;LM-KI_d;svak kilde;KI-SO
+NiN-3.0-V-A-N-LM-GK-W-KI-e;LM-KI_e;ustabil kilde;KI-SO
+NiN-3.0-V-A-N-LM-GK-W-KI-y;LM-KI_y;stabil kilde;KI-SO
+NiN-3.1-V-A-M-LM-FE-SU-KP-K0;LM-KP_K0;ingen påvirkning;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KA;LM-KP_KA;opphør av tiltak som holder boreal hei og eng åpen;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KB;LM-KP_KB;opphør av bruk av kystlynghei;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KC;LM-KP_KC;opphør av bruk av semi-naturlig eng og strandeng;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KD;LM-KP_KD;opphør av bruk av sterkt endret jordbruksmark;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KE;LM-KP_KE;opphørt vedlikehold av løs sterkt endret fastmark;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KF;LM-KP_KF;opphørt vedlikehold av hard sterkt endret fastmark;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KG;LM-KP_KG;drenering av våtmark;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KH;LM-KP_KH;redusert vannføring i elv;KP-SI
+NiN-3.0-V-A-N-RM-GK-W-MS-a;RM-MS_a;Nordsjøen og Skagerrak;MS-SO
+NiN-3.0-V-A-N-RM-GK-W-MS-b;RM-MS_b;Norskehavet sør;MS-SO
+NiN-3.0-V-A-N-RM-GK-W-MS-c;RM-MS_c;Norskehavet midt;MS-SO
+NiN-3.0-V-A-N-RM-GK-W-MS-d;RM-MS_d;Norskehavet nord og Barentshavet sør;MS-SO
+NiN-3.0-V-A-N-RM-GK-W-MS-e;RM-MS_e;Grønlandshavet øst, Barentshavet nord og Polhavet;MS-SO
+NiN-3.0-V-A-N-RM-FE-W-MT-KA;RM-MT_KA;Marint opphav;MT-SI
+NiN-3.0-V-A-N-RM-FE-W-MT-KB;RM-MT_KB;Terrestrisk opphav;MT-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KI;LM-KP_KI;endret vannføringsregime i elv;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KJ;LM-KP_KJ;senket vannstand i innsjø;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KK;LM-KP_KK;endret vannføringsregime i innsjø;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KL;LM-KP_KL;neddemming av fastmark eller våtmark;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KM;LM-KP_KM;gjennomgripende markforstyrrelse på lite endret fastmark;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KN;LM-KP_KN;gjennomgripende bunnforstyrrelse på lite endret saltvanns- eller ferskvannsbunn;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KO;LM-KP_KO;eutrofiering og annen forurensning;KP-SI
+NiN-3.0-V-A-N-MD-GE-EE-MB-01;MD-MB_01;klart erosjonsdominert;MB-SO
+NiN-3.0-V-A-N-MD-GE-EE-MB-02;MD-MB_02;erosjonsdominert;MB-SO
+NiN-3.0-V-A-N-MD-GE-EE-MB-03;MD-MB_03;balansert erosjon-sedimentasjonsdynamikk;MB-SO
+NiN-3.0-V-A-N-MD-GE-EE-MB-04;MD-MB_04;sedimentasjonsdominert;MB-SO
+NiN-3.0-V-A-N-MD-GE-EE-MB-05;MD-MB_05;klart sedimentasjonsdominert;MB-SO
+NiN-3.0-V-B-N-SA-FE-AR-FA-K0;SA-FA_K0;Ingen eller annen;FA-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KP;LM-KP_KP;torvtekt;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KP-KU;LM-KP_KU;annen menneskepåvirkning som initierer langvarig suksesjon;KP-SI
+NiN-3.0-V-A-M-LM-FE-SU-KR-K0;LM-KR_K0;ingen reversert menneskepåvirkning;KR-SI
+NiN-3.0-V-A-M-LM-FE-SU-KR-KA;LM-KR_KA;gjenopptatt beiting eller slått, eventuelt også rydding, på semi-naturlig jordbruksmark i gjengroing;KR-SI
+NiN-3.0-V-A-M-LM-FE-SU-KR-KB;LM-KR_KB;gjenopptatt beiting eller slått, eventuelt også rydding, på sterkt endret jordbruksmark i gjengroing;KR-SI
+NiN-3.0-V-A-M-LM-FE-SU-KR-KC;LM-KR_KC;restaureringsforsøk på løs sterkt endret fastmark;KR-SI
+NiN-3.0-V-A-M-LM-FE-SU-KR-KD;LM-KR_KD;restaureringsforsøk på hard sterkt endret fastmark;KR-SI
+NiN-3.0-V-A-M-LM-FE-SU-KR-KE;LM-KR_KE;restaureringsforsøk på drenert våtmark;KR-SI
+NiN-3.0-V-A-M-LM-FE-SU-KR-KF;LM-KR_KF;restaureringsforsøk i torvtak;KR-SI
+NiN-3.0-V-A-M-LM-FE-SU-KR-KG;LM-KR_KG;restaureringsforsøk i elv med regulert vannføringsregime;KR-SI
+NiN-3.0-V-A-M-LM-FE-SU-KR-KH;LM-KR_KH;restaureringsforsøk i innsjø med regulert vannstandvekslingsregime;KR-SI
+NiN-3.0-V-A-M-LM-FE-SU-KR-KI;LM-KR_KI;restaureringsforøk på mark og bunn som er sterkt endret på grunn av eutrofiering og annen forurensning;KR-SI
+NiN-3.0-V-A-M-LM-FE-SU-KR-KU;LM-KR_KU;annen reversert menneskepåvirkning som initierer langvarig suksesjon;KR-SI
+NiN-3.0-V-A-N-LM-FK-W-KT-A;LM-KT_A;vann- og gassførende kald havkilde;KT-SI
+NiN-3.0-V-A-N-LM-FK-W-KT-B;LM-KT_B;mudderførende kald havkilde;KT-SI
+NiN-3.0-V-A-N-LM-FK-W-LT-0;LM-LT_0;løsmasser uten spesifisert opphav;LT-SI
+NiN-3.0-V-A-M-KM-FE-SB-UM-K0;KM-UM_K0;intet uttak;UM-SI
+NiN-3.0-V-A-M-KM-FE-SB-UM-KA;KM-UM_KA;uttak av hogstavfall;UM-SI
+NiN-3.0-V-A-M-KM-FE-SB-UM-KB;KM-UM_KB;uttak av hogstavfall og stubber;UM-SI
+NiN-3.0-V-A-M-KM-FE-SB-UM-KC;KM-UM_KC;uttak bare av tømmer;UM-SI
+NiN-3.0-V-A-M-KM-FE-SB-UM-KD;KM-UM_KD;uttak med hauglegging av hogstavfall;UM-SI
+NiN-3.0-V-A-N-LM-FK-W-LT-A;LM-LT_A;stedegent forvitringsmateriale;LT-SI
+NiN-3.0-V-A-N-LM-FK-W-LT-B;LM-LT_B;gamle breavsetninger;LT-SI
+NiN-3.0-V-A-N-LM-FK-W-LT-C;LM-LT_C;løsmasser formet av strandprosesser;LT-SI
+NiN-3.0-V-A-N-LM-FK-W-LT-D;LM-LT_D;resente breavsetninger;LT-SI
+NiN-3.0-V-A-N-LM-FK-W-LT-E;LM-LT_E;konsoliderte marine bresedimenter;LT-SI
+NiN-3.0-V-A-N-LM-FK-W-LT-F;LM-LT_F;massetransportert materiale;LT-SI
+NiN-3.0-V-A-N-LM-FK-W-LT-G;LM-LT_G;flomskredmateriale;LT-SI
+NiN-3.0-V-A-M-KM-FE-GE-MG-K0;KM-MG_K0;ingen;MG-SI
+NiN-3.0-V-A-M-KM-FE-GE-MG-KA;KM-MG_KA;biocider;MG-SI
+NiN-3.0-V-A-M-KM-FE-GE-MG-KB;KM-MG_KB;organiske miljøgifter;MG-SI
+NiN-3.0-V-A-M-KM-FE-GE-MG-KC;KM-MG_KC;olje og andre petroleumsprodukter;MG-SI
+NiN-3.0-V-A-M-KM-FE-GE-MG-KD;KM-MG_KD;radioaktiv forurensning;MG-SI
+NiN-3.0-V-A-M-KM-FE-GE-MG-KE;KM-MG_KE;organisk belastning;MG-SI
+NiN-3.0-V-A-M-KM-FE-GE-MG-KF;KM-MG_KF;næringsstoffoverbelastning;MG-SI
+NiN-3.0-V-A-M-KM-FE-GE-MG-KG;KM-MG_KG;tungmetaller og andre uorganiske miljøgifter;MG-SI
+NiN-3.0-V-A-M-KM-FE-GE-MG-KH;KM-MG_KH;saltbelastning;MG-SI
+NiN-3.0-V-A-M-KM-FE-GE-MG-KI;KM-MG_KI;forsuring;MG-SI
+NiN-3.0-V-A-M-KM-FE-GE-MG-KU;KM-MG_KU;annen forurensning;MG-SI
+NiN-3.0-V-A-M-KM-FE-SU-KP-K0;KM-KP_K0;ingen påvirkning;KP-SI
+NiN-3.0-V-A-M-KM-FE-SU-KP-KA;KM-KP_KA;endring av jordbrukspraksis;KP-SI
+NiN-3.0-V-A-M-KM-FE-SU-KP-KB;KM-KP_KB;mindre drenering av våtmark;KP-SI
+NiN-3.0-V-A-M-KM-FE-SU-KP-KC;KM-KP_KC;mindre endring av vannføring i elv;KP-SI
+NiN-3.0-V-A-M-KM-FE-SU-KP-KD;KM-KP_KD;mindre endring av vannstandsvekslinger i innsjø;KP-SI
+NiN-3.0-V-A-M-KM-FE-SU-KP-KE;KM-KP_KE;mindre påvirkning fra miljøgifter, eutrofiering og annen forurensning;KP-SI
+NiN-3.0-V-A-M-KM-FE-SU-KP-KU;KM-KP_KU;annen menneskepåvirkning som initierer kortvarig suksesjon;KP-SI
+NiN-3.0-V-B-N-SA-FE-AR-FA-KA;SA-FA_KA;Fingertare(skog);FA-SI
+NiN-3.0-V-B-N-SA-FE-AR-FA-KB;SA-FA_KB;Rugl(bunn);FA-SI
+NiN-3.0-V-B-N-SA-FE-AR-FA-KC;SA-FA_KC;Stortare(skog);FA-SI
+NiN-3.0-V-A-N-LM-GK-W-MF-a;LM-MF_a;sterkt myrkantpreg;MF-SO
+NiN-3.0-V-A-N-LM-GK-W-MF-b;LM-MF_b;svakt myrkantpreg;MF-SO
+NiN-3.0-V-A-N-LM-GK-W-MF-c;LM-MF_c;svakt myrflatepreg;MF-SO
+NiN-3.0-V-A-N-LM-GK-W-MF-d;LM-MF_d;sterkt myrflatepreg;MF-SO
+NiN-3.0-V-A-N-KM-FE-SE-BA-K0;KM-BA_K0;ingen bestandsavgang;BA-SI
+NiN-3.0-V-A-N-KM-FE-SE-BA-KA;KM-BA_KA;beverfelling;BA-SI
+NiN-3.0-V-A-N-KM-FE-SE-BA-KB;KM-BA_KB;hjorteviltbeiting;BA-SI
+NiN-3.0-V-A-N-KM-FE-SE-BA-KC;KM-BA_KC;insektangrep;BA-SI
+NiN-3.0-V-A-N-KM-FE-SE-BA-KD;KM-BA_KD;skogbrann;BA-SI
+NiN-3.0-V-A-N-KM-FE-SE-BA-KE;KM-BA_KE;snøskred;BA-SI
+NiN-3.0-V-A-N-KM-FE-SE-BA-KF;KM-BA_KF;soppangrep;BA-SI
+NiN-3.0-V-A-N-KM-FE-SE-BA-KG;KM-BA_KG;vindfelling;BA-SI
+NiN-3.0-V-A-N-KM-FE-SE-BA-KH;KM-BA_KH;vær-relatert ødeleggelse;BA-SI
+NiN-3.0-V-A-N-KM-FE-SE-BA-KU;KM-BA_KU;annen årsak til bestandsavgang;BA-SI
+NiN-3.0-V-B-N-SA-FE-AR-FA-KD;SA-FA_KD;Sukkertare(skog);FA-SI
+NiN-3.0-V-B-N-SA-FK-W-FS-0;SA-FS_0;naturlig fisketom vannforekomst;FS-SI
+NiN-3.0-V-B-N-SA-FK-W-FS-A;SA-FS_A;enkelt fiskesamfunn;FS-SI
+NiN-3.0-V-B-N-SA-FK-W-FS-B;SA-FS_B;moderat komplekst fiskesamfunn;FS-SI
+NiN-3.0-V-B-N-SA-FK-W-FS-C;SA-FS_C;komplekst fiskesamfunn i små og mellomstore sjøer;FS-SI
+NiN-3.0-V-B-N-SA-FK-W-FS-D;SA-FS_D;komplekst fiskesamfunn i store sjøer;FS-SI
+NiN-3.0-V-B-N-SA-FE-AR-HA-K0;SA-HA_K0;Ingen eller annen;HA-SI
+NiN-3.0-V-B-N-SA-FE-AR-HA-KA;SA-HA_KA;Dominans av blåskjell;HA-SI
+NiN-3.0-V-B-N-SA-FE-AR-HA-KB;SA-HA_KB;Dominans av sjøfjær og annen gravende megafauna;HA-SI
+NiN-3.0-V-B-N-SA-FE-AR-HA-KC;SA-HA_KC;Hornkoralldominans;HA-SI
+NiN-3.0-V-B-N-SA-FE-AR-HA-KD;SA-HA_KD;Dominans av o-skjell;HA-SI
+NiN-3.0-V-B-N-SA-FE-AR-HA-KE;SA-HA_KE;Svampdominans;HA-SI
+NiN-3.0-V-A-M-LM-FK-W-MK-A;LM-MK_A;tungmetaller og andre uorganiske miljøgifter;MK-SI
+NiN-3.0-V-A-M-LM-FK-W-MK-B;LM-MK_B;organiske miljøgifter;MK-SI
+NiN-3.0-V-A-M-LM-FK-W-MK-C;LM-MK_C;saltbelastning;MK-SI
+NiN-3.0-V-A-M-LM-FK-W-MK-D;LM-MK_D;organisk belastning;MK-SI
+NiN-3.0-V-A-M-LM-FK-W-MK-E;LM-MK_E;næringsstoffoverbelastning;MK-SI
+NiN-3.0-V-A-M-LM-FK-W-MK-F;LM-MK_F;forsuring;MK-SI
+NiN-3.0-V-A-M-LM-FK-W-MK-G;LM-MK_G;temperaturregimeendringer;MK-SI
+NiN-3.0-V-A-M-LM-FK-W-MK-H;LM-MK_H;gassovermetning;MK-SI
+NiN-3.0-V-A-M-LM-FK-W-MS-A;LM-MS_A;grøftet fastmark;MS-SI
+NiN-3.0-V-A-M-LM-FK-W-MS-B;LM-MS_B;markforstyrrelse;MS-SI
+NiN-3.0-V-A-M-LM-FK-W-MS-C;LM-MS_C;kjemisk forstyrrelse;MS-SI
+NiN-3.0-V-A-M-LM-FK-W-MS-D;LM-MS_D;gjentatt hogstpåvirket;MS-SI
+NiN-3.0-V-A-M-LM-FK-W-MS-E;LM-MS_E;treslagsskifte til fremmed treslag;MS-SI
+NiN-3.0-V-A-M-LM-FK-W-MS-F;LM-MS_F;treslagsskifte fra lauvskog til barskog;MS-SI
+NiN-3.0-V-A-N-RM-FK-W-NH-A;RM-NH_A;Grønlandshavet vest for Den midtatlantiske ryggen;NH-SI
+NiN-3.0-V-A-N-RM-FK-W-NH-B;RM-NH_B;Grønlandshavet, Norskehavet og Barentshavet øst for Den midtatlantiske ryggen;NH-SI
+NiN-3.0-V-A-M-LM-FK-W-MS-G;LM-MS_G;treslagsskifte fra barskog til lauvskog;MS-SI
+NiN-3.0-V-A-M-LM-FK-W-MS-H;LM-MS_H;treslagsskifte innen lauvskog eller barskog;MS-SI
+NiN-3.0-V-A-M-LM-FK-W-MS-I;LM-MS_I;mellomsuksesjonsstadium fra fastmark som ikke er skogsmark;MS-SI
+NiN-3.0-V-A-M-LM-FK-W-MS-J;LM-MS_J;mellomsuksesjonsstadium fra klart (eller lite) endret skogsmark;MS-SI
+NiN-3.0-V-A-M-KM-GE-JB-AG-0;KM-AG_0;uten spor etter gjødsling;AG-SO
+NiN-3.0-V-A-M-KM-GE-JB-AG-01;KM-AG_01;svært lett gjødsling;AG-SO
+NiN-3.0-V-A-M-KM-GE-JB-AG-02;KM-AG_02;lett gjødsling;AG-SO
+NiN-3.0-V-A-M-KM-GE-JB-AG-03;KM-AG_03;middels intensiv gjødsling;AG-SO
+NiN-3.0-V-A-M-KM-GE-JB-AG-04;KM-AG_04;intensiv gjødsling;AG-SO
+NiN-3.0-V-A-M-KM-GE-JB-AG-y;KM-AG_y;overgjødsling;AG-SO
+NiN-3.0-V-A-M-KM-GE-JB-AH-0;KM-AH_0;uten preg av høsting;AH-SO
+NiN-3.0-V-A-M-KM-GE-JB-AH-01;KM-AH_01;lav utnyttingsgrad;AH-SO
+NiN-3.0-V-A-M-KM-GE-JB-AH-02;KM-AH_02;ekstensiv utnytting;AH-SO
+NiN-3.0-V-A-M-KM-GE-JB-AH-03;KM-AH_03;intensiv høsting;AH-SO
+NiN-3.0-V-A-M-KM-GE-JB-AH-y;KM-AH_y;svært intensiv høsting;AH-SO
+NiN-3.0-V-A-M-KM-FE-JB-AJ-K0;KM-AJ_K0;minimalt preg av jordbruksaktivitet;AJ-SI
+NiN-3.0-V-A-M-KM-FE-JB-AJ-KA;KM-AJ_KA;vanning;AJ-SI
+NiN-3.0-V-A-M-KM-FE-JB-AJ-KB;KM-AJ_KB;brenning;AJ-SI
+NiN-3.0-V-A-M-KM-FE-JB-AJ-KC;KM-AJ_KC;såing eller utplanting;AJ-SI
+NiN-3.0-V-A-M-KM-FE-JB-AJ-KD;KM-AJ_KD;pløying;AJ-SI
+NiN-3.0-V-A-M-KM-FE-JB-AJ-KE;KM-AJ_KE;sprøyting;AJ-SI
+NiN-3.0-V-A-M-KM-FE-JB-AJ-KF;KM-AJ_KF;beiting;AJ-SI
+NiN-3.0-V-A-M-KM-FE-JB-AJ-KG;KM-AJ_KG;slått;AJ-SI
+NiN-3.0-V-A-M-KM-FE-JB-AJ-KH;KM-AJ_KH;gjødsling;AJ-SI
+NiN-3.0-V-A-M-KM-FE-SB-AS-K0;KM-AS_K0;minimalt preg av skogbruksaktivitet;AS-SI
+NiN-3.0-V-A-M-KM-FE-SB-AS-KA;KM-AS_KA;sprøyting;AS-SI
+NiN-3.0-V-A-M-KM-FE-SB-AS-KB;KM-AS_KB;kalking;AS-SI
+NiN-3.0-V-A-M-KM-FE-SB-AS-KC;KM-AS_KC;gjødsling;AS-SI
+NiN-3.0-V-A-M-KM-GE-JB-AY-0;KM-AY_0;uten spor etter sprøyting;AY-SO
+NiN-3.0-V-A-M-KM-GE-JB-AY-01;KM-AY_01;sporadisk sprøyting;AY-SO
+NiN-3.0-V-A-M-KM-GE-JB-AY-02;KM-AY_02;regelmessig sprøyting med moderat intensitet;AY-SO
+NiN-3.0-V-A-M-KM-GE-JB-AY-y;KM-AY_y;intensiv sprøyting;AY-SO
+NiN-3.0-V-A-M-LM-FK-W-MT-A;LM-MT_A;hard sterkt endret fastmark på lite modifisert substrat;MT-SI
+NiN-3.0-V-A-M-LM-FK-W-MT-B;LM-MT_B;hard sterkt endret fastmark på sterkt modifisert eller syntetisk substrat;MT-SI
+NiN-3.0-V-A-M-LM-FK-W-MT-C;LM-MT_C;hard fastmark på tørrlagt innsjøbunn;MT-SI
+NiN-3.0-V-A-M-LM-FK-W-MT-D;LM-MT_D;hard fastmark på tørrlagt elvebunn;MT-SI
+NiN-3.0-V-A-M-LM-FK-W-MT-E;LM-MT_E;løst, lite modifisert substrat;MT-SI
+NiN-3.0-V-A-M-LM-FK-W-MT-F;LM-MT_F;løst, lite modifisert substrat preget av kjemisk påvirkning;MT-SI
+NiN-3.0-V-A-M-LM-FK-W-MT-G;LM-MT_G;grovt organisk avfall;MT-SI
+NiN-3.0-V-A-M-LM-FK-W-MT-H;LM-MT_H;fint organisk avfall;MT-SI
+NiN-3.0-V-A-M-LM-FK-W-MT-I;LM-MT_I;konsolidert løst, sterkt modifisert eller syntetisk substrat;MT-SI
+NiN-3.0-V-A-M-LM-FK-W-MT-J;LM-MT_J;ikke-konsolidert løst, sterkt modifisert eller syntetisk substrat;MT-SI
+NiN-3.0-V-A-M-LM-FK-W-MT-K;LM-MT_K;løs fastmark på tørrlagt innsjøbunn;MT-SI
+NiN-3.0-V-A-M-LM-FK-W-MT-L;LM-MT_L;fastmark på tørrlagt elvebunn;MT-SI
+NiN-3.0-V-A-M-LM-FK-W-MT-M;LM-MT_M;fastmark på jordvannsmyrtorv;MT-SI
+NiN-3.0-V-A-M-LM-FK-W-MT-N;LM-MT_N;fastmark på nedbørsmyrtorv;MT-SI
+NiN-3.0-V-A-M-LM-FK-W-MV-A;LM-MV_A;grøftet torvmark;MV-SI
+NiN-3.0-V-A-M-LM-FK-W-MV-B;LM-MV_B;torvtak;MV-SI
+NiN-3.0-V-A-M-LM-FK-W-MV-C;LM-MV_C;ny våtmark med opphav i innsjøbunn;MV-SI
+NiN-3.0-V-A-M-LM-FK-W-MV-D;LM-MV_D;ny våtmark med opphav i elvebunn;MV-SI
+NiN-3.0-V-A-M-LM-FK-W-MV-E;LM-MV_E;ny våtmark med opphav i fastmark;MV-SI
+NiN-3.0-V-A-M-LM-FK-W-MV-F;LM-MV_F;sterkt endret, ikke-torvproduserende grunn våtmark;MV-SI
+NiN-3.0-V-A-M-LM-FK-W-MV-G;LM-MV_G;tilplanting av, eller treslagsskifte i våtmark;MV-SI
+NiN-3.0-V-A-M-LM-FK-W-MY-A;LM-MY_A;ny fastbunn;MY-SI
+NiN-3.0-V-A-M-LM-FK-W-MY-B;LM-MY_B;nytt fast sterkt modifisert eller syntetisk substrat;MY-SI
+NiN-3.0-V-A-M-LM-FK-W-MY-C;LM-MY_C;ny løs sedimentbunn;MY-SI
+NiN-3.0-V-A-M-LM-FK-W-MY-D;LM-MY_D;ny innsjøbunn med opphav i elvebunn;MY-SI
+NiN-3.0-V-A-M-LM-FK-W-MY-E;LM-MY_E;ny innsjøbunn med opphav i ikke-torvproduserende våtmark;MY-SI
+NiN-3.0-V-A-M-LM-FK-W-MY-F;LM-MY_F;ny innsjøbunn med opphav i torvproduserende våtmark;MY-SI
+NiN-3.0-V-A-M-LM-FK-W-MY-G;LM-MY_G;vannføringsendring;MY-SI
+NiN-3.0-V-A-N-LM-GK-W-NB-0;LM-NB_0;uten preg av ville dyrs beiting;NB-SO
+NiN-3.0-V-A-N-LM-GK-W-NB-a;LM-NB_a;litt preg av ville dyrs beiting;NB-SO
+NiN-3.0-V-A-N-LM-GK-W-NB-b;LM-NB_b;klart preg av ville dyrs beiting;NB-SO
+NiN-3.0-V-A-M-KM-GE-GE-OB-0;KM-OB_0;uten sikre tegn på overbeskatning;OB-SO
+NiN-3.0-V-A-M-KM-GE-GE-OB-01;KM-OB_01;tydelig overbeskatning;OB-SO
+NiN-3.0-V-A-M-KM-GE-GE-OB-02;KM-OB_02;klart preg av overbeskatning;OB-SO
+NiN-3.0-V-A-M-KM-GE-GE-OB-y;KM-OB_y;sterk overbeskatning;OB-SO
+NiN-3.0-V-A-N-LM-GK-W-NB-c;LM-NB_c;sterkt preg av ville dyrs beiting;NB-SO
+NiN-3.0-V-A-N-LM-GK-W-NE-0;LM-NE_0;uten naturlig eutrofiering;NE-SO
+NiN-3.0-V-A-N-LM-GK-W-NE-a;LM-NE_a;naturlig eutrofiert;NE-SO
+NiN-3.0-V-A-N-LM-GK-W-NG-0;LM-NG_0;uten preg av naturlig gjødsling;NG-SO
+NiN-3.0-V-A-N-LM-GK-W-NG-a;LM-NG_a;litt naturlig gjødslingspreget;NG-SO
+NiN-3.0-V-A-N-LM-GK-W-NG-b;LM-NG_b;klart naturlig gjødslingspreget;NG-SO
+NiN-3.0-V-A-N-LM-GK-W-NG-c;LM-NG_c;sterkt naturlig gjødslingspreget;NG-SO
+NiN-3.0-V-A-N-LM-GK-W-NG-d;LM-NG_d;svært sterkt naturlig gjødslingspreget;NG-SO
+NiN-3.0-V-A-N-LM-GK-W-NG-y;LM-NG_y;disruptivt naturlig overgjødslet;NG-SO
+NiN-3.0-V-A-N-MD-GE-BE-LH -0;MD-LH _0;ved dagens kystlinje;LH-SO
+NiN-3.0-V-A-N-MD-GE-BE-LH -01;MD-LH _01;mellom dagens kystlinje og øvre marine grense;LH-SO
+NiN-3.0-V-A-N-MD-GE-BE-LH -y;MD-LH _y;ved øvre marine grense;LH-SO
+NiN-3.0-V-A-N-RM-FK-W-PI-0;RM-PI_0;uten iskantkontakt;PI-SI
+NiN-3.0-V-A-N-RM-FK-W-PI-A;RM-PI_A;iskantkontaktsonen;PI-SI
+NiN-3.0-V-A-N-RM-FK-W-PI-B;RM-PI_B;under polar havis;PI-SI
+NiN-3.0-V-A-N-MD-FE-GE-AK-KA;MD-AK_KA;Aktiv prosess;AK-SI
+NiN-3.0-V-A-N-MD-FE-GE-AK-KB;MD-AK_KB;Fossil prosess;AK-SI
+NiN-3.0-V-A-N-LM-GK-W-NT-0;LM-NT_0;uten preg av næringstilførselstillegg;NT-SO
+NiN-3.0-V-A-N-LM-GK-W-NT-a;LM-NT_a;litt preget av næringstilførselstillegg;NT-SO
+NiN-3.0-V-A-N-LM-GK-W-NT-b;LM-NT_b;klart preget av næringstilførselstillegg;NT-SO
+NiN-3.0-V-A-N-LM-GK-W-NT-c;LM-NT_c;sterkt preget av næringstilførselstillegg;NT-SO
+NiN-3.0-V-A-N-LM-GK-W-OF-0;LM-OF_0;stabil jord;OF-SO
+NiN-3.0-V-A-N-LM-GK-W-OF-a;LM-OF_a;litt oppfrysingspreget;OF-SO
+NiN-3.0-V-A-N-TF-GK-W-RD-a;TF-RD_a;åpent;RD-SO
+NiN-3.0-V-A-N-TF-GK-W-RD-b;TF-RD_b;relativt åpent;RD-SO
+NiN-3.0-V-A-N-TF-GK-W-RD-c;TF-RD_c;nedskåret;RD-SO
+NiN-3.0-V-A-N-TF-GK-W-RD-d;TF-RD_d;dypt nedskåret;RD-SO
+NiN-3.0-V-A-N-TF-GK-W-RA-a;TF-RA_a;svakt dalformet;RA-SO
+NiN-3.0-V-A-N-TF-GK-W-RA-b;TF-RA_b;slakt til småkupert;RA-SO
+NiN-3.0-V-A-N-TF-GK-W-RA-c;TF-RA_c;middels kupert;RA-SO
+NiN-3.0-V-A-N-TF-GK-W-RA-d;TF-RA_d;markert kupert;RA-SO
+NiN-3.0-V-A-N-TF-GK-W-RA-e;TF-RA_e;tindepreget;RA-SO
+NiN-3.0-V-A-N-TF-GK-W-RK-a;TF-RK_a;slakt;RK-SO
+NiN-3.0-V-A-N-TF-GK-W-RK-b;TF-RK_b;middels kupert;RK-SO
+NiN-3.0-V-A-N-TF-GK-W-RK-c;TF-RK_c;bratte åser, restfjell, klipper og stup;RK-SO
+NiN-3.0-V-A-M-KM-FE-SU-KR-K0;KM-KR_K0;ingen reversert menneskepåvirkning;KR-SI
+NiN-3.0-V-A-M-KM-FE-SU-KR-KA;KM-KR_KA;gjenopptakelse av beiting;KR-SI
+NiN-3.0-V-A-M-KM-FE-SU-KR-KB;KM-KR_KB;gjenopptakelse av slått;KR-SI
+NiN-3.0-V-A-M-KM-FE-SU-KR-KC;KM-KR_KC;gjenopptakelse av brenning;KR-SI
+NiN-3.0-V-A-M-KM-FE-SU-KR-KD;KM-KR_KD;gjenopptakelse av beiting og slått;KR-SI
+NiN-3.0-V-A-M-KM-FE-SU-KR-KE;KM-KR_KE;gjenopptakelse av beiting og brenning;KR-SI
+NiN-3.0-V-A-M-KM-FE-SU-KR-KF;KM-KR_KF;rydding og/eller tynning av vedvekster (trær og/eller busker);KR-SI
+NiN-3.0-V-A-M-KM-FE-SU-KR-KG;KM-KR_KG;rydding av vedvekster og gjenopptakelse av beiting;KR-SI
+NiN-3.0-V-A-M-KM-FE-SU-KR-KH;KM-KR_KH;restaureringsforsøk på drenert våtmark;KR-SI
+NiN-3.0-V-A-M-KM-FE-SU-KR-KI;KM-KR_KI;restaureringsforsøk i elv med mindre regulert vannføringsregime;KR-SI
+NiN-3.0-V-A-M-KM-FE-SU-KR-KJ;KM-KR_KJ;restaureringsforsøk i innsjø med mindre regulert vannstandvekslingsregime;KR-SI
+NiN-3.0-V-A-M-KM-FE-SU-KR-KK;KM-KR_KK;restaureringsforsøk på mark og bunn som er påvirket av miljøgifter, eutrofiering og annen forurensning;KR-SI
+NiN-3.0-V-A-M-KM-FE-SU-KR-KL;KM-KR_KL;fjerning av spesifikke arter;KR-SI
+NiN-3.0-V-A-M-KM-FE-SU-KR-KU;KM-KR_KU;annen reversert menneskepåvirkning som initierer kortvarig suksesjon;KR-SI
+NiN-3.0-V-A-N-LM-GK-W-OF-b;LM-OF_b;klart oppfrysingspreget;OF-SO
+NiN-3.0-V-A-N-LM-GK-W-OF-c;LM-OF_c;sterkt oppfrysingspreget;OF-SO
+NiN-3.0-V-A-N-LM-GK-W-OF-d;LM-OF_d;svært sterkt oppfrysingspreget;OF-SO
+NiN-3.0-V-A-N-LM-GK-W-OF-y;LM-OF_y;disruptivt oppfrysingspreget;OF-SO
+NiN-3.0-V-A-N-LM-GK-W-OM-0;LM-OM_0;oksisk;OM-SO
+NiN-3.0-V-A-N-LM-GK-W-OM-a;LM-OM_a;periodisk oksygenmangel;OM-SO
+NiN-3.0-V-A-N-LM-GK-W-OM-b;LM-OM_b;periodisk oksygenfritt;OM-SO
+NiN-3.0-V-A-N-LM-GK-W-OM-y;LM-OM_y;oksygenfritt;OM-SO
+NiN-3.0-V-A-N-LM-GK-W-OR-0;LM-OR_0;ikke overrislet;OR-SO
+NiN-3.0-V-A-N-LM-GK-W-OR-a;LM-OR_a;tidvis overrislet;OR-SO
+NiN-3.0-V-A-N-LM-GK-W-OR-b;LM-OR_b;ofte overrislet;OR-SO
+NiN-3.0-V-A-N-LM-GK-W-OR-c;LM-OR_c;oftest overrislet;OR-SO
+NiN-3.0-V-A-N-LM-GK-W-OR-y;LM-OR_y;ferskvannsbunn;OR-SO
+NiN-3.0-V-A-N-LM-FK-W-OV-0;LM-OV_0;ikke langvarig oversvømmelse;OV-SI
+NiN-3.0-V-A-N-LM-FK-W-OV-A;LM-OV_A;langvarig oversvømmelse, eventuelt også innfrysing i is;OV-SI
+NiN-3.0-V-A-N-LM-FK-W-PF-0;LM-PF_0;uten permafrost;PF-SI
+NiN-3.0-V-A-N-LM-FK-W-PF-A;LM-PF_A;permafrost med tynt aktivt lag;PF-SI
+NiN-3.0-V-A-N-LM-GK-W-RU-0;LM-RU_0;ikke rasutsatt;RU-SO
+NiN-3.0-V-A-N-LM-GK-W-RU-a;LM-RU_a;litt rasutsatt;RU-SO
+NiN-3.0-V-A-N-LM-GK-W-RU-b;LM-RU_b;temmelig rasutsatt;RU-SO
+NiN-3.0-V-A-N-LM-GK-W-RU-c;LM-RU_c;sterkt rasutsatt;RU-SO
+NiN-3.0-V-A-N-LM-GK-W-RU-d;LM-RU_d;svært sterkt rasutsatt;RU-SO
+NiN-3.0-V-A-N-LM-GK-W-RU-y;LM-RU_y;disruptivt rasutsatt;RU-SO
+NiN-3.0-V-A-N-LM-GK-W-SA-0;LM-SA_0;fersk;SA-SO
+NiN-3.0-V-A-N-LM-GK-W-SA-a;LM-SA_a;saltpåvirket ferskvann;SA-SO
+NiN-3.0-V-A-N-LM-GK-W-SA-b;LM-SA_b;ultrabrakt;SA-SO
+NiN-3.0-V-A-N-LM-GK-W-SA-c;LM-SA_c;svært brakt;SA-SO
+NiN-3.0-V-A-N-LM-GK-W-SA-d;LM-SA_d;klart brakt;SA-SO
+NiN-3.0-V-A-N-LM-GK-W-SA-e;LM-SA_e;brakt;SA-SO
+NiN-3.0-V-A-N-LM-GK-W-SA-f;LM-SA_f;temmelig salt;SA-SO
+NiN-3.0-V-A-N-LM-GK-W-SA-g;LM-SA_g;nesten normalsalt;SA-SO
+NiN-3.0-V-A-N-LM-GK-W-SA-h;LM-SA_h;normalsalt;SA-SO
+NiN-3.0-V-A-N-LM-GK-W-SA-z;LM-SA_z;saltanriket;SA-SO
+NiN-3.0-V-A-N-LM-GK-W-SE-0;LM-SE_0;uten sedimentasjonsforstyrrelsespreg;SE-SO
+NiN-3.0-V-A-N-LM-GK-W-SE-a;LM-SE_a;temmelig sedimentasjonsforstyrrelsespreget;SE-SO
+NiN-3.0-V-A-N-LM-GK-W-SE-b;LM-SE_b;sterkt sedimentasjonsforstyrrelsespreget;SE-SO
+NiN-3.0-V-A-N-LM-GK-W-SE-y;LM-SE_y;disruptivt sedimentasjonsforstyrrelsespreget;SE-SO
+NiN-3.0-V-A-N-LM-GK-W-SF-0;LM-SF_0;normalsalt;SF-SO
+NiN-3.0-V-A-N-LM-GK-W-SF-a;LM-SF_a;litt saltanriket;SF-SO
+NiN-3.0-V-A-N-LM-GK-W-SF-b;LM-SF_b;sterkt saltanriket;SF-SO
+NiN-3.0-V-A-N-LM-GK-W-SF-y;LM-SF_y;disruptivt saltanriket;SF-SO
+NiN-3.0-V-B-M-VS-GE-SE-SS-0;VS-SS_0;ikke relevant (uten trær e.l.);SS-SO
+NiN-3.0-V-B-M-VS-GE-SE-SS-01;VS-SS_01;ensjiktet;SS-SO
+NiN-3.0-V-B-M-VS-GE-SE-SS-02;VS-SS_02;tosjiktet;SS-SO
+NiN-3.0-V-B-M-VS-GE-SE-SS-03;VS-SS_03;flersjiktet;SS-SO
+NiN-3.0-V-A-M-KM-FE-SB-SF-K0;KM-SF_K0;uten spor etter skogforyngelsestiltak;SF-SI
+NiN-3.0-V-A-M-KM-FE-SB-SF-KA;KM-SF_KA;markberedning;SF-SI
+NiN-3.0-V-A-M-KM-FE-SB-SF-KB;KM-SF_KB;planting/såing;SF-SI
+NiN-3.0-V-A-N-LM-GE-EE-SI-0;LM-SI_0;rett;SI-SO
+NiN-3.0-V-A-N-LM-GE-EE-SI-01;LM-SI_01;svakt sinuøs;SI-SO
+NiN-3.0-V-A-N-LM-GE-EE-SI-02;LM-SI_02;sinuøs;SI-SO
+NiN-3.0-V-A-N-LM-GE-EE-SI-03;LM-SI_03;meandrerende;SI-SO
+NiN-3.0-V-A-N-LM-GE-EE-SI-04;LM-SI_04;sterkt meandrerende;SI-SO
+NiN-3.0-V-A-N-LM-GK-W-SM-0;LM-SM_0;hav;SM-SO
+NiN-3.0-V-A-N-LM-GK-W-SM-a;LM-SM_a;fjord;SM-SO
+NiN-3.0-V-A-N-LM-GK-W-SM-b;LM-SM_b;stor sjø;SM-SO
+NiN-3.0-V-A-N-LM-GK-W-SM-c;LM-SM_c;middels stor sjø;SM-SO
+NiN-3.0-V-A-N-LM-GK-W-SM-d;LM-SM_d;liten sjø;SM-SO
+NiN-3.0-V-A-N-LM-GK-W-SM-e;LM-SM_e;stort tjern;SM-SO
+NiN-3.0-V-A-N-LM-GK-W-SM-f;LM-SM_f;lite tjern;SM-SO
+NiN-3.0-V-A-N-LM-GK-W-SM-g;LM-SM_g;dam;SM-SO
+NiN-3.0-V-A-N-LM-GK-W-SM-h;LM-SM_h;stor pytt;SM-SO
+NiN-3.0-V-A-N-LM-GK-W-SM-i;LM-SM_i;liten pytt;SM-SO
+NiN-3.0-V-A-N-LM-GK-W-SM-z;LM-SM_z;temporær vannforekomst;SM-SO
+NiN-3.0-V-A-N-LM-FK-W-SN-A;LM-SN_A;varig snø;SN-SI
+NiN-3.0-V-A-N-LM-FK-W-SN-B;LM-SN_B;jevn breoverflate;SN-SI
+NiN-3.0-V-A-N-LM-FK-W-SN-C;LM-SN_C;kryokonitt-preget breoverflate;SN-SI
+NiN-3.0-V-A-N-LM-FK-W-SN-D;LM-SN_D;polar havis-overside;SN-SI
+NiN-3.0-V-B-M-AD-GK-W-IK-0;AD-IK_0;førsuksesjonsstadium;IK-SO
+NiN-3.0-V-B-M-AD-GK-W-IK-a;AD-IK_a;tidlig suksesjonsstadium;IK-SO
+NiN-3.0-V-B-M-AD-GK-W-IK-b;AD-IK_b;seint suksesjonsstadium;IK-SO
+NiN-3.0-V-B-M-AD-GK-W-IK-y;AD-IK_y;ettersuksesjonsstadium;IK-SO
+NiN-3.0-V-B-M-AD-GK-W-IE-0;AD-IE_0;førsuksesjonsstadium;IE-SO
+NiN-3.0-V-B-M-AD-GK-W-IE-a;AD-IE_a;initialstadium;IE-SO
+NiN-3.0-V-B-M-AD-GK-W-IE-b;AD-IE_b;svært tidlig suksesjonsstadium;IE-SO
+NiN-3.0-V-B-M-AD-GK-W-IE-c;AD-IE_c;tidlig suksesjonsstadium;IE-SO
+NiN-3.0-V-B-M-AD-GK-W-IE-d;AD-IE_d;intermediært suksesjonsstadium;IE-SO
+NiN-3.0-V-B-M-AD-GK-W-IE-e;AD-IE_e;seint suksesjonsstadium;IE-SO
+NiN-3.0-V-B-M-AD-GK-W-IE-f;AD-IE_f;svært seint suksesjonsstadium;IE-SO
+NiN-3.0-V-B-M-AD-GK-W-IE-y;AD-IE_y;ettersuksesjonsstadium;IE-SO
+NiN-3.0-V-A-N-MD-GE-EE-SR-0;MD-SR_0;stille;SR-SO
+NiN-3.0-V-A-N-MD-GE-EE-SR-01;MD-SR_01;svært roligflytende;SR-SO
+NiN-3.0-V-A-N-MD-GE-EE-SR-02;MD-SR_02;roligflytende;SR-SO
+NiN-3.0-V-A-N-MD-GE-EE-SR-03;MD-SR_03;svakt strømmende;SR-SO
+NiN-3.0-V-A-N-MD-GE-EE-SR-04;MD-SR_04;hurtigstrømmende;SR-SO
+NiN-3.0-V-A-N-MD-GE-EE-SR-05;MD-SR_05;skummende;SR-SO
+NiN-3.0-V-A-N-MD-GE-EE-SR-06;MD-SR_06;fossende;SR-SO
+NiN-3.0-V-A-N-MD-GE-EE-SR-07;MD-SR_07;frittfallende;SR-SO
+NiN-3.0-V-A-N-LM-FK-W-SO-0;LM-SO_0;uspesifiserte løsmasser;SO-SI
+NiN-3.0-V-A-N-LM-FK-W-SO-A;LM-SO_A;marine leirsedimenter;SO-SI
+NiN-3.0-V-A-N-LM-FK-W-SO-B;LM-SO_B;breslam-sedimenter;SO-SI
+NiN-3.0-V-A-N-LM-GK-W-SS-0;LM-SS_0;sanddominert bunn;SS-SO
+NiN-3.0-V-A-N-LM-GK-W-SS-a;LM-SS_a;naken flyvesand;SS-SO
+NiN-3.0-V-A-N-LM-GK-W-SS-b;LM-SS_b;embryonaldyne;SS-SO
+NiN-3.0-V-A-N-LM-GK-W-SS-c;LM-SS_c;primærdyne;SS-SO
+NiN-3.0-V-A-N-LM-GK-W-SS-d;LM-SS_d;hvit og ustabil dyne;SS-SO
+NiN-3.0-V-A-N-LM-GK-W-SS-e;LM-SS_e;grå og svakt stabilisert dyne;SS-SO
+NiN-3.0-V-A-N-LM-GK-W-SS-f;LM-SS_f;grå og stabilisert dyne;SS-SO
+NiN-3.0-V-A-N-LM-GK-W-SS-g;LM-SS_g;brun og temmelig etablert dyne;SS-SO
+NiN-3.0-V-B-M-AD-GK-W-SS-0;AD-SS_0;tre- og buskløs fase;SS-SO
+NiN-3.0-V-B-M-AD-GK-W-SS-a;AD-SS_a;foryngelsesskog;SS-SO
+NiN-3.0-V-B-M-AD-GK-W-SS-b;AD-SS_b;ungskog;SS-SO
+NiN-3.0-V-B-M-AD-GK-W-SS-c;AD-SS_c;yngre skog;SS-SO
+NiN-3.0-V-B-M-AD-GK-W-SS-d;AD-SS_d;eldre skog;SS-SO
+NiN-3.0-V-B-M-AD-GK-W-SS-e;AD-SS_e;aldrende skog;SS-SO
+NiN-3.0-V-B-M-AD-GK-W-SS-f;AD-SS_f;gammel skog;SS-SO
+NiN-3.0-V-B-M-AD-GK-W-SS-y;AD-SS_y;dynamisk stabil skog;SS-SO
+NiN-3.0-V-B-M-AD-GK-W-ST-0;AD-ST_0;tre- og buskløs fase;ST-SO
+NiN-3.0-V-B-M-AD-GK-W-ST-a;AD-ST_a;foryngelsesskog;ST-SO
+NiN-3.0-V-B-M-AD-GK-W-ST-b;AD-ST_b;ungskog;ST-SO
+NiN-3.0-V-B-M-AD-GK-W-ST-c;AD-ST_c;yngre skog;ST-SO
+NiN-3.0-V-B-M-AD-GK-W-ST-d;AD-ST_d;eldre skog;ST-SO
+NiN-3.0-V-B-M-AD-GK-W-ST-e;AD-ST_e;gammel skog;ST-SO
+NiN-3.0-V-B-M-AD-GK-W-ST-f;AD-ST_f;fleraldret skog med kohortdynamikk;ST-SO
+NiN-3.0-V-B-M-AD-GK-W-ST-y;AD-ST_y;skog med småskaladynamikk;ST-SO
+NiN-3.0-V-A-N-MD-FE-BE-BS-K0;MD-BS_K0;Ikke surgende;BS-SI
+NiN-3.0-V-A-N-MD-FE-BE-BS-KA;MD-BS_KA;Surgende;BS-SI
+NiN-3.0-V-A-N-TF-FE-GT-TP-KA;TF-TP_KA;grop;TP-SI
+NiN-3.0-V-A-N-TF-FE-GT-TP-KB;TF-TP_KB;søkk;TP-SI
+NiN-3.0-V-A-N-TF-FE-GT-TP-KC;TF-TP_KC;dalbunn;TP-SI
+NiN-3.0-V-A-N-TF-FE-GT-TP-KD;TF-TP_KD;skråningsfot;TP-SI
+NiN-3.0-V-A-N-TF-FE-GT-TP-KE;TF-TP_KE;konkav skråning;TP-SI
+NiN-3.0-V-A-N-TF-FE-GT-TP-KF;TF-TP_KF;slett skråning;TP-SI
+NiN-3.0-V-A-N-TF-FE-GT-TP-KG;TF-TP_KG;konveks skråning;TP-SI
+NiN-3.0-V-A-N-TF-FE-GT-TP-KH;TF-TP_KH;framspring;TP-SI
+NiN-3.0-V-A-N-TF-FE-GT-TP-KI;TF-TP_KI;skulder;TP-SI
+NiN-3.0-V-A-N-TF-FE-GT-TP-KJ;TF-TP_KJ;rygg;TP-SI
+NiN-3.0-V-A-N-TF-FE-GT-TP-KK;TF-TP_KK;topp;TP-SI
+NiN-3.0-V-A-N-TF-FE-GT-TP-KL;TF-TP_KL;flate;TP-SI
+NiN-3.0-V-A-N-LM-GK-W-SS-h;LM-SS_h;brun og etablert dyne;SS-SO
+NiN-3.0-V-A-N-LM-GK-W-SS-i;LM-SS_i;dynehei;SS-SO
+NiN-3.0-V-A-N-LM-GK-W-SS-j;LM-SS_j;tresatt dyne;SS-SO
+NiN-3.0-V-A-N-LM-GK-W-SS-k;LM-SS_k;tresatt semistabilisert sand;SS-SO
+NiN-3.0-V-A-N-LM-GK-W-SS-y;LM-SS_y;sanddominert stabil fastmark;SS-SO
+NiN-3.0-V-A-N-LM-FK-W-ST-0;LM-ST_0;overveiendeuorganisk substrat;ST-SI
+NiN-3.0-V-B-N-SA-GK-W-VE-a;SA-VE_a;skog eller potensiell skog;VE-SO
+NiN-3.0-V-B-N-AD-GK-W-TP-0;AD-TP_0;minimal torvproduksjon;TP-SO
+NiN-3.0-V-B-N-AD-GK-W-TP-a;AD-TP_a;middels torvproduserede evne;TP-SO
+NiN-3.0-V-B-N-AD-GK-W-TP-b;AD-TP_b;stor torvproduserende evne;TP-SO
+NiN-3.0-V-B-N-SA-GK-W-VE-b;SA-VE_b;åpen hei og eng under skoggrensa;VE-SO
+NiN-3.0-V-A-N-LM-FK-W-ST-A;LM-ST_A;skjellsand;ST-SI
+NiN-3.0-V-A-N-LM-FK-W-ST-B;LM-ST_B;ruglbunn;ST-SI
+NiN-3.0-V-A-N-LM-FK-W-ST-C;LM-ST_C;svampspikelbunn;ST-SI
+NiN-3.0-V-A-N-LM-FK-W-ST-D;LM-ST_D;korallgrus;ST-SI
+NiN-3.0-V-A-N-LM-FK-W-ST-E;LM-ST_E;myrtorv;ST-SI
+NiN-3.0-V-A-N-LM-FK-W-ST-F;LM-ST_F;dy og gytje;ST-SI
+NiN-3.0-V-A-N-LM-FK-W-ST-G;LM-ST_G;grovt organisk materiale;ST-SI
+NiN-3.0-V-A-N-LM-FK-W-ST-H;LM-ST_H;konsolidert leire;ST-SI
+NiN-3.0-V-A-N-LM-FK-W-ST-I;LM-ST_I;fastbunn og bergsubstrat;ST-SI
+NiN-3.0-V-A-N-LM-FK-W-ST-J;LM-ST_J;driftmateriale;ST-SI
+NiN-3.0-V-A-N-LM-FK-W-ST-K;LM-ST_K;kalkmergel;ST-SI
+NiN-3.0-V-A-N-LM-GK-W-SU-0;LM-SU_0;ikke skredutsatt;SU-SO
+NiN-3.0-V-A-N-LM-GK-W-SU-a;LM-SU_a;litt skredutsatt;SU-SO
+NiN-3.0-V-A-N-LM-GK-W-SU-b;LM-SU_b;klart skredutsatt;SU-SO
+NiN-3.0-V-A-N-LM-GK-W-SU-c;LM-SU_c;sterkt skredutsatt;SU-SO
+NiN-3.0-V-A-N-LM-GK-W-SU-d;LM-SU_d;svært sterkt skredutsatt;SU-SO
+NiN-3.0-V-A-N-LM-GK-W-SU-y;LM-SU_y;disruptivt skredutsatt;SU-SO
+NiN-3.0-V-A-N-LM-GK-W-SV-0;LM-SV_0;uten snødekkebetinget vekstsesongreduksjon;SV-SO
+NiN-3.0-V-A-N-LM-GK-W-SV-a;LM-SV_a;tidlig moderat snøleie;SV-SO
+NiN-3.0-V-A-N-LM-GK-W-SV-b;LM-SV_b;moderat snøleie;SV-SO
+NiN-3.0-V-A-N-LM-GK-W-SV-c;LM-SV_c;seint snøleie;SV-SO
+NiN-3.0-V-A-N-LM-GK-W-SV-d;LM-SV_d;svært seint snøleie;SV-SO
+NiN-3.0-V-A-N-LM-GK-W-SV-e;LM-SV_e;ekstremt snøleie;SV-SO
+NiN-3.0-V-A-N-LM-GK-W-SV-f;LM-SV_f;svært ekstremt snøleie;SV-SO
+NiN-3.0-V-A-N-LM-GK-W-SV-g;LM-SV_g;vegetasjonsfritt snøleie;SV-SO
+NiN-3.0-V-A-N-LM-GK-W-SV-y;LM-SV_y;permanent snø- og isdekt mark;SV-SO
+NiN-3.0-V-A-N-LM-GK-W-TF-0;LM-TF_0;permanent vanndekket;TF-SO
+NiN-3.0-V-A-N-LM-GK-W-TF-a;LM-TF_a;periodevis tørrlagt;TF-SO
+NiN-3.0-V-A-N-LM-GK-W-TF-b;LM-TF_b;ofte tørrlagt;TF-SO
+NiN-3.0-V-A-N-LM-GK-W-TF-y;LM-TF_y;oftest eller alltid tørrlagt (ikke vannforekomst);TF-SO
+NiN-3.0-V-A-N-LM-GK-W-TH-0;LM-TH_0;åpent hav;TH-SO
+NiN-3.0-V-A-N-LM-GK-W-TH-a;LM-TH_a;dyp terskel;TH-SO
+NiN-3.0-V-A-N-LM-GK-W-TH-b;LM-TH_b;terskel under sprangsjiktet;TH-SO
+NiN-3.0-V-A-N-LM-GK-W-TH-c;LM-TH_c;terskel over sprangsjiktet;TH-SO
+NiN-3.0-V-A-N-LM-GK-W-TH-d;LM-TH_d;terskel i tidevannsbeltet (mellom middel spring lavvann og middel spring høyvann);TH-SO
+NiN-3.0-V-A-N-LM-GK-W-TH-y;LM-TH_y;terskel over flomålet (middel spring høyvann);TH-SO
+NiN-3.0-V-A-N-LM-GK-W-TO-0;LM-TO_0;jevn overflate;TO-SO
+NiN-3.0-V-A-N-LM-GK-W-TO-a;LM-TO_a;svakt tuet overflate;TO-SO
+NiN-3.0-V-A-N-LM-GK-W-TO-b;LM-TO_b;sterkt tuet overflate;TO-SO
+NiN-3.0-V-A-N-LM-GK-W-TU-0;LM-TU_0;klar;TU-SO
+NiN-3.0-V-A-N-LM-GK-W-TU-a;LM-TU_a;litt turbid;TU-SO
+NiN-3.0-V-A-N-LM-GK-W-TU-b;LM-TU_b;klart turbid;TU-SO
+NiN-3.0-V-A-N-LM-GK-W-TU-c;LM-TU_c;turbid;TU-SO
+NiN-3.0-V-A-N-LM-GK-W-TU-y;LM-TU_y;svært turbid;TU-SO
+NiN-3.0-V-A-N-LM-GK-W-TV-0;LM-TV_0;sublitoral;TV-SO
+NiN-3.0-V-B-N-SA-GK-W-VE-c;SA-VE_c;hei og eng over skoggrensa;VE-SO
+NiN-3.0-V-A-N-LM-GK-W-TV-a;LM-TV_a;nedre hydrolitoral;TV-SO
+NiN-3.0-V-A-N-LM-GK-W-TV-b;LM-TV_b;øvre hydrolitoral;TV-SO
+NiN-3.0-V-A-N-LM-GK-W-TV-c;LM-TV_c;nederste geolitoral / nederste landstrandbelte / nedre mykmatte;TV-SO
+NiN-3.0-V-A-N-RS-GE-GE-US-01;RS-US_01;mikroskala;US-SO
+NiN-3.0-V-A-N-RS-GE-GE-US-02;RS-US_02;fin lokal skala;US-SO
+NiN-3.0-V-A-N-RS-GE-GE-US-03;RS-US_03;middels lokal skala;US-SO
+NiN-3.0-V-A-N-RS-GE-GE-US-04;RS-US_04;grov lokal skala;US-SO
+NiN-3.0-V-A-N-RS-GE-GE-US-05;RS-US_05;fin regional skala;US-SO
+NiN-3.0-V-A-N-RS-GE-GE-US-06;RS-US_06;middels regional skala;US-SO
+NiN-3.0-V-A-N-RS-GE-GE-US-07;RS-US_07;grov regional skala;US-SO
+NiN-3.0-V-A-N-RS-GE-GE-US-08;RS-US_08;kontinental eller global skala;US-SO
+NiN-3.0-V-A-N-LM-GK-W-TV-d;LM-TV_d;nedre geolitoral / nedre landstrandbelte / øvre mykmatte;TV-SO
+NiN-3.0-V-A-N-LM-GK-W-TV-e;LM-TV_e;nederste midtre geolitoral / nederste midtre landstrandbelte / nederste fastmatte;TV-SO
+NiN-3.0-V-A-N-LM-GK-W-TV-f;LM-TV_f;øverste midtre geolitoral / øverste midtre landstrandbelte / nedre fastmatte;TV-SO
+NiN-3.0-V-A-N-LM-GK-W-TV-g;LM-TV_g;øvre geolitoral / øvre landstrandbelte / øvre fastmatte;TV-SO
+NiN-3.0-V-A-N-LM-GK-W-TV-h;LM-TV_h;øverste geolitoral / øverste landstrandbelte / øverste fastmatte;TV-SO
+NiN-3.0-V-A-N-LM-GK-W-TV-i;LM-TV_i;nedre supralitoral / nedre bølgeslagsbelte / nedre tuenivå;TV-SO
+NiN-3.0-V-A-N-LM-GK-W-TV-j;LM-TV_j;midtre supralitoral / øvre bølgeslagsbelte / midtre tuenivå;TV-SO
+NiN-3.0-V-A-N-LM-GK-W-TV-k;LM-TV_k;øvre supralitoral / bølgesprutbeltet /  øvre tuenivå;TV-SO
+NiN-3.0-V-A-N-LM-GK-W-TV-l;LM-TV_l;epilitoralbeltet;TV-SO
+NiN-3.0-V-A-N-LM-GK-W-TV-y;LM-TV_y;varig tørrlagt;TV-SO
+NiN-3.0-V-A-N-LM-GK-W-UE-0;LM-UE_0;ikke uttørkingseksponert;UE-SO
+NiN-3.0-V-A-N-LM-GK-W-UE-a;LM-UE_a;minimalt uttørkingseksponert;UE-SO
+NiN-3.0-V-A-N-LM-GK-W-UE-b;LM-UE_b;svært lite uttørkingseksponert;UE-SO
+NiN-3.0-V-A-N-LM-GK-W-UE-c;LM-UE_c;temmelig lite uttørkingseksponert;UE-SO
+NiN-3.0-V-A-N-LM-GK-W-UE-d;LM-UE_d;intermediært uttørkingseksponert;UE-SO
+NiN-3.0-V-A-N-LM-GK-W-UE-e;LM-UE_e;temmelig uttørkingseksponert;UE-SO
+NiN-3.0-V-A-N-LM-GK-W-UE-f;LM-UE_f;klart uttørkingseksponert;UE-SO
+NiN-3.0-V-A-N-LM-GK-W-UE-g;LM-UE_g;svært uttørkingseksponert;UE-SO
+NiN-3.0-V-A-N-LM-GK-W-UF-a;LM-UF_a;frisk;UF-SO
+NiN-3.0-V-A-N-LM-GK-W-UF-b;LM-UF_b;temmelig frisk;UF-SO
+NiN-3.0-V-A-N-LM-GK-W-UF-c;LM-UF_c;litt frisk;UF-SO
+NiN-3.0-V-A-N-LM-GK-W-UF-d;LM-UF_d;intermediær;UF-SO
+NiN-3.0-V-A-N-LM-GK-W-UF-e;LM-UF_e;litt tørkeutsatt;UF-SO
+NiN-3.0-V-A-N-LM-GK-W-UF-f;LM-UF_f;temmelig tørkeutsatt;UF-SO
+NiN-3.0-V-A-N-LM-GK-W-UF-g;LM-UF_g;svært tørkeutsatt;UF-SO
+NiN-3.0-V-A-N-LM-GK-W-UF-h;LM-UF_h;ekstremt tørkeutsatt;UF-SO
+NiN-3.0-V-A-N-LM-GE-EE-VA-01;LM-VA_01;svært liten bekk;VA-SO
+NiN-3.0-V-A-N-LM-GE-EE-VA-02;LM-VA_02;liten bekk;VA-SO
+NiN-3.0-V-A-N-LM-GE-EE-VA-03;LM-VA_03;stor bekk;VA-SO
+NiN-3.0-V-A-N-LM-GE-EE-VA-04;LM-VA_04;liten elv;VA-SO
+NiN-3.0-V-A-N-LM-GE-EE-VA-05;LM-VA_05;mellomstor elv;VA-SO
+NiN-3.0-V-A-N-LM-GE-EE-VA-06;LM-VA_06;temmelig stor elv;VA-SO
+NiN-3.0-V-A-N-LM-GE-EE-VA-07;LM-VA_07;stor elv;VA-SO
+NiN-3.0-V-A-N-LM-GK-W-VF-0;LM-VF_0;mimimal vannforstyrrelsesintensitet / stille vann;VF-SO
+NiN-3.0-V-A-N-LM-GK-W-VF-a;LM-VF_a;svært beskyttet / svært svak energi;VF-SO
+NiN-3.0-V-A-N-LM-GK-W-VF-b;LM-VF_b;temmelig beskyttet / temmelig svak energi;VF-SO
+NiN-3.0-V-A-N-LM-GK-W-VF-c;LM-VF_c;litt beskyttet / litt svak energi;VF-SO
+NiN-3.0-V-A-N-LM-GK-W-VF-d;LM-VF_d;svakt eksponert / moderat energi;VF-SO
+NiN-3.0-V-A-N-LM-GK-W-VF-e;LM-VF_e;litt eksponert / litt sterk energi;VF-SO
+NiN-3.0-V-A-N-LM-GK-W-VF-f;LM-VF_f;temmelig eksponert / temmelig sterk energi;VF-SO
+NiN-3.0-V-A-N-LM-GK-W-VF-g;LM-VF_g;svært eksponert / svært sterk energi;VF-SO
+NiN-3.0-V-A-N-LM-GK-W-VF-h;LM-VF_h;ekstremt eksponert / ekstremt sterk energi;VF-SO
+NiN-3.0-V-A-N-LM-GK-W-VF-y;LM-VF_y;disruptivt eksponert / disruptiv energi;VF-SO
+NiN-3.0-V-A-N-LM-GK-W-VI-0;LM-VI_0;uten vindpreg;VI-SO
+NiN-3.0-V-A-N-LM-GK-W-VI-a;LM-VI_a;klart vindpreget;VI-SO
+NiN-3.0-V-A-N-LM-GK-W-VI-b;LM-VI_b;sterkt vindpreget;VI-SO
+NiN-3.0-V-A-N-LM-GK-W-VI-c;LM-VI_c;svært sterkt vindpreget;VI-SO
+NiN-3.0-V-A-N-LM-GK-W-VI-y;LM-VI_y;disruptiv vindutsatthet;VI-SO
+NiN-3.0-V-A-N-LM-GK-W-VM-0;LM-VM_0;veldrenert;VM-SO
+NiN-3.0-V-A-N-LM-GK-W-VM-a;LM-VM_a;vekselfuktig;VM-SO
+NiN-3.0-V-A-N-LM-GK-W-VM-b;LM-VM_b;temmelig fuktig;VM-SO
+NiN-3.0-V-A-N-LM-GK-W-VM-c;LM-VM_c;fuktig;VM-SO
+NiN-3.0-V-A-N-LM-GK-W-VM-z;LM-VM_z;våt;VM-SO
+NiN-3.0-V-A-N-LM-FK-W-VR-A;LM-VR_A;Bølgevirkningspreg;VR-SI
+NiN-3.0-V-A-N-LM-FK-W-VR-B;LM-VR_B;Tidevannsstrømpreg;VR-SI
+NiN-3.0-V-A-N-LM-GK-W-VS-0;LM-VS_0;uten vannsprutpåvirkning;VS-SO
+NiN-3.0-V-A-N-LM-GK-W-VS-a;LM-VS_a;fosserøykpreg;VS-SO
+NiN-3.0-V-B-N-SA-GK-W-VE-d;SA-VE_d;bart fjell og nakne løsmasser over skoggrensa;VE-SO
+NiN-3.0-V-B-N-SA-FE-AR-AA-KB;SA-AA_KB;Bartredominans;AA-SI
+NiN-3.0-V-B-N-SA-FE-AR-AA-KE;SA-AA_KE;Edellauvtredominans;AA-SI
+NiN-3.0-V-B-N-SA-FE-AR-AA-KL;SA-AA_KL;Dominans av boreale lauvtrær;AA-SI
+NiN-3.0-V-B-N-SA-FE-AR-AA-KV;SA-AA_KV;Dominans av pil og vier;AA-SI
+NiN-3.0-V-B-N-AD-FK-W-VD-0;AD-VD_0;uten differensiert vegetasjon;VD-SI
+NiN-3.0-V-B-N-AD-FK-W-VD-A;AD-VD_A;stabilisert kortskuddsvegetasjon;VD-SI
+NiN-3.0-V-A-N-LM-GK-W-VS-b;LM-VS_b;fossestøvpreg;VS-SO
+NiN-3.0-V-A-N-LM-GK-W-VS-c;LM-VS_c;fossetåkepreg;VS-SO
+NiN-3.0-V-A-N-LM-GK-W-VS-d;LM-VS_d;fosseyrpreg;VS-SO
+NiN-3.0-V-A-N-LM-GK-W-VS-e;LM-VS_e;fosseregnpreg;VS-SO
+NiN-3.0-V-A-N-LM-GK-W-VS-y;LM-VS_y;ferskvannssystem;VS-SO
+NiN-3.0-V-A-N-RM-GK-W-VP-0;RM-VP_0;uten våtmarkspreg;VP-SO
+NiN-3.0-V-A-N-RM-GK-W-VP-a;RM-VP_a;klart våtmarkspreget;VP-SO
+NiN-3.0-V-A-N-RM-GK-W-VP-b;RM-VP_b;sterkt våtmarkspreget;VP-SO
+NiN-3.0-V-B-N-AD-FK-W-ØD-0;AD-ØD_0;udifferensiert mark;ØD-SI
+NiN-3.0-V-B-N-AD-FK-W-ØD-A;AD-ØD_A;økologisk differensiert mark med rabbepreg;ØD-SI
+NiN-3.0-V-B-N-AD-FK-W-ØD-B;AD-ØD_B;økologisk differensiert mark med fjellhei-, leside- eller grasmarkspreg;ØD-SI
+NiN-3.0-V-B-N-AD-FK-W-ØD-C;AD-ØD_C;økologisk differensiert mark med snøleiepreg;ØD-SI
+NiN-3.0-V-B-N-AD-FK-W-ØD-D;AD-ØD_D;økologisk differensiert mark med skogsmarkspreg;ØD-SI
+NiN-3.0-V-B-N-AD-FK-W-ØD-E;AD-ØD_E;økologisk differensiert mark med kildepreg;ØD-SI
+NiN-3.0-V-B-N-AD-FK-W-ØD-F;AD-ØD_F;økologisk differensiert mark med myrpreg;ØD-SI
+NiN-3.0-V-A-M-KM-FE-SB-HY-K0;KM-HY_K0;uten tydelige spor etter åpen foryngelseshogst;HY-SI
+NiN-3.0-V-A-M-KM-FE-SB-HY-KA;KM-HY_KA;frøtrestillingshogst;HY-SI
+NiN-3.0-V-A-M-KM-FE-SB-HY-KB;KM-HY_KB;snauhogst;HY-SI
+NiN-3.0-V-A-M-KM-FE-SB-HY-KC;KM-HY_KC;gjentatt snauhogst;HY-SI
+NiN-3.0-V-A-M-KM-FE-SB-HY-KU;KM-HY_KU;uspesifisert åpen foryngelseshogst;HY-SI
+NiN-3.0-V-A-N-LM-FK-W-VT-0;LM-VT_0;jordvann;VT-SI
+NiN-3.0-V-A-N-LM-FK-W-VT-A;LM-VT_A;innsjøvann;VT-SI
+NiN-3.1-V-A-N-LM-FK-W-VT-A;LM-VT_A;kildevann;VT-SI
+NiN-3.0-V-A-N-LM-FK-W-VT-B;LM-VT_B;elvevann;VT-SI
+NiN-3.2-V-A-N-LM-FK-W-VT-B;LM-VT_B;havvann;VT-SI
+NiN-3.0-V-A-N-LM-FK-W-VT-E;LM-VT_E;nedbørvann;VT-SI
